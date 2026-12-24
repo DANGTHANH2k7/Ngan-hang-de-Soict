@@ -65,6 +65,14 @@ jobs:
               }
             }
 
+            function gitRev(filePath) {
+              try {
+                return execSync('git log -1 --format=%h -- \"' + filePath + '\"', { encoding: 'utf8' }).trim();
+              } catch {
+                return '';
+              }
+            }
+
             const subjects = walk('data/subjects')
               .filter((f) => f.endsWith('.json'))
               .sort()
@@ -76,6 +84,7 @@ jobs:
                   title: d.name || d.title || d.id,
                   contributor: prev.contributor || d.contributor || gitAuthor(f) || 'unknown',
                   updatedAt: gitDate(f),
+                  rev: gitRev(f),
                   path: f,
                 };
               });
@@ -117,6 +126,7 @@ jobs:
                   count: (d.questions || []).length,
                   contributor: prev.contributor || d.exam.contributor || gitAuthor(f) || 'unknown',
                   updatedAt: gitDate(f),
+                  rev: gitRev(f),
                   path: f,
                   images: linkedImgs,
                 };
@@ -137,6 +147,7 @@ jobs:
                   subjectId: d.subjectId || '',
                   contributor: prev.contributor || d.contributor || gitAuthor(f) || 'unknown',
                   updatedAt: gitDate(f),
+                  rev: gitRev(f),
                   path: f,
                   images: linkedImgs,
                 };
