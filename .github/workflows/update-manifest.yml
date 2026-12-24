@@ -1,0 +1,166 @@
+name: Update Manifest
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'data/subjects/**'
+      - 'data/exams/**'
+      - 'data/notes/**'
+      - 'images/**'
+
+permissions:
+  contents: write
+
+jobs:
+  update-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Sinh lại data/manifest.json
+        run: |
+          node -e "
+            const fs = require('fs');
+            const path = require('path');
+            const { execSync } = require('child_process');
+
+            const manifestPath = 'data/manifest.json';
+            const old = fs.existsSync(manifestPath)
+              ? JSON.parse(fs.readFileSync(manifestPath, 'utf8'))
+              : { subjects: [], exams: [], notes: [], images: [] };
+
+            const oldByPath = new Map();
+            for (const arr of [old.subjects || [], old.exams || [], old.notes || []]) {
+              for (const item of arr) {
+                if (item && item.path) oldByPath.set(item.path, item);
+              }
+            }
+
+            function walk(dir) {
+              if (!fs.existsSync(dir)) return [];
+              return fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) => {
+                const full = path.join(dir, d.name).replace(/\\\\/g, '/');
+                return d.isDirectory() ? walk(full) : [full];
+              });
+            }
+
+            function gitAuthor(filePath) {
+              try {
+                return execSync('git log -1 --format=%an -- \"' + filePath + '\"', { encoding: 'utf8' }).trim();
+              } catch {
+                return '';
+              }
+            }
+
+            function gitDate(filePath) {
+              try {
+                return execSync('git log -1 --format=%cs -- \"' + filePath + '\"', { encoding: 'utf8' }).trim();
+              } catch {
+                return new Date().toISOString().slice(0, 10);
+              }
+            }
+
+            const subjects = walk('data/subjects')
+              .filter((f) => f.endsWith('.json'))
+              .sort()
+              .map((f) => {
+                const d = JSON.parse(fs.readFileSync(f, 'utf8'));
+                const prev = oldByPath.get(f) || {};
+                return {
+                  id: d.id,
+                  title: d.name || d.title || d.id,
+                  contributor: prev.contributor || d.contributor || gitAuthor(f) || 'unknown',
+                  updatedAt: gitDate(f),
+                  path: f,
+                };
+              });
+
+            const images = walk('images')
+              .filter((f) => path.basename(f) !== '.gitkeep')
+              .sort()
+              .map((f) => ({
+                key: path.basename(f, path.extname(f)),
+                path: f,
+              }));
+            const imageByKey = new Map(images.map((i) => [i.key, i]));
+
+            function collectImagesFromText(text, outSet) {
+              const str = String(text || '');
+              const re = /idb:([a-zA-Z0-9_-]+)/g;
+              let m;
+              while ((m = re.exec(str)) !== null) outSet.add(m[1]);
+            }
+
+            const exams = walk('data/exams')
+              .filter((f) => f.endsWith('.json'))
+              .sort()
+              .map((f) => {
+                const d = JSON.parse(fs.readFileSync(f, 'utf8'));
+                const prev = oldByPath.get(f) || {};
+                const keys = new Set();
+                for (const q of d.questions || []) {
+                  if (q.imageKey) keys.add(q.imageKey);
+                  collectImagesFromText(q.content, keys);
+                  collectImagesFromText(q.shared_context, keys);
+                  collectImagesFromText(q.explanation, keys);
+                }
+                const linkedImgs = [...keys].map((k) => imageByKey.get(k)).filter(Boolean);
+                return {
+                  id: d.exam.id,
+                  title: d.exam.name || d.exam.id,
+                  subjectId: d.exam.subjectId || '',
+                  count: (d.questions || []).length,
+                  contributor: prev.contributor || d.exam.contributor || gitAuthor(f) || 'unknown',
+                  updatedAt: gitDate(f),
+                  path: f,
+                  images: linkedImgs,
+                };
+              });
+
+            const notes = walk('data/notes')
+              .filter((f) => f.endsWith('.json'))
+              .sort()
+              .map((f) => {
+                const d = JSON.parse(fs.readFileSync(f, 'utf8'));
+                const prev = oldByPath.get(f) || {};
+                const keys = new Set();
+                collectImagesFromText(d.content, keys);
+                const linkedImgs = [...keys].map((k) => imageByKey.get(k)).filter(Boolean);
+                return {
+                  id: d.id,
+                  title: d.topic === '__cheatsheet__' ? 'Cheat sheet' : d.topic || d.id,
+                  subjectId: d.subjectId || '',
+                  contributor: prev.contributor || d.contributor || gitAuthor(f) || 'unknown',
+                  updatedAt: gitDate(f),
+                  path: f,
+                  images: linkedImgs,
+                };
+              });
+
+            const manifest = {
+              updatedAt: new Date().toISOString().slice(0, 10),
+              subjects,
+              exams,
+              notes,
+              images,
+            };
+            fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
+            console.log('Updated manifest:', subjects.length, 'subjects,', exams.length, 'exams,', notes.length, 'notes,', images.length, 'images');
+          "
+
+      - name: Commit data/manifest.json nếu có thay đổi
+        run: |
+          if git diff --quiet data/manifest.json; then
+            echo "No manifest changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/manifest.json
+          git commit -m "chore: auto-update data/manifest.json [skip ci]"
+          git push

@@ -8,4 +8,4 @@
 - [ ] Đã điền đủ metadata (môn, tên đề, `source_ref` cho lời giải)
 - [ ] Các câu mờ / thiếu phương án đã đánh dấu `needs_review: true` hoặc `answer: null`
 - [ ] Ảnh trong `images/` đã nén gọn (≤ 350 KB/ảnh, ưu tiên `.webp`)
-- [ ] Đã cập nhật `data/manifest.json` (kèm `contributor` là GitHub username của bạn)
+- *(Không cần sửa tay `data/manifest.json` — GitHub Action tự cập nhật sau khi merge.)*
