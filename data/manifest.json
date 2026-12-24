@@ -1,0 +1,36 @@
+{
+  "updatedAt": "2026-12-24",
+  "subjects": [
+    {
+      "id": "ai",
+      "title": "Nhập môn Trí tuệ nhân tạo",
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/subjects/ai.json"
+    }
+  ],
+  "exams": [
+    {
+      "id": "ai_20241_2",
+      "title": "AI cuối kì 20241_2 (đối chiếu 20231_2)",
+      "subjectId": "ai",
+      "count": 36,
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/exams/ai/ai_20241_2.json",
+      "images": []
+    },
+    {
+      "id": "ai_20232_2",
+      "title": "AI cuối kì 20232_2",
+      "subjectId": "ai",
+      "count": 30,
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/exams/ai/ai_20232_2.json",
+      "images": []
+    }
+  ],
+  "notes": [],
+  "images": []
+}

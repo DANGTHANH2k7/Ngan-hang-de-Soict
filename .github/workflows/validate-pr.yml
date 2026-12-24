@@ -1,0 +1,86 @@
+name: Validate Contribution PR
+
+on:
+  pull_request:
+    paths:
+      - 'data/**'
+      - 'images/**'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@v4
+
+      - name: Kiểm tra JSON, metadata & dung lượng ảnh
+        run: |
+          node -e "
+            const fs = require('fs');
+            const path = require('path');
+            const MAX_IMG = 350 * 1024; // 350 KB
+            let errors = [];
+            let warnings = [];
+
+            function walk(dir) {
+              if (!fs.existsSync(dir)) return [];
+              return fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) => {
+                const full = path.join(dir, d.name);
+                return d.isDirectory() ? walk(full) : [full];
+              });
+            }
+
+            for (const f of walk('data').filter((x) => x.endsWith('.json'))) {
+              try {
+                const parsed = JSON.parse(fs.readFileSync(f, 'utf8'));
+                if (f.includes('data/subjects/')) {
+                  if (!parsed.id || !parsed.name) errors.push(f + ': thiếu id hoặc name môn học');
+                }
+                if (f.includes('data/exams/')) {
+                  if (!parsed.exam || !Array.isArray(parsed.questions)) {
+                    errors.push(f + ': thiếu exam hoặc questions[]');
+                  } else {
+                    if (!parsed.exam.id || !parsed.exam.subjectId || !parsed.exam.name) {
+                      errors.push(f + ': exam thiếu id, subjectId hoặc name');
+                    }
+                    const seen = new Set();
+                    for (const q of parsed.questions) {
+                      if (!q.id) errors.push(f + ': có câu thiếu id');
+                      if (seen.has(q.id)) errors.push(f + ': trùng id ' + q.id);
+                      seen.add(q.id);
+                      if (!q.content) errors.push(f + ': câu ' + q.id + ' thiếu content');
+                      if (!Array.isArray(q.options) || q.options.length < 2) {
+                        warnings.push(f + ' [' + q.id + ']: ít hơn 2 phương án');
+                      }
+                      if (!q.answer) warnings.push(f + ' [' + q.id + ']: thiếu answer (null)');
+                      if (!q.source_ref) warnings.push(f + ' [' + q.id + ']: thiếu source_ref');
+                      if (q.needs_review) warnings.push(f + ' [' + q.id + ']: needs_review = true');
+                    }
+                  }
+                }
+              } catch (e) {
+                errors.push(f + ': JSON lỗi - ' + e.message);
+              }
+            }
+
+            for (const f of walk('images')) {
+              if (path.basename(f) === '.gitkeep') continue;
+              const ext = path.extname(f).toLowerCase();
+              const size = fs.statSync(f).size;
+              if (!['.webp', '.png', '.jpg', '.jpeg'].includes(ext)) {
+                errors.push(f + ': định dạng ảnh không hỗ trợ (' + ext + ')');
+              }
+              if (size > MAX_IMG) {
+                errors.push(f + ': vượt quá 350 KB (' + (size / 1024).toFixed(1) + ' KB)');
+              }
+            }
+
+            for (const w of warnings) {
+              console.log('::warning::' + w);
+            }
+            if (errors.length) {
+              console.error(errors.join('\n'));
+              process.exit(1);
+            }
+            console.log('OK: Kỹ thuật đạt chuẩn (' + warnings.length + ' cảnh báo để người duyệt soi).');
+          "
