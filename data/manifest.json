@@ -6,7 +6,8 @@
       "title": "Nhập môn Trí tuệ nhân tạo",
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
-      "path": "data/subjects/ai.json"
+      "path": "data/subjects/ai.json",
+      "rev": "7d5d477"
     }
   ],
   "exams": [
@@ -18,7 +19,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/exams/ai/ai_20232_2.json",
-      "images": []
+      "images": [],
+      "rev": "c31daa9"
     },
     {
       "id": "ai_20241_2",
@@ -28,7 +30,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/exams/ai/ai_20241_2.json",
-      "images": []
+      "images": [],
+      "rev": "7d5d477"
     }
   ],
   "notes": [
@@ -39,7 +42,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/notes/ai/note_ai_01_fol.json",
-      "images": []
+      "images": [],
+      "rev": "e039ce0"
     },
     {
       "id": "note_ai_02_cnf",
@@ -48,7 +52,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/notes/ai/note_ai_02_cnf.json",
-      "images": []
+      "images": [],
+      "rev": "e039ce0"
     },
     {
       "id": "note_ai_03_complexity",
@@ -57,7 +62,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/notes/ai/note_ai_03_complexity.json",
-      "images": []
+      "images": [],
+      "rev": "e039ce0"
     },
     {
       "id": "note_ai_04_search_trace",
@@ -66,7 +72,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/notes/ai/note_ai_04_search_trace.json",
-      "images": []
+      "images": [],
+      "rev": "e039ce0"
     },
     {
       "id": "note_ai_05_agent_env",
@@ -75,7 +82,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/notes/ai/note_ai_05_agent_env.json",
-      "images": []
+      "images": [],
+      "rev": "e039ce0"
     },
     {
       "id": "note_ai_06_csp",
@@ -84,7 +92,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/notes/ai/note_ai_06_csp.json",
-      "images": []
+      "images": [],
+      "rev": "e039ce0"
     },
     {
       "id": "note_ai_07_minimax_alphabeta",
@@ -93,7 +102,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/notes/ai/note_ai_07_minimax_alphabeta.json",
-      "images": []
+      "images": [],
+      "rev": "e039ce0"
     },
     {
       "id": "note_ai_08_ml_knn_nb",
@@ -102,7 +112,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/notes/ai/note_ai_08_ml_knn_nb.json",
-      "images": []
+      "images": [],
+      "rev": "e039ce0"
     },
     {
       "id": "note_ai_09_resolution_rbs",
@@ -111,7 +122,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/notes/ai/note_ai_09_resolution_rbs.json",
-      "images": []
+      "images": [],
+      "rev": "e039ce0"
     },
     {
       "id": "note_ai_10_history_ai",
@@ -120,7 +132,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/notes/ai/note_ai_10_history_ai.json",
-      "images": []
+      "images": [],
+      "rev": "e039ce0"
     },
     {
       "id": "note_ai_11_kr_fuzzy",
@@ -129,7 +142,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/notes/ai/note_ai_11_kr_fuzzy.json",
-      "images": []
+      "images": [],
+      "rev": "e039ce0"
     },
     {
       "id": "note_ai_12_checklist_5phut",
@@ -138,7 +152,8 @@
       "contributor": "DANGTHANH2k7",
       "updatedAt": "2026-12-24",
       "path": "data/notes/ai/note_ai_12_checklist_5phut.json",
-      "images": []
+      "images": [],
+      "rev": "e039ce0"
     }
   ],
   "images": []
