@@ -1,0 +1,10 @@
+{
+  "id": "note_ai_08_ml_knn_nb",
+  "subjectId": "ai",
+  "topic": "8. Học máy (k-NN, Overfitting, Supervised vs Unsupervised, Naïve Bayes) (85%)",
+  "content": "## 8. Học máy (k-NN, Overfitting, Supervised vs Unsupervised, Naïve Bayes) (85%)\n\n- **Phân loại bài toán ML:**\n  - **Có giám sát (Supervised):** dữ liệu có nhãn (phân lớp / hồi quy).\n  - **Không giám sát (Unsupervised):** dữ liệu không nhãn (phân cụm — vd: nhóm khách hàng viễn thông).\n  - **Học tăng cường (Reinforcement):** học qua phần thưởng/phạt từ môi trường.\n- **Overfitting (quá khớp):** giả thuyết $h$ bị overfitting nếu tồn tại $h'$ **kém hơn $h$ trên tập huấn luyện**, nhưng **tốt hơn $h$ trên dữ liệu chưa thấy (test/tương lai)**.\n- **Thuật toán k-NN:**\n  - **Phân loại:** lấy $k$ láng giềng gần nhất, dùng biểu quyết đa số (`max-voting`); thường chọn $k > 1$ (và lẻ để tránh hòa).\n  - **4 hàm khoảng cách:**\n    - **Euclid ($p=2$):** $\\sqrt{\\sum (x_i - z_i)^2}$ *(mẹo thi: so sánh $d^2$ để tránh khai căn nhầm, đếm kỹ các điểm đồng hạng!)*.\n    - **Manhattan ($p=1$):** $\\sum \\left|x_i - z_i\\right|$.\n    - **Chebyshev ($p=\\infty$):** $\\max_i \\left|x_i - z_i\\right|$.\n    - **Hamming (kiểu nhị phân / phân loại):** $\\sum \\text{Difference}(x_i, z_i)$ (bằng `0` nếu giống, `1` nếu khác).\n  - **Chuẩn hóa miền giá trị:** bắt buộc khi các thuộc tính chênh lệch thang đo lớn (vd: `Age=20`, `Income=12000`, `Height=1.68`).\n- **Naïve Bayes:**\n  - **Giả thiết cốt lõi:** các thuộc tính **độc lập có điều kiện** với nhau khi biết nhãn lớp $c_i$.\n  - **Công thức dự đoán:**\n    $$\n    c_{NB} = \\arg\\max_{c_i \\in C} P(c_i) \\prod_{j=1}^n P(x_j \\mid c_i)\n    $$\n  - **2 vấn đề thực tế & cách xử lý (rất hay hỏi lý thuyết):**\n    - Xác suất bằng `0` kéo cả tích về `0` $\\Rightarrow$ dùng ước lượng **$m$-estimate (làm trơn)**:\n      $$\n      P(x_j \\mid c_i) = \\frac{n(x_j, c_i) + mp}{n(c_i) + m}\n      $$\n    - Tràn số dưới (tích nhiều số $< 1$ tiệm cận `0` khi $n$ lớn) $\\Rightarrow$ lấy hàm $\\log$ để chuyển tích thành tổng.",
+  "order": 7,
+  "contributor": "DANGTHANH2k7",
+  "shared": true,
+  "updatedAt": 1798109707162
+}

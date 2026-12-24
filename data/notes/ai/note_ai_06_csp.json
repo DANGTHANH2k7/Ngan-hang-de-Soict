@@ -1,0 +1,10 @@
+{
+  "id": "note_ai_06_csp",
+  "subjectId": "ai",
+  "topic": "6. Thỏa mãn ràng buộc (CSP) (88%)",
+  "content": "## 6. Thỏa mãn ràng buộc (CSP) (88%)\n\n- **3 thành phần:** Biến $X$, miền giá trị $D$, ràng buộc $C$.\n- **Backtracking:** thực chất là **DFS** gán từng biến một (không phải BFS!).\n- **3 Heuristic cải tiến (thuộc chuẩn vai trò chọn biến vs chọn giá trị):**\n  - **MRV** *(chọn biến — `Select-Unassigned-Variable()`)*: ưu tiên biến có **ít giá trị hợp lệ nhất** (bị ràng buộc nhiều nhất).\n  - **Degree** *(chọn biến — phá hòa cho MRV)*: ưu tiên biến có **nhiều ràng buộc với các biến chưa gán nhất**.\n  - **LCV** *(chọn giá trị — `Order-Domain-Values()`)*: ưu tiên giá trị **loại bỏ ít lựa chọn nhất** khỏi miền của các biến láng giềng.\n- **Forward Checking (Kiểm tra tiến):** khi gán $X = v$, xóa ngay các giá trị mâu thuẫn ở các láng giềng $Y$ **chưa gán kề trực tiếp với $X$**; miền nào rỗng thì quay lui ngay. **Điểm mù:** không phát hiện xung đột gián tiếp giữa 2 biến *chưa gán* với nhau (vd: cả `NT` và `SA` chỉ còn `{Blue}` dù kề nhau).\n- **Bài toán kinh điển:**\n  - **Tô màu 6 bang lục địa Úc (3 màu):** `SA` kề cả 5 bang còn lại $\\Rightarrow$ 3 cách cho `SA`, 2 cách cho `WA`, 4 bang `NT`, `Q`, `NSW`, `V` đều bị ép 1 cách $\\Rightarrow 3 \\times 2 = \\mathbf{6}$ cách (nếu có thêm bang đảo `T` không kề ai thì $\\times 3 = 18$).\n  - **Cryptarithmetic (`TWO + TWO = FOUR`):** nhớ ràng buộc **tất cả chữ cái khác nhau phải nhận chữ số khác nhau** (`alldiff`) và chữ cái đầu $\\neq 0$.\n- **Phần nên đọc thêm (góc khuất CSP):** biết khái niệm **AC-3** (kiểm tra tính nhất quán cung giữa mọi cặp biến có ràng buộc, khắc phục điểm mù của Forward Checking), **Backjumping** (nhảy lùi tới biến gây lỗi), **Backchecking** (ghi nhớ phép gán đã kiểm tra), và **Tìm kiếm cục bộ cho CSP** (mỗi trạng thái là phép gán *đầy đủ* có thể còn vi phạm — vd: thuật toán Min-conflicts).",
+  "order": 5,
+  "contributor": "DANGTHANH2k7",
+  "shared": true,
+  "updatedAt": 1798109707162
+}

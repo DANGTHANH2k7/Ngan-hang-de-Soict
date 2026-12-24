@@ -1,0 +1,10 @@
+{
+  "id": "note_ai_12_checklist_5phut",
+  "subjectId": "ai",
+  "topic": "Checklist 5 phút: 4 góc khuất phụ săn điểm 9–10",
+  "content": "## Checklist 5 phút: 4 \"góc khuất\" phụ để săn điểm 9 – 10\n\n- [ ] Kiểm tra nhanh khái niệm **Khung (Frame)** (`slots`/`fillers`/`IF-ADDED`) cạnh Mục 11.\n- [ ] Xem lại điều kiện **nhất quán (`consistent`)** của heuristic $h(n)$ và các nhược điểm của **Leo đồi (Hill Climbing)** cạnh Mục 4.\n- [ ] Nắm ý tưởng **AC-3** (vì sao Forward Checking không phát hiện được xung đột giữa 2 biến chưa gán) và **Min-conflicts** cạnh Mục 6.\n- [ ] Nhớ công thức **$m$-estimate + lấy $\\log$** trong Naïve Bayes và **lý do cần chuẩn hóa dữ liệu** trong k-NN cạnh Mục 8.",
+  "order": 11,
+  "contributor": "DANGTHANH2k7",
+  "shared": true,
+  "updatedAt": 1798109707162
+}

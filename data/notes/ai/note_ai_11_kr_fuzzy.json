@@ -1,0 +1,10 @@
+{
+  "id": "note_ai_11_kr_fuzzy",
+  "subjectId": "ai",
+  "topic": "11. Biểu diễn tri thức & Logic mờ (65%)",
+  "content": "## 11. Biểu diễn tri thức & Logic mờ (65%)\n\n- **Ontology:** đặc tả (biểu diễn) hình thức, rõ ràng về các khái niệm — đóng vai trò là **từ vựng dùng chung** mô hình hóa một lĩnh vực (các đối tượng/khái niệm, thuộc tính và quan hệ). Phân biệt với **Taxonomy** (chỉ phân cấp phân loại cha–con `is-a`).\n- **Mạng ngữ nghĩa (Semantic Network):** đồ thị gồm nút (đối tượng/khái niệm) và cạnh có hướng (quan hệ). **5 nhược điểm cốt lõi cần nhớ:** không có chuẩn diễn dịch hình thức chung; **khó biểu diễn phủ định (`not`) và tuyển (`or`)**; khó chọn thành phần cơ bản (*primitives*); khả năng suy diễn hạn chế; tốn kém khi xây dựng.\n- **Khung (Frame)** *(nên nhớ để tránh lọt câu tình huống Chương 4)*: gom tri thức theo thực thể gồm các khe thuộc tính (**slots**), giá trị (**fillers**), và thủ tục tự động kích hoạt khi điền/cần giá trị (vd: `IF-ADDED`).\n- **Logic mờ (Fuzzy Logic):** xử lý tri thức không chắc chắn / mờ bằng **tập mờ** với hàm thuộc $\\mu(x) \\in [0, 1]$ (khác xác suất ở chỗ biểu thị *mức độ thuộc về* chứ không phải khả năng xảy ra ngẫu nhiên). Quy trình 3 bước cơ bản: **Mờ hóa (Fuzzification)** (số thực $\\to$ giá trị mờ) $\\to$ **Suy diễn mờ** (áp luật `IF-THEN` mờ) $\\to$ **Giải mờ (Defuzzification)** (tập mờ kết quả $\\to$ số thực đầu ra).",
+  "order": 10,
+  "contributor": "DANGTHANH2k7",
+  "shared": true,
+  "updatedAt": 1798109707162
+}

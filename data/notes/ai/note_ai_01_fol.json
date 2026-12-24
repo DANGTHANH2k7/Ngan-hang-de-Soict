@@ -1,0 +1,10 @@
+{
+  "id": "note_ai_01_fol",
+  "subjectId": "ai",
+  "topic": "1. Dịch câu tự nhiên $\\leftrightarrow$ Logic vị từ (FOL) & xác định thành phần (98%)",
+  "content": "## 1. Dịch câu tự nhiên $\\leftrightarrow$ Logic vị từ (FOL) & xác định thành phần (98%)\n\n- **4 kiểu ký hiệu cơ bản:**\n  - **Hằng (Constant):** tên đối tượng cụ thể (vd: `Tuan`).\n  - **Biến (Variable):** ký hiệu thay đổi theo đối tượng (vd: `x`, `y`).\n  - **Ký hiệu hàm (Function symbol):** ánh xạ trả về **đối tượng** (vd: `plus(x, 2)`, `friend(Tuan)`).\n  - **Vị từ (Predicate):** quan hệ trả về giá trị **Đúng / Sai** (vd: `HUST_Student(x)`, `Studies_Algebra(Tuan)`).\n- **Phân biệt cú pháp hay bẫy:**\n  - **Phần tử (Term):** hằng, biến, hoặc $f(t_1, \\dots, t_n)$ với $f$ là ký hiệu hàm (không bao giờ mang giá trị True/False).\n  - **Nguyên tử (Atom):** $p(t_1, \\dots, t_n)$ với $p$ là vị từ (mang giá trị True/False).\n  - **Biểu thức (Formula):** atom, $\\neg\\phi$, $\\phi \\land \\psi$, $\\forall x: \\phi(x)$; lưu ý $\\exists x: \\phi(x) \\equiv \\neg\\forall x: \\neg\\phi(x)$.\n- **Diễn giải $\\langle D, I \\rangle$:** $D \\neq \\emptyset$ là miền đối tượng; $I(c) \\in D$; $I(f): D^n \\to D$; $I(P): D^n \\to \\{\\text{true}, \\text{false}\\}$. Mô hình (model) của $\\phi$ là một diễn giải $\\langle D, I \\rangle$ làm $\\phi$ nhận giá trị `true`.\n- **Quy tắc dịch câu & lượng từ cần thuộc lòng:**\n  - \"Mọi A là B\" $\\Rightarrow \\forall x (A(x) \\to B(x))$ (dùng $\\to$, **không** dùng $\\land$).\n  - \"Có ít nhất một A là B\" $\\Rightarrow \\exists x (A(x) \\land B(x))$ (dùng $\\land$, **không** dùng $\\to$).\n  - \"Có ít nhất 2 đối tượng thỏa P\" $\\Rightarrow \\exists x, y (P(x) \\land P(y) \\land (x \\neq y))$.\n  - **De Morgan lượng từ:** $\\neg\\forall x\\, P(x) \\equiv \\exists x\\, \\neg P(x)$ và $\\neg\\exists x\\, P(x) \\equiv \\forall x\\, \\neg P(x)$.",
+  "order": 0,
+  "contributor": "DANGTHANH2k7",
+  "shared": true,
+  "updatedAt": 1798109707162
+}

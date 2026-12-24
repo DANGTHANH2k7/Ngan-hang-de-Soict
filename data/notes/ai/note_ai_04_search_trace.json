@@ -1,0 +1,10 @@
+{
+  "id": "note_ai_04_search_trace",
+  "subjectId": "ai",
+  "topic": "4. Duyệt cây/đồ thị bằng $A^*$, Greedy Best-First, UCS, DLS hoặc IDS (92%)",
+  "content": "## 4. Duyệt cây/đồ thị bằng $A^*$, Greedy Best-First, UCS, DLS hoặc IDS (92%)\n\n- **Cấu trúc dữ liệu & quy tắc chọn nút (phải nhớ chuẩn thời điểm kiểm tra đích):**\n  - **BFS:** Hàng đợi **FIFO** (duyệt theo từng tầng).\n  - **DFS:** Ngăn xếp **LIFO** (nếu ưu tiên chữ cái nhỏ ra trước thì đẩy con vào stack theo thứ tự **ngược** bảng chữ cái).\n  - **DLS ($l$):** DFS dừng khi độ sâu đạt $l$ (gốc độ sâu `0`). **IDS:** chạy lần lượt DLS với $l = 0, 1, 2, \\dots$ đến khi gặp đích.\n  - **UCS:** Hàng đợi ưu tiên theo $g(n)$ (chi phí thực từ gốc đến $n$). **Khác Dijkstra:** UCS dừng ngay khi lấy ra 1 nút đích từ `fringe`, không tìm đến mọi đỉnh.\n  - **Greedy Best-First:** Ưu tiên theo $h(n)$ (ước lượng từ $n$ đến đích).\n  - **$A^*$:** Ưu tiên theo $f(n) = g(n) + h(n)$ — **hàm đánh giá xác định chi phí ước lượng của đường đi từ nút đầu đến nút đích đi qua nút hiện tại**.\n- **Mốc kiểm tra đích (Goal Test):** Với **UCS và $A^*$**, chỉ dừng khi nút đích được **lấy ra khỏi `fringe`**, tuyệt đối **không** dừng ngay lúc vừa sinh ra nút con là đích.\n- **Điều kiện hoàn chỉnh & tối ưu của $A^*$:**\n  - **Hoàn chỉnh** khi không gian trạng thái **hữu hạn** VÀ có cơ chế **tránh lặp trạng thái** (dùng tập `closed`).\n  - **Tối ưu trên TREE-SEARCH** khi $h(n)$ **chấp nhận được (admissible)**: $0 \\le h(n) \\le h^*(n)$ (không bao giờ đánh giá quá cao chi phí thực tới đích — đánh giá \"lạc quan\").\n- **Phần nên đọc thêm (góc khuất Chương 3):** phân biệt nhanh **Tìm kiếm cục bộ** (Leo đồi / Hill Climbing dễ kẹt cực trị địa phương, cao nguyên, gờ núi; Simulated Annealing chấp nhận bước xấu hơn theo xác suất để thoát cực trị).",
+  "order": 3,
+  "contributor": "DANGTHANH2k7",
+  "shared": true,
+  "updatedAt": 1798109707162
+}

@@ -1,0 +1,10 @@
+{
+  "id": "note_ai_07_minimax_alphabeta",
+  "subjectId": "ai",
+  "topic": "7. Tìm kiếm đối kháng (Minimax & Cắt tỉa $\\alpha - \\beta$) (85%)",
+  "content": "## 7. Tìm kiếm đối kháng (Minimax & Cắt tỉa $\\alpha - \\beta$) (85%)\n\n- **Minimax:** khắc phục vấn đề bùng nổ hàm mũ số nước đi bằng cắt tỉa $\\alpha - \\beta$; **không làm thay đổi kết quả cuối cùng** so với Minimax đầy đủ.\n- **Ý nghĩa và khởi tạo $\\alpha, \\beta$:**\n  - $\\alpha$ (khởi tạo $-\\infty$): giá trị **lớn nhất** (cận dưới tốt nhất) tìm được cho **MAX** trên đường đi tới gốc.\n  - $\\beta$ (khởi tạo $+\\infty$): giá trị **nhỏ nhất** (cận trên tốt nhất) tìm được cho **MIN** trên đường đi tới gốc.\n  - Cặp $(\\alpha, \\beta)$ được **cập nhật và truyền dọc theo đường đi tìm kiếm** (DFS trái $\\to$ phải).\n- **Điều kiện duy trì & cắt tỉa:**\n  - Nút $n$ còn triển vọng thuộc đường lời giải khi $\\alpha \\le v(n) \\le \\beta$.\n  - **Tại nút MAX:** cập nhật $\\alpha = \\max(\\alpha, v)$; cắt các con còn lại khi **$v \\ge \\beta$** (hoặc $\\alpha \\ge \\beta$).\n  - **Tại nút MIN:** cập nhật $\\beta = \\min(\\beta, v)$; cắt các con còn lại khi **$v \\le \\alpha$** (hoặc $\\alpha \\ge \\beta$).\n- **Mẹo tránh sai khi lần vết:** tuyệt đối chỉ so sánh với $\\alpha, \\beta$ của tổ tiên *đang nằm trên ngăn xếp hiện tại*; không lấy nhầm $\\alpha, \\beta$ của nhánh anh em đã duyệt xong.",
+  "order": 6,
+  "contributor": "DANGTHANH2k7",
+  "shared": true,
+  "updatedAt": 1798109707162
+}

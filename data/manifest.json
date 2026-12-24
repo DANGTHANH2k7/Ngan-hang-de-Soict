@@ -31,6 +31,115 @@
       "images": []
     }
   ],
-  "notes": [],
+  "notes": [
+    {
+      "id": "note_ai_01_fol",
+      "title": "1. Dịch câu tự nhiên $\\leftrightarrow$ Logic vị từ (FOL) & xác định thành phần (98%)",
+      "subjectId": "ai",
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/notes/ai/note_ai_01_fol.json",
+      "images": []
+    },
+    {
+      "id": "note_ai_02_cnf",
+      "title": "2. Chuyển đổi CNF & kiểm tra tương đương / valid / satisfiable (96%)",
+      "subjectId": "ai",
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/notes/ai/note_ai_02_cnf.json",
+      "images": []
+    },
+    {
+      "id": "note_ai_03_complexity",
+      "title": "3. Tính chất & độ phức tạp của BFS / DFS / DLS / IDS / UCS (95%)",
+      "subjectId": "ai",
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/notes/ai/note_ai_03_complexity.json",
+      "images": []
+    },
+    {
+      "id": "note_ai_04_search_trace",
+      "title": "4. Duyệt cây/đồ thị bằng $A^*$, Greedy Best-First, UCS, DLS hoặc IDS (92%)",
+      "subjectId": "ai",
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/notes/ai/note_ai_04_search_trace.json",
+      "images": []
+    },
+    {
+      "id": "note_ai_05_agent_env",
+      "title": "5. Mô hình tác tử & phân loại đặc điểm môi trường (92%)",
+      "subjectId": "ai",
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/notes/ai/note_ai_05_agent_env.json",
+      "images": []
+    },
+    {
+      "id": "note_ai_06_csp",
+      "title": "6. Thỏa mãn ràng buộc (CSP) (88%)",
+      "subjectId": "ai",
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/notes/ai/note_ai_06_csp.json",
+      "images": []
+    },
+    {
+      "id": "note_ai_07_minimax_alphabeta",
+      "title": "7. Tìm kiếm đối kháng (Minimax & Cắt tỉa $\\alpha - \\beta$) (85%)",
+      "subjectId": "ai",
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/notes/ai/note_ai_07_minimax_alphabeta.json",
+      "images": []
+    },
+    {
+      "id": "note_ai_08_ml_knn_nb",
+      "title": "8. Học máy (k-NN, Overfitting, Supervised vs Unsupervised, Naïve Bayes) (85%)",
+      "subjectId": "ai",
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/notes/ai/note_ai_08_ml_knn_nb.json",
+      "images": []
+    },
+    {
+      "id": "note_ai_09_resolution_rbs",
+      "title": "9. Suy diễn, Hợp giải Robinson, Horn & Hệ luật (82%)",
+      "subjectId": "ai",
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/notes/ai/note_ai_09_resolution_rbs.json",
+      "images": []
+    },
+    {
+      "id": "note_ai_10_history_ai",
+      "title": "10. Tổng quan lịch sử AI, 4 trường phái & nền tảng khoa học (78%)",
+      "subjectId": "ai",
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/notes/ai/note_ai_10_history_ai.json",
+      "images": []
+    },
+    {
+      "id": "note_ai_11_kr_fuzzy",
+      "title": "11. Biểu diễn tri thức & Logic mờ (65%)",
+      "subjectId": "ai",
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/notes/ai/note_ai_11_kr_fuzzy.json",
+      "images": []
+    },
+    {
+      "id": "note_ai_12_checklist_5phut",
+      "title": "Checklist 5 phút: 4 góc khuất phụ săn điểm 9–10",
+      "subjectId": "ai",
+      "contributor": "DANGTHANH2k7",
+      "updatedAt": "2026-12-24",
+      "path": "data/notes/ai/note_ai_12_checklist_5phut.json",
+      "images": []
+    }
+  ],
   "images": []
 }

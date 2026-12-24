@@ -1,0 +1,10 @@
+{
+  "id": "note_ai_02_cnf",
+  "subjectId": "ai",
+  "topic": "2. Chuyển đổi CNF & kiểm tra tương đương / valid / satisfiable (96%)",
+  "content": "## 2. Chuyển đổi CNF & kiểm tra tương đương / valid / satisfiable / diễn dịch $I$ (96%)\n\n- **Bảng chân trị 5 toán tử cốt lõi:** chỉ cần nhớ vị trí \"lẻ loi\" — $\\land$ chỉ `True` khi `(T, T)`; $\\lor$ chỉ `False` khi `(F, F)`; $P \\to Q$ chỉ `False` khi `(T, F)`; $P \\leftrightarrow Q$ `True` khi cùng giá trị.\n- **Các luật tương đương bắt buộc:**\n  - Khử kéo theo & tương đương: $A \\to B \\equiv \\neg A \\lor B$; $A \\leftrightarrow B \\equiv (A \\to B) \\land (B \\to A)$.\n  - Phủ định kép: $\\neg(\\neg A) \\equiv A$.\n  - De Morgan: $\\neg(A \\lor B) \\equiv \\neg A \\land \\neg B$; $\\neg(A \\land B) \\equiv \\neg A \\lor \\neg B$.\n  - Phân phối: $A \\lor (B \\land C) \\equiv (A \\lor B) \\land (A \\lor C)$ (và chiều ngược lại).\n- **Quy trình 3 bước đưa về dạng chuẩn hội (CNF):** *(hội $\\land$ của các câu tuyển $\\lor$ — ngược với DNF là tuyển của các hội)*\n  1. Khử hết $\\leftrightarrow$ và $\\to$.\n  2. Đẩy phủ định $\\neg$ vào sát nguyên tử bằng De Morgan và bỏ phủ định kép.\n  3. Dùng luật phân phối $\\lor$ lên $\\land$ (và kết hợp/giao hoán rút gọn trùng lặp).\n- **Phân loại ngữ nghĩa của công thức:**\n  - **Valid (đúng đắn):** đúng trong **mọi** mô hình. *(Mẹo thử nhanh: giả sử công thức Sai rồi tìm mâu thuẫn).*\n  - **Satisfiable (thỏa mãn được):** đúng trong **ít nhất 1** mô hình (lưu ý: `valid` là trường hợp con của `satisfiable`; nếu vừa có dòng `True` vừa có dòng `False` thì là **satisfiable nhưng not valid**).\n  - **Unsatisfiable (không thỏa mãn được / mâu thuẫn):** sai trong **mọi** mô hình.",
+  "order": 1,
+  "contributor": "DANGTHANH2k7",
+  "shared": true,
+  "updatedAt": 1798109707162
+}

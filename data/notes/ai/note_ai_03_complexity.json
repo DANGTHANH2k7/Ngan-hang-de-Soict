@@ -1,0 +1,10 @@
+{
+  "id": "note_ai_03_complexity",
+  "subjectId": "ai",
+  "topic": "3. Tính chất & độ phức tạp của BFS / DFS / DLS / IDS / UCS (95%)",
+  "content": "## 3. Tính chất & độ phức tạp của BFS / DFS / DLS / IDS / UCS (95%)\n\nThuộc lòng **Bảng Slide 57** *(bảng đề trắc nghiệm HUST bám sát)*:\n\n| Tiêu chí | BFS | UCS | DFS | DLS | IDS |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| **Hoàn chỉnh (Complete)?** | Có | Có* | Không | Không | Có |\n| **Thời gian (Time)** | $O(b^{d+1})$ | $O(b^{\\lceil C^*/\\varepsilon \\rceil})$ | $O(b^m)$ | $O(b^l)$ | $O(b^{d+1})$ |\n| **Bộ nhớ (Space)** | $O(b^{d+1})$ | $O(b^{\\lceil C^*/\\varepsilon \\rceil})$ | $O(bm)$ | $O(bl)$ | $O(bd)$ |\n| **Tối ưu (Optimal)?** | Có* (chi phí bước bằng nhau) | Có* (chi phí bước $> 0$) | Không | Không | Có* (chi phí bước bằng nhau) |\n\n**Lưu ý khi làm đề:**\n\n- $b$: hệ số phân nhánh tối đa; $d$: độ sâu lời giải nông nhất; $m$: độ sâu tối đa của cây (có thể $\\infty$); $l$: giới hạn độ sâu; $C^*$: chi phí lời giải tối ưu; $\\varepsilon > 0$: chi phí bước tối thiểu.\n- **Khác biệt nhỏ giữa tài liệu đọc và Slide 57:** tài liệu đọc viết BFS là $O(b^d)$, nhưng Slide 57 và đáp án trắc nghiệm thường chọn **$O(b^{d+1})$** cho cả Thời gian và Bộ nhớ của BFS (và $O(bm)$ cho DFS, $O(bd)$ cho IDS).\n- **Công thức số nút IDS:** $N_{\\text{DLS}} = b^0 + b^1 + \\dots + b^d$; $N_{\\text{IDS}} = (d+1)b^0 + db^1 + \\dots + 1\\cdot b^d$ (lãng phí ở tầng gần gốc không đáng kể, vd: $b=10, d=5$ chỉ chênh ~11%).\n- **Điều kiện hoàn chỉnh của UCS:** chi phí mỗi cạnh phải $\\ge \\varepsilon > 0$ (tránh lặp vô hạn với cạnh $0$ hoặc âm).",
+  "order": 2,
+  "contributor": "DANGTHANH2k7",
+  "shared": true,
+  "updatedAt": 1798109707162
+}
