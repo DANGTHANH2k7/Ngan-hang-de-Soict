@@ -30,7 +30,16 @@ jobs:
               });
             }
 
-            for (const f of walk('data').filter((x) => x.endsWith('.json'))) {
+            const dataFiles = walk('data').filter((x) => x.endsWith('.json'));
+            const knownSubjects = new Set();
+            for (const f of dataFiles.filter((x) => x.includes('data/subjects/'))) {
+              try {
+                const s = JSON.parse(fs.readFileSync(f, 'utf8'));
+                if (s && s.id) knownSubjects.add(s.id);
+              } catch {}
+            }
+
+            for (const f of dataFiles) {
               try {
                 const parsed = JSON.parse(fs.readFileSync(f, 'utf8'));
                 if (f.includes('data/subjects/')) {
@@ -42,6 +51,8 @@ jobs:
                   } else {
                     if (!parsed.exam.id || !parsed.exam.subjectId || !parsed.exam.name) {
                       errors.push(f + ': exam thiếu id, subjectId hoặc name');
+                    } else if (!knownSubjects.has(parsed.exam.subjectId)) {
+                      warnings.push(f + ': chưa có data/subjects/' + parsed.exam.subjectId + '.json trong repo');
                     }
                     const seen = new Set();
                     for (const q of parsed.questions) {
@@ -56,6 +67,11 @@ jobs:
                       if (!q.source_ref) warnings.push(f + ' [' + q.id + ']: thiếu source_ref');
                       if (q.needs_review) warnings.push(f + ' [' + q.id + ']: needs_review = true');
                     }
+                  }
+                }
+                if (f.includes('data/notes/')) {
+                  if (parsed.subjectId && !knownSubjects.has(parsed.subjectId)) {
+                    warnings.push(f + ': chưa có data/subjects/' + parsed.subjectId + '.json trong repo');
                   }
                 }
               } catch (e) {
