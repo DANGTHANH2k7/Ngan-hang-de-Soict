@@ -27,7 +27,7 @@
       "imageKey": "",
       "needs_review": false,
       "answer": "A",
-      "explanation": "Cấu trúc \"All A are B\" chuyển sang FOL dùng lượng từ $\\forall$ đi với phép kéo theo $\\to$.",
+      "explanation": "Cấu trúc **\"All A are B\"** trong logic vị từ (FOL) dùng lượng từ $\\forall$ đi với phép kéo theo $\\to$: $\\forall x : boy(x) \\to cool(x)$.\n- **A đúng:** đúng cả ngữ nghĩa lẫn cú pháp vị từ `cool(x)`.\n- **B sai:** dùng tương đương $\\leftrightarrow$ (tự động kéo ngược \"ai cool cũng là boy\").\n- **C sai:** sai cú pháp FOL — viết `(cool, x)` là cặp/bộ, không phải lời gọi vị từ `cool(x)`.\n- **D sai:** dùng phép hội $\\land$ (sẽ thành \"mọi đối tượng $x$ vừa là boy vừa cool\").",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 1 (trùng tr. 6).",
       "confidence": "high",
       "status": "approved"
