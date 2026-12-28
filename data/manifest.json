@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-28",
   "subjects": [
     {
       "id": "ai",
@@ -12,13 +12,137 @@
   ],
   "exams": [
     {
+      "id": "ai_20171_1",
+      "title": "AI 20171 — bộ 1",
+      "subjectId": "ai",
+      "count": 4,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-28",
+      "rev": "e6617c5",
+      "path": "data/exams/ai/ai_20171_1.json",
+      "images": [
+        {
+          "key": "img_ai_20171_1_02",
+          "path": "images/img_ai_20171_1_02.png"
+        }
+      ]
+    },
+    {
+      "id": "ai_20171_2",
+      "title": "AI 20171 — bộ 2",
+      "subjectId": "ai",
+      "count": 4,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-28",
+      "rev": "e6617c5",
+      "path": "data/exams/ai/ai_20171_2.json",
+      "images": [
+        {
+          "key": "img_ai_20171_2_02",
+          "path": "images/img_ai_20171_2_02.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai_20181_01",
+      "title": "AI 20181 — mã đề 01",
+      "subjectId": "ai",
+      "count": 4,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-28",
+      "rev": "e6617c5",
+      "path": "data/exams/ai/ai_20181_01.json",
+      "images": [
+        {
+          "key": "img_ai_20181_01_02",
+          "path": "images/img_ai_20181_01_02.png"
+        }
+      ]
+    },
+    {
+      "id": "ai_20181_le",
+      "title": "AI 20181 — đề lẻ",
+      "subjectId": "ai",
+      "count": 4,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-28",
+      "rev": "e6617c5",
+      "path": "data/exams/ai/ai_20181_le.json",
+      "images": [
+        {
+          "key": "img_ai_20181_le_02",
+          "path": "images/img_ai_20181_le_02.png"
+        }
+      ]
+    },
+    {
+      "id": "ai_20191",
+      "title": "AI 20191 — đề chẵn",
+      "subjectId": "ai",
+      "count": 4,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-28",
+      "rev": "e6617c5",
+      "path": "data/exams/ai/ai_20191.json",
+      "images": [
+        {
+          "key": "img_ai_20191_02",
+          "path": "images/img_ai_20191_02.png"
+        }
+      ]
+    },
+    {
+      "id": "ai_20201",
+      "title": "AI 20201 — đề chẵn",
+      "subjectId": "ai",
+      "count": 4,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-28",
+      "rev": "e6617c5",
+      "path": "data/exams/ai/ai_20201.json",
+      "images": [
+        {
+          "key": "img_ai_20201_02",
+          "path": "images/img_ai_20201_02.png"
+        }
+      ]
+    },
+    {
+      "id": "ai_20211",
+      "title": "AI 20211 — trắc nghiệm",
+      "subjectId": "ai",
+      "count": 30,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-28",
+      "rev": "e6617c5",
+      "path": "data/exams/ai/ai_20211.json",
+      "images": [
+        {
+          "key": "img_ai_20211_03",
+          "path": "images/img_ai_20211_03.png"
+        },
+        {
+          "key": "img_ai_20211_09",
+          "path": "images/img_ai_20211_09.png"
+        },
+        {
+          "key": "img_ai_20211_08",
+          "path": "images/img_ai_20211_08.png"
+        },
+        {
+          "key": "img_ai_20211_21",
+          "path": "images/img_ai_20211_21.png"
+        }
+      ]
+    },
+    {
       "id": "ai_20221",
       "title": "AI cuối kì 20221",
       "subjectId": "ai",
       "count": 54,
       "contributor": "DangThanh",
-      "updatedAt": "2026-12-25",
-      "rev": "5b83e06",
+      "updatedAt": "2026-12-28",
+      "rev": "e6617c5",
       "path": "data/exams/ai/ai_20221.json",
       "images": [
         {
@@ -201,6 +325,46 @@
     }
   ],
   "images": [
+    {
+      "key": "img_ai_20171_1_02",
+      "path": "images/img_ai_20171_1_02.png"
+    },
+    {
+      "key": "img_ai_20171_2_02",
+      "path": "images/img_ai_20171_2_02.webp"
+    },
+    {
+      "key": "img_ai_20181_01_02",
+      "path": "images/img_ai_20181_01_02.png"
+    },
+    {
+      "key": "img_ai_20181_le_02",
+      "path": "images/img_ai_20181_le_02.png"
+    },
+    {
+      "key": "img_ai_20191_02",
+      "path": "images/img_ai_20191_02.png"
+    },
+    {
+      "key": "img_ai_20201_02",
+      "path": "images/img_ai_20201_02.png"
+    },
+    {
+      "key": "img_ai_20211_03",
+      "path": "images/img_ai_20211_03.png"
+    },
+    {
+      "key": "img_ai_20211_08",
+      "path": "images/img_ai_20211_08.png"
+    },
+    {
+      "key": "img_ai_20211_09",
+      "path": "images/img_ai_20211_09.png"
+    },
+    {
+      "key": "img_ai_20211_21",
+      "path": "images/img_ai_20211_21.png"
+    },
     {
       "key": "img_ai_20221_02",
       "path": "images/img_ai_20221_02.png"
