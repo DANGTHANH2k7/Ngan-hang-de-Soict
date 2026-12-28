@@ -1,0 +1,150 @@
+{
+  "exam": {
+    "id": "ai_20201",
+    "subjectId": "ai",
+    "name": "AI 20201 — đề chẵn",
+    "minutes": 100,
+    "createdAt": 1798463834249
+  },
+  "questions": [
+    {
+      "id": "ai_20201_01",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 2: Tác tử thông minh",
+      "topic": "Mô tả môi trường công việc (PEAS)",
+      "question_type": "Phân tích tình huống PEAS",
+      "classifications": [
+        {
+          "chapter": "Chương 2: Tác tử thông minh",
+          "topic": "Mô tả môi trường công việc (PEAS)",
+          "question_type": "Phân tích tình huống PEAS"
+        },
+        {
+          "chapter": "Chương 5: Học máy",
+          "topic": "Khả năng tổng quát hóa, Overfitting và Underfitting",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(2 điểm): Trả lời các câu hỏi lý thuyết sau: 1.(1 điểm) Xét bài toán thiết kế một Tác tử nhận dạng cảm xúc (vui, buồn, bình thường) khuôn mặt của người A trong mỗi bức ảnh từ mạng xã hội facebook, mô tả 4 yếu tố PEAS (Performance measure – Environment – Actuators - Sensors) môi trường hoạt động của tác tử đó? 2.(1 điểm) Mô tả hiện tượng overfitting trong học máy và chỉ ra ít nhất 2 nguyên nhân?",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "1. Mô tả 4 yếu tố PEAS của Tác tử nhận dạng cảm xúc khuôn mặt người A từ ảnh trên Facebook:\n- P (Performance measure - Tiêu chí đánh giá hiệu quả hoạt động): Độ chính xác phân loại đúng cảm xúc (vui, buồn, bình thường) của người A; giảm thiểu tỷ lệ nhận dạng sai hoặc bỏ sót khuôn mặt người A (khi ảnh có nhiều người); tốc độ xử lý nhanh và hoạt động ổn định dưới các điều kiện ánh sáng, góc chụp, độ phân giải khác nhau.\n- E (Environment - Môi trường xung quanh): Các bức ảnh đăng tải trên mạng xã hội Facebook (chứa khuôn mặt người A, có thể kèm khuôn mặt người khác, nền cảnh phức tạp, độ sáng/góc nghiêng/biểu cảm đa dạng, vật che khuất hoặc chất lượng nén ảnh khác nhau) và hệ thống dữ liệu ảnh của Facebook.\n- A (Actuators - Các bộ phận hành động): Bộ xuất nhãn kết quả cảm xúc (vui, buồn, bình thường), cơ chế gắn thẻ/hiển thị kết quả lên giao diện người dùng hoặc lưu trữ vào cơ sở dữ liệu phân tích.\n- S (Sensors - Các bộ phận cảm biến): Bộ thu nhận/đọc dữ liệu ảnh đầu vào (tệp ảnh số, ma trận điểm ảnh RGB từ nguồn Facebook).\n\n2. Hiện tượng overfitting trong học máy và ít nhất 2 nguyên nhân:\n- Mô tả hiện tượng overfitting (quá khớp): Theo tài liệu môn học, hàm/mô hình h được gọi là overfitting (so với hàm g) nếu h đạt độ chính xác cao hơn g trên dữ liệu huấn luyện (training data), nhưng lại cho kết quả tồi hơn g khi dự đoán trên dữ liệu mới (dữ liệu kiểm tra / dữ liệu tương lai). Hiện tượng này xảy ra khi mô hình học quá chi tiết bộ dữ liệu huấn luyện (kể cả các chi tiết ngẫu nhiên, dữ liệu nhiễu hoặc bất thường), dẫn đến suy giảm khả năng tổng quát hóa.\n- Ít nhất 2 nguyên nhân gây ra overfitting:\n  + Mô hình quá phức tạp (có quá nhiều tham số, bậc hàm quá cao hoặc cấu trúc quá sâu) so với lượng dữ liệu hoặc bản chất bài toán.\n  + Dữ liệu huấn luyện quá ít hoặc chứa nhiều dữ liệu nhiễu (noise), dữ liệu bất thường (outliers) khiến mô hình học thuộc cả nhiễu thay vì quy luật chung.\n  + (Ngoài ra: huấn luyện quá nhiều vòng lặp hoặc thiếu các kỹ thuật điều chuẩn/cắt tỉa).",
+      "source_ref": "L2-Tac-tu_Hnew.pdf; L12_Gioi thieu ve hoc may.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20201",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20201_02",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Tìm kiếm có thông tin (Greedy Best-First, A*, heuristic)",
+      "question_type": "Truy vết thuật toán",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm có thông tin (Greedy Best-First, A*, heuristic)",
+          "question_type": "Truy vết thuật toán"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(3 điểm): Xét bài toán tìm kiếm trên đồ thị như sau: S là trạng thái xuất phát, G là các trạng thái đích. Mỗi cạnh nối 2 đỉnh có chi phí như trên hình vẽ (Ví dụ: cạnh SA chi phí là 50). Mỗi nút có giá trị ước lượng đến đích như hình vẽ (Ví dụ: S đến đích là 50). Yêu cầu: Sử dụng giải thuật tìm kiếm A*, hãy diễn giải chi tiết quá trình tìm kiếm đường đi từ S đến đích G. Trong đó nêu rõ thứ tự xét duyệt các nút, cấu trúc Fringe (lưu tập đỉnh ứng viên), Closed (lưu tập đỉnh đã duyệt) và các phần tử trong 2 cấu trúc này trong quá trình duyệt đồ thị. Yêu cầu tính rõ điểm để quyết định thứ tự duyệt. Hướng dẫn trình bày: Bước1: Closed: rỗng Fringe: S(50 = 0+50) Bước 2: ….\n\n[Hình: đồ thị có hướng, chi phí trên cạnh và heuristic trong nút.] Dữ liệu chép từ hình: h(S)=50, h(A)=20, h(B)=20, h(C)=20, h(D)=50, h(E)=10, h(F)=50, h(G)=0, h(H)=50, h(I)=80, h(M)=50, h(N)=50. Các cạnh (nguồn → đích: chi phí): S→B:20; S→A:50; S→C:10; B→H:10; C→A:20; A→D:40; A→G:70; D→M:50; H→F:70; H→G:30; H→E:10; F→N:50; N→E:50; E→I:10; G→M:50.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "Giải thuật tìm kiếm A* sử dụng hàm đánh giá f(n) = g(n) + h(n), trong đó g(n) là chi phí đường đi thực tế từ nút gốc S đến n, h(n) là chi phí ước lượng từ n đến đích G. Thuật toán dừng khi lấy nút đích G ra khỏi Fringe. Khi duyệt đồ thị (Graph Search), nếu sinh ra đỉnh đã có trong Fringe với chi phí f nhỏ hơn thì cập nhật lại giá trị tốt hơn trong Fringe.\n\nQuá trình tìm kiếm từng bước:\n- Bước 1 (Khởi tạo):\n  Closed: rỗng\n  Fringe: S(50 = 0 + 50)\n\n- Bước 2: Lấy nút có f nhỏ nhất trong Fringe là S(50). S ≠ G, đưa S vào Closed. Mở rộng S:\n  + B: g(B) = 0 + 20 = 20, h(B) = 20 ⇒ f(B) = 20 + 20 = 40\n  + A: g(A) = 0 + 50 = 50, h(A) = 20 ⇒ f(A) = 50 + 20 = 70\n  + C: g(C) = 0 + 10 = 10, h(C) = 20 ⇒ f(C) = 10 + 20 = 30\n  Closed: {S}\n  Fringe: C(30 = 10 + 20), B(40 = 20 + 20), A(70 = 50 + 20)\n\n- Bước 3: Lấy nút có f nhỏ nhất trong Fringe là C(30). C ≠ G, đưa C vào Closed. Mở rộng C:\n  + A (qua C): g(A) = 10 + 20 = 30, h(A) = 20 ⇒ f(A) = 30 + 20 = 50. Vì 50 < 70 (A cũ trong Fringe) nên cập nhật A trong Fringe thành A(50 = 30 + 20).\n  Closed: {S, C}\n  Fringe: B(40 = 20 + 20), A(50 = 30 + 20)\n\n- Bước 4: Lấy nút có f nhỏ nhất trong Fringe là B(40). B ≠ G, đưa B vào Closed. Mở rộng B:\n  + H: g(H) = 20 + 10 = 30, h(H) = 50 ⇒ f(H) = 30 + 50 = 80\n  Closed: {S, C, B}\n  Fringe: A(50 = 30 + 20), H(80 = 30 + 50)\n\n- Bước 5: Lấy nút có f nhỏ nhất trong Fringe là A(50). A ≠ G, đưa A vào Closed. Mở rộng A:\n  + D: g(D) = 30 + 40 = 70, h(D) = 50 ⇒ f(D) = 70 + 50 = 120\n  + G: g(G) = 30 + 70 = 100, h(G) = 0 ⇒ f(G) = 100 + 0 = 100\n  Closed: {S, C, B, A}\n  Fringe: H(80 = 30 + 50), G(100 = 100 + 0), D(120 = 70 + 50)\n\n- Bước 6: Lấy nút có f nhỏ nhất trong Fringe là H(80). H ≠ G, đưa H vào Closed. Mở rộng H:\n  + F: g(F) = 30 + 70 = 100, h(F) = 50 ⇒ f(F) = 100 + 50 = 150\n  + G (qua H): g(G) = 30 + 30 = 60, h(G) = 0 ⇒ f(G) = 60 + 0 = 60. Vì 60 < 100 (G cũ trong Fringe) nên cập nhật G trong Fringe thành G(60 = 60 + 0).\n  + E: g(E) = 30 + 10 = 40, h(E) = 10 ⇒ f(E) = 40 + 10 = 50\n  Closed: {S, C, B, A, H}\n  Fringe: E(50 = 40 + 10), G(60 = 60 + 0), D(120 = 70 + 50), F(150 = 100 + 50)\n\n- Bước 7: Lấy nút có f nhỏ nhất trong Fringe là E(50). E ≠ G, đưa E vào Closed. Mở rộng E:\n  + I: g(I) = 40 + 10 = 50, h(I) = 80 ⇒ f(I) = 50 + 80 = 130\n  Closed: {S, C, B, A, H, E}\n  Fringe: G(60 = 60 + 0), D(120 = 70 + 50), I(130 = 50 + 80), F(150 = 100 + 50)\n\n- Bước 8: Lấy nút có f nhỏ nhất trong Fringe là G(60). Kiểm tra đích: G là trạng thái đích ⇒ Thuật toán DỪNG.\n  Closed: {S, C, B, A, H, E, G}\n  Fringe còn lại: D(120 = 70 + 50), I(130 = 50 + 80), F(150 = 100 + 50)\n\nKết luận:\n- Thứ tự xét duyệt các nút: S → C → B → A → H → E → G.\n- Đường đi tìm được: S → B → H → G với tổng chi phí là 60.",
+      "source_ref": "L4-Tim kiem voi tri thu bo sung.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20201",
+      "subjectId": "ai",
+      "imageKey": "img_ai_20201_02",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20201_03",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Suy diễn và chứng minh mệnh đề (Modus Ponens, tiến/lùi, hợp giải)",
+      "question_type": "Chứng minh / suy diễn logic",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Suy diễn và chứng minh mệnh đề (Modus Ponens, tiến/lùi, hợp giải)",
+          "question_type": "Chứng minh / suy diễn logic"
+        },
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Dạng chuẩn CNF, DNF và dạng Horn",
+          "question_type": "Biến đổi tương đương / chuyển dạng chuẩn CNF"
+        },
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Logic mệnh đề (cú pháp, ngữ nghĩa, bảng chân lý)",
+          "question_type": "Dịch / biểu diễn câu sang logic"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(3 điểm) Vòng chung kết cuộc thi AI có 5 đội A, B, C, D, E để chọn ra đội vô địch. Khi hỏi 10 khán giả về kết quả, chúng ta có các dự đoán như sau:\nN1: C vô địch. B vô địch.\nN2: E vô địch. A không vô địch.\nN3: D vô địch. A không vô địch.\nN4: C không vô địch. E không vô địch.\nN5: E không vô địch. B vô địch.\nN6: Nếu C không vô địch thì E vô địch.\nN7: Nếu B không vô địch thì C vô địch.\nN8: Nếu A không vô địch thì D và E cũng không vô địch.\nN9: Nếu E không vô địch và C vô địch thì B không vô địch.\nN10: B không vô địch hoặc E không vô địch.\nBiết rằng: Với 5 người đầu (N1-5), trong 2 câu trả lời của mỗi người có 1 câu đúng và một câu sai. Với 5 người sau (N6-10), các dự đoán đều đúng.\n1. (1 điểm) Biểu diễn các dự đoán của mỗi người trên bằng 1 biểu thức logic định đề với các ký hiệu mệnh đề như sau: A = A vô địch; B = B vô địch; C = C vô địch; D = D vô địch; E = E vô địch.\nGợi ý: N5: E không vô địch. B vô địch $\\Rightarrow (E \\land B) \\lor (\\neg E \\land \\neg B)$.\n2. (1 điểm) Chuyển các biểu thức logic định đề về dạng chuẩn kết hợp.\n3. (1 điểm) Chứng minh: C vô địch bằng phương pháp hợp giải.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "1. Biểu diễn các dự đoán của 10 người theo logic định đề:\n- Nhóm 5 người đầu (N1–N5: mỗi người có 1 câu đúng và 1 câu sai):\n  + N1 (C và B): (C ∧ ¬B) ∨ (¬C ∧ B)\n  + N2 (E và ¬A): (E ∧ A) ∨ (¬E ∧ ¬A)\n  + N3 (D và ¬A): (D ∧ A) ∨ (¬D ∧ ¬A)\n  + N4 (¬C và ¬E): (¬C ∧ E) ∨ (C ∧ ¬E)\n  + N5 (¬E và B): (E ∧ B) ∨ (¬E ∧ ¬B)\n- Nhóm 5 người sau (N6–N10: các dự đoán đều đúng):\n  + N6: ¬C ⇒ E\n  + N7: ¬B ⇒ C\n  + N8: ¬A ⇒ (¬D ∧ ¬E)\n  + N9: (¬E ∧ C) ⇒ ¬B\n  + N10: ¬B ∨ ¬E\n\n2. Chuyển các biểu thức logic định đề về dạng chuẩn kết hợp (CNF):\n- Với N1–N5 (áp dụng luật phân phối (X ∧ Y) ∨ (Z ∧ W) ≡ (X ∨ Z) ∧ (X ∨ W) ∧ (Y ∨ Z) ∧ (Y ∨ W) và loại bỏ các mệnh đề luôn đúng chứa cặp đối ngẫu):\n  + N1: (C ∨ B) ∧ (¬C ∨ ¬B)\n  + N2: (E ∨ ¬A) ∧ (¬E ∨ A)\n  + N3: (D ∨ ¬A) ∧ (¬D ∨ A)\n  + N4: (¬C ∨ ¬E) ∧ (C ∨ E)\n  + N5: (E ∨ ¬B) ∧ (¬E ∨ B)\n- Với N6–N10 (khử kéo theo X ⇒ Y ≡ ¬X ∨ Y, dùng De Morgan và luật phân phối):\n  + N6: C ∨ E\n  + N7: B ∨ C\n  + N8: A ∨ (¬D ∧ ¬E) ≡ (A ∨ ¬D) ∧ (A ∨ ¬E)\n  + N9: ¬(¬E ∧ C) ∨ ¬B ≡ E ∨ ¬C ∨ ¬B\n  + N10: ¬B ∨ ¬E\n\n3. Chứng minh “C vô địch” (C) bằng phương pháp hợp giải (phản chứng):\n- Bước 1: Phủ định kết luận cần chứng minh C, thu được mệnh đề (M0): ¬C, thêm vào tập mệnh đề CNF.\n- Bước 2: Áp dụng liên tiếp luật hợp giải:\n  1. Hợp giải (M0): ¬C với mệnh đề từ N6: (C ∨ E) (triệt tiêu ¬C, C) ⇒ thu được (M1): E.\n  2. Hợp giải (M0): ¬C với mệnh đề từ N7: (B ∨ C) (triệt tiêu ¬C, C) ⇒ thu được (M2): B.\n  3. Hợp giải (M2): B với mệnh đề từ N10: (¬B ∨ ¬E) (triệt tiêu B, ¬B) ⇒ thu được (M3): ¬E.\n  4. Hợp giải (M1): E với (M3): ¬E (triệt tiêu E, ¬E) ⇒ thu được {} (mệnh đề rỗng / mâu thuẫn).\n- Kết luận: Xuất hiện mâu thuẫn {}, chứng tỏ giả thiết phản chứng ¬C là sai. Vậy C vô địch là ĐÚNG.",
+      "source_ref": "L9_Logic dinh de_Phan 1.pdf; L10_Logic dinh de_Phan 2.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20201",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20201_04",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 5: Học máy",
+      "topic": "Phân lớp Naïve Bayes và ứng dụng phân loại văn bản",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 5: Học máy",
+          "topic": "Phân lớp Naïve Bayes và ứng dụng phân loại văn bản",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(2 điểm): Cho tập dữ liệu như sau:\n\n| No. | F1 | F2 | F3 | Y |\n| --- | --- | --- | --- | --- |\n| 1 | A | S | D | 1 |\n| 2 | A | S | D | 0 |\n| 3 | A | S | D | 1 |\n| 4 | A | U | I | 0 |\n| 5 | A | S | I | 1 |\n| 6 | B | U | I | 0 |\n| 7 | B | U | I | 1 |\n| 8 | B | U | D | 0 |\n| 9 | B | S | D | 0 |\n| 10 | B | S | I | 1 |\n\n Trong đó, mỗi hàng là một điểm dữ liệu được biểu diễn bởi các thuộc tính F1, F2, F3 và nhãn Y. Miền giá trị của các thuộc tính đầu vào F1 là {A,B}, F2 là {S,U}, F3 là {D,I}, miền giá trị thuộc tính phân loại Y là {1, 0}. Áp dụng giải thuật phân loại Naïve Bayes, hãy diễn giải chi tiết quá trình phân loại (xác định nhãn lớp) của ví dụ đầu vào (F1=A, F2=U, F3=D).",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "Áp dụng giải thuật phân loại Naïve Bayes với giả thuyết các thuộc tính độc lập có điều kiện đối với từng nhãn lớp:\nc_NB = argmax_{c_i ∈ {0, 1}} P(Y = c_i) · ∏ P(z_j | Y = c_i)\n     = argmax_{c_i ∈ {0, 1}} P(c_i) · P(F1 = A | c_i) · P(F2 = U | c_i) · P(F3 = D | c_i)\n\nBước 1: Giai đoạn học (Training phase) — Tính xác suất tiên nghiệm P(Y = c_i) trên tập dữ liệu gồm 10 điểm dữ liệu:\n- Lớp Y = 1: gồm 5 mẫu (các dòng 1, 3, 5, 7, 10) ⇒ P(Y = 1) = 5 / 10 = 0.5\n- Lớp Y = 0: gồm 5 mẫu (các dòng 2, 4, 6, 8, 9) ⇒ P(Y = 0) = 5 / 10 = 0.5\n\nBước 2: Giai đoạn học — Tính xác suất có điều kiện của từng giá trị thuộc tính trong ví dụ đầu vào z = (F1 = A, F2 = U, F3 = D) đối với mỗi phân lớp:\n- Đối với lớp Y = 1 (5 mẫu: 1, 3, 5, 7, 10):\n  + P(F1 = A | Y = 1) = 3 / 5 = 0.6 (xuất hiện ở dòng 1, 3, 5)\n  + P(F2 = U | Y = 1) = 1 / 5 = 0.2 (xuất hiện ở dòng 7)\n  + P(F3 = D | Y = 1) = 2 / 5 = 0.4 (xuất hiện ở dòng 1, 3)\n- Đối với lớp Y = 0 (5 mẫu: 2, 4, 6, 8, 9):\n  + P(F1 = A | Y = 0) = 2 / 5 = 0.4 (xuất hiện ở dòng 2, 4)\n  + P(F2 = U | Y = 0) = 3 / 5 = 0.6 (xuất hiện ở dòng 4, 6, 8)\n  + P(F3 = D | Y = 0) = 3 / 5 = 0.6 (xuất hiện ở dòng 2, 8, 9)\n\nBước 3: Giai đoạn phân lớp (Classification phase) — Tính xác suất có thể xảy ra (likelihood) P(z | c_i) và giá trị P(c_i) · P(z | c_i) cho từng phân lớp:\n- Đối với phân lớp Y = 1:\n  + P(z | Y = 1) = (3 / 5) × (1 / 5) × (2 / 5) = 6 / 125 = 0.048\n  + P(Y = 1) · P(z | Y = 1) = 0.5 × 0.048 = 0.024\n- Đối với phân lớp Y = 0:\n  + P(z | Y = 0) = (2 / 5) × (3 / 5) × (3 / 5) = 18 / 125 = 0.144\n  + P(Y = 0) · P(z | Y = 0) = 0.5 × 0.144 = 0.072\n\n(Nếu chuẩn hóa xác suất hậu nghiệm: P(Y = 1 | z) = 0.024 / (0.024 + 0.072) = 0.25; P(Y = 0 | z) = 0.072 / (0.024 + 0.072) = 0.75).\n\nBước 4: Kết luận:\nVì P(Y = 0) · P(z | Y = 0) = 0.072 > P(Y = 1) · P(z | Y = 1) = 0.024, ví dụ đầu vào (F1 = A, F2 = U, F3 = D) được phân loại vào nhãn lớp 0.",
+      "source_ref": "L14_Naive Bayes.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20201",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    }
+  ]
+}

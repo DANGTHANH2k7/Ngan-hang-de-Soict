@@ -1,0 +1,1095 @@
+{
+  "exam": {
+    "id": "ai_20211",
+    "subjectId": "ai",
+    "name": "AI 20211 — trắc nghiệm",
+    "minutes": 90,
+    "createdAt": 1798463834249,
+    "timeLimitNote": "90 phút là thời lượng luyện mặc định; ảnh gốc không xác định tổng thời gian thi."
+  },
+  "questions": [
+    {
+      "id": "ai_20211_03",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Thỏa mãn ràng buộc (CSP, Backtracking, Forward Checking, AC-3)",
+      "question_type": "Đọc hình / bảng",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Thỏa mãn ràng buộc (CSP, Backtracking, Forward Checking, AC-3)",
+          "question_type": "Đọc hình / bảng"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Xét bài toán tô màu các bang của Australia sao cho mỗi bang được tô bởi một trong ba màu (đỏ, lục, lam), với điều kiện ràng buộc là hai bang liền kề nhau phải có màu khác nhau. Giả sử ta đã tô hai bang (WA và Q) như hình trên và màu hợp lệ còn lại của các bang như bảng tương ứng bên dưới. Cho biết các phát biểu sau đây, phát biểu nào SAI? [Hình: bản đồ và bảng miền màu của WA, NT, Q, NSW, V, SA, T.] Miền màu chép từ hình: WA={đỏ}, NT={lam}, Q={lục}, NSW={đỏ, lam}, V={đỏ, lục, lam}, SA={lam}, T={đỏ, lục, lam}. (Có thể chọn nhiều đáp án.)",
+      "options": [
+        "A. cạnh $(SA \\rightarrow NSW)$ là phù hợp.",
+        "B. cạnh $(NT \\rightarrow WA)$ là phù hợp.",
+        "C. cạnh $(NSW \\rightarrow SA)$ là phù hợp.",
+        "D. cạnh $(NT \\rightarrow T)$ là phù hợp."
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "C,D",
+      "explanation": "Theo định nghĩa trong đồ thị ràng buộc (CSP), một cạnh có hướng (X → Y) được gọi là phù hợp (consistent) khi và chỉ khi với mỗi giá trị x ∈ D(X), đều tồn tại ít nhất một giá trị y ∈ D(Y) sao cho ràng buộc giữa X và Y được thỏa mãn (X ≠ Y).\nXét từng phát biểu với miền giá trị đã cho WA={đỏ}, NT={lam}, Q={lục}, NSW={đỏ, lam}, V={đỏ, lục, lam}, SA={lam}, T={đỏ, lục, lam}:\n- A (SA → NSW): ĐÚNG. SA chỉ có giá trị {lam}, khi đó NSW có giá trị {đỏ} thỏa mãn lam ≠ đỏ.\n- B (NT → WA): ĐÚNG. NT chỉ có giá trị {lam}, khi đó WA có giá trị {đỏ} thỏa mãn lam ≠ đỏ.\n- C (NSW → SA): SAI. NSW có giá trị {lam}, nhưng SA chỉ có {lam}, không có giá trị nào trong D(SA) thỏa mãn lam ≠ lam. Để cạnh (NSW → SA) phù hợp thì cần loại bỏ giá trị lam khỏi D(NSW).\n- D (NT → T): SAI. Trên bản đồ Australia, Tasmania (T) là đảo tách biệt, không liền kề với Northern Territory (NT) nên không tồn tại cạnh ràng buộc (NT → T) trong đồ thị ràng buộc.",
+      "source_ref": "L6_Thoa_man_rang_buoc.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "low",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "img_ai_20211_03",
+      "status": "pending"
+    },
+    {
+      "id": "ai_20211_02",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Đánh giá chiến lược tìm kiếm",
+      "question_type": "So sánh / đánh giá chiến lược",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Đánh giá chiến lược tìm kiếm",
+          "question_type": "So sánh / đánh giá chiến lược"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Với phần lớn các bài toán thực tế, tìm kiếm sâu có độ phức tạp về mặt thời gian nhỏ hơn so với tìm kiếm rộng:",
+      "options": [
+        "A. False: tìm kiếm rộng có thời gian thực hiện bằng tìm kiếm sâu",
+        "B. False: tìm kiếm rộng có thời gian thực hiện nhỏ hơn so với tìm kiếm sâu",
+        "C. True"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "B",
+      "explanation": "Theo bảng so sánh các chiến lược tìm kiếm cơ bản (với b là hệ số phân nhánh tối đa, d là độ sâu lời giải tối ưu, m là độ sâu tối đa của cây tìm kiếm):\n- Độ phức tạp thời gian của Tìm kiếm theo chiều rộng (BFS) là O(b^(d+1)) (hoặc O(b^d)).\n- Độ phức tạp thời gian của Tìm kiếm theo chiều sâu (DFS) là O(b^m).\nVới phần lớn các bài toán thực tế, độ sâu tối đa m lớn hơn rất nhiều so với độ sâu lời giải nông nhất d (m ≫ d, thậm chí m = ∞), nên tìm kiếm rộng có thời gian thực hiện nhỏ hơn so với tìm kiếm sâu (lưu ý: DFS chỉ nhỏ hơn BFS về độ phức tạp bộ nhớ là O(bm) so với O(b^(d+1))).",
+      "source_ref": "L3-Tim-kiem-co-ban.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_01",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 5: Học máy",
+      "topic": "Thuật toán k-NN và các độ đo khoảng cách",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 5: Học máy",
+          "topic": "Thuật toán k-NN và các độ đo khoảng cách",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Phát biểu nào sau đây là đúng về thuật toán K-NN?",
+      "options": [
+        "A. Số lượng mẫu (tham số K) được sử dụng càng lớn thì độ chính xác càng cao",
+        "B. Chi phí lớn nhất của thuật toán nằm ở pha học mô hình",
+        "C. Càng nhiều thuộc tính được sử dụng để biểu diễn mỗi điểm dữ liệu thì càng khó thu được độ chính xác cao",
+        "D. k-NN chỉ sử dụng cho phân loại"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "C",
+      "explanation": "Xét các phát biểu về thuật toán K-NN:\n- A sai: Khi K quá lớn, thuật toán sẽ lan sang các điểm dữ liệu ở những vùng ít liên quan (gây underfitting), làm giảm độ chính xác.\n- B sai: K-NN là thuật toán học lười (lazy learning), pha học chỉ lưu trữ dữ liệu nên chi phí rất thấp; chi phí tính toán (thời gian và bộ nhớ) lớn nhất nằm ở pha phân loại/dự đoán.\n- C đúng: Khi số lượng thuộc tính biểu diễn mỗi điểm dữ liệu càng nhiều (đặc biệt khi xuất hiện nhiều thuộc tính không liên quan hoặc nhiễu), độ đo khoảng cách kém phân biệt và k-NN dễ cho kết quả kém/khó đạt độ chính xác cao.\n- D sai: k-NN được sử dụng cho cả bài toán phân loại (classification) và hồi quy/dự đoán (regression).",
+      "source_ref": "L13_KNN.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_04",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 1: Giới thiệu về Trí tuệ nhân tạo",
+      "topic": "Lịch sử tóm tắt của TTNT",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 1: Giới thiệu về Trí tuệ nhân tạo",
+          "topic": "Lịch sử tóm tắt của TTNT",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Thời kỳ khó khăn (1966-1973: the first AI winter) sau giai đoạn đầu của ngành TTNT gặp phải các vấn đề nào sau đây? (Có thể chọn nhiều đáp án.)",
+      "options": [
+        "A. Chưa có các hệ thống mạnh để thực hiện các nhiệm vụ có độ phức tạp tính toán lớn",
+        "B. Lý thuyết toán học, logic học chưa phát triển",
+        "C. Thiếu các nghiên cứu về các mạng nơ-ron nhân tạo",
+        "D. Thiếu các hệ thống lưu trữ dữ liệu lớn"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "A,C",
+      "explanation": "Theo mục Lịch sử tóm tắt của Trí tuệ nhân tạo, thời kỳ khó khăn thứ nhất (1966–1973: the first AI winter) gặp phải hai vấn đề chính được nêu rõ:\n- Các nhà nghiên cứu về TTNT nhận ra khó khăn về độ phức tạp tính toán (chưa có các hệ thống đủ mạnh để thực hiện các nhiệm vụ có độ phức tạp tính toán lớn) → A đúng.\n- Gần như không còn các nghiên cứu về các mạng nơ-ron nhân tạo (thiếu các nghiên cứu về mạng nơ-ron nhân tạo) → C đúng.\nPhương án B sai (nền tảng toán học, logic đã phát triển và giải thuật hợp giải Robinson ra đời năm 1965) và D không phải nguyên nhân được đề cập trong giai đoạn này.",
+      "source_ref": "L1-Gioi-thieu.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_06",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Tìm kiếm đối kháng (Minimax, Alpha-Beta)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm đối kháng (Minimax, Alpha-Beta)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả sử $v(n)$ thể hiện giá trị ước lượng của nút $n$. Trong quá trình tìm kiếm của giải thuật Alpha-Beta Pruning, nút $n$ có thể thuộc đường đi dẫn đến lời giải nếu ...",
+      "options": [
+        "A. $v(n)<\\mathrm{Alpha}$",
+        "B. $\\mathrm{Alpha}\\geq v(n)\\geq\\mathrm{Beta}$",
+        "C. $v(n)>\\mathrm{Beta}$",
+        "D. $\\mathrm{Alpha}\\leq v(n)\\leq\\mathrm{Beta}$"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "D",
+      "explanation": "Trong giải thuật cắt tỉa Alpha-Beta:\n- Alpha (α) là cận dưới tốt nhất (giá trị lớn nhất) tìm được cho người chơi MAX dọc theo đường đi từ gốc.\n- Beta (β) là cận trên tốt nhất (giá trị nhỏ nhất) tìm được cho người chơi MIN dọc theo đường đi từ gốc.\nMột nút n có thể thuộc đường đi dẫn đến lời giải nếu giá trị ước lượng v(n) của nó nằm trong cửa sổ khả thi: Alpha ≤ v(n) ≤ Beta. Nếu v(n) < Alpha thì MAX sẽ bỏ qua, còn nếu v(n) > Beta thì MIN sẽ không cho phép đi vào nhánh đó.",
+      "source_ref": "L5 -Tim kiem doi khang.pdf; Giải thích hàm Minimax trong Terminal",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_05",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 2: Tác tử thông minh",
+      "topic": "Kiến trúc các kiểu tác tử",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 2: Tác tử thông minh",
+          "topic": "Kiến trúc các kiểu tác tử",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Tác tử được xây dựng bởi:",
+      "options": [
+        "A. Kiến trúc và chương trình",
+        "B. Chuỗi nhận thức môi trường",
+        "C. Hàm tác tử",
+        "D. Kiến trúc"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "A",
+      "explanation": "Theo định nghĩa cấu trúc tác tử trong tài liệu môn học: Tác tử = Kiến trúc + Chương trình (Agent = Architecture + Program). Trong đó, kiến trúc là nền tảng phần cứng/thiết bị vật lý hoặc môi trường thực thi, còn chương trình tác tử là phần mềm cài đặt hàm tác tử để điều khiển hành động từ các nhận thức.",
+      "source_ref": "L2-Tac-tu_Hnew.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_09",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Thỏa mãn ràng buộc (CSP, Backtracking, Forward Checking, AC-3)",
+      "question_type": "Đọc hình / bảng",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Thỏa mãn ràng buộc (CSP, Backtracking, Forward Checking, AC-3)",
+          "question_type": "Đọc hình / bảng"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Sáu bang nước Úc được biểu diễn trên đồ thị, với hai bang có chung biên giới là hai đỉnh được nối với nhau như hình vẽ. Bài toán đặt ra là tô màu bản đồ các bang, mỗi bang được tô một trong ba màu (đỏ, xanh lá cây, xanh da trời), với ràng buộc hai bang có chung đường biên giới thì được tô bằng hai màu khác nhau. Xác định số các lời giải (cách tô màu) thỏa mãn ràng buộc của bài toán. [Hình: đồ thị sáu đỉnh WA, NT, Q, SA, NSW, V. Các cạnh vô hướng: WA–NT, WA–SA, NT–SA, NT–Q, SA–Q, Q–NSW, SA–NSW, SA–V, NSW–V.]",
+      "options": [
+        "A. 30",
+        "B. 6",
+        "C. 4",
+        "D. 15"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "B",
+      "explanation": "Xét đồ thị 6 bang lục địa của nước Úc (WA, NT, Q, SA, NSW, V) với 3 màu (đỏ, xanh lá cây, xanh da trời):\n- Bang SA nối cạnh trực tiếp với tất cả 5 bang còn lại (WA, NT, Q, NSW, V). Do đó, màu của SA phải khác màu của cả 5 bang kia.\n- Số cách chọn màu cho SA: 3 cách.\n- Với mỗi cách tô SA, 5 bang còn lại chỉ được phép sử dụng 2 màu còn lại.\n- Xét dây chuyền 5 bang còn lại WA – NT – Q – NSW – V:\n  + WA có 2 cách chọn màu.\n  + NT kề WA nên chỉ còn 1 cách chọn (khác màu WA).\n  + Q kề NT nên chỉ còn 1 cách chọn (khác màu NT, trùng màu WA).\n  + NSW kề Q nên chỉ còn 1 cách chọn (khác màu Q).\n  + V kề NSW nên chỉ còn 1 cách chọn (khác màu NSW).\n- Tổng số lời giải (cách tô màu) thỏa mãn là: 3 × 2 × 1 × 1 × 1 × 1 = 6.",
+      "source_ref": "Ôn tập Trí tuệ Nhân tạo; L6_Thoa_man_rang_buoc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "img_ai_20211_09",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_11",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Logic vị từ (FOL): cú pháp, ngữ nghĩa và lượng từ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Logic vị từ (FOL): cú pháp, ngữ nghĩa và lượng từ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Xét vị từ $\\exists x: Car(x)\\land Flat(RightTyre(x))$. Phát biểu nào sau đây đúng? (Có thể chọn nhiều đáp án.)",
+      "options": [
+        "A. $Car(x)$ là phần tử (term)",
+        "B. $Car$ là ký hiệu hàm bậc 1",
+        "C. $x$ là biến",
+        "D. $Car$ là ký hiệu quan hệ bậc 1",
+        "E. $Car(x)$ là vị từ (predicate)",
+        "F. $x$ là hằng số"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "C,D,E",
+      "explanation": "Theo cú pháp Logic vị từ (FOL) trong tài liệu môn học:\n- x là biến (variable) → C đúng, F sai.\n- Car là ký hiệu vị từ / quan hệ bậc 1 (nhận 1 tham số x và trả về giá trị chân lý Đúng/Sai) → D đúng, B sai.\n- Car(x) là vị từ / nguyên tử (predicate/atom) vì mang giá trị logic Đúng/Sai, không phải phần tử (term) → E đúng, A sai. (Trong biểu thức trên, RightTyre(x) mới là phần tử/term trả về đối tượng).",
+      "source_ref": "L11_Logic vi tu.pdf; NMTTNT_Tai Lieu Doc.pdf; Ôn tập Trí tuệ Nhân tạo",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_08",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Thỏa mãn ràng buộc (CSP, Backtracking, Forward Checking, AC-3)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Thỏa mãn ràng buộc (CSP, Backtracking, Forward Checking, AC-3)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Phương pháp tìm kiếm quay lui trong tìm kiếm thỏa mãn ràng buộc được trình bày dưới đây. [Hình: mã giả Backtracking-Search và Recursive-Backtracking.] Phương pháp này được áp dụng để giải bài toán ô chữ. Hãy cho biết điều nào sau đây đúng:",
+      "options": [
+        "A. Backtracking-Search() là tìm kiếm theo chiều rộng",
+        "B. Hàm Select-Unassigned-Variable() quy định thứ tự xem xét các chữ cái (đối với các ô chữ)",
+        "C. Hàm Select-Unassigned-Variable() quy định thứ tự xem xét các ô chữ",
+        "D. Hàm Order-Domain-Values() quy định thứ tự xem xét các ô chữ"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "C",
+      "explanation": "Trong mã giả của giải thuật Backtracking-Search / Recursive-Backtracking đối với bài toán thỏa mãn ràng buộc (CSP):\n- Backtracking-Search là tìm kiếm theo chiều sâu (DFS), không phải tìm kiếm theo chiều rộng (BFS) → A sai.\n- Trong bài toán ô chữ, các biến (Variables) chính là các ô chữ cần điền, còn miền giá trị (Domain) của mỗi biến là tập các chữ cái hợp lệ.\n- Hàm Select-Unassigned-Variable() dùng để chọn biến chưa được gán tiếp theo, tức là quy định thứ tự xem xét các ô chữ → C đúng, B sai.\n- Hàm Order-Domain-Values() dùng để sắp xếp thứ tự các giá trị thử gán cho biến đang xét (tức thứ tự xem xét các chữ cái), không quy định thứ tự xem xét các ô chữ → D sai.",
+      "source_ref": "L6_Thoa_man_rang_buoc.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "img_ai_20211_08",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_12",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 5: Học máy",
+      "topic": "",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 5: Học máy",
+          "topic": "",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Hãy chọn các phát biểu phù hợp đối với Cây quyết định (Có thể chọn nhiều đáp án.)",
+      "options": [
+        "A. Dữ liệu huấn luyện có thể chứa nhiễu",
+        "B. Information gain được dùng để chọn thuộc tính tốt nhất để chia dữ liệu tại mỗi đỉnh",
+        "C. Dữ liệu huấn luyện không thể thiếu các giá trị cho các thuộc tính"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "answer": "A,B",
+      "explanation": "Xét các phát biểu về Cây quyết định (Decision Tree):\n- A đúng: Dữ liệu huấn luyện thực tế có thể chứa nhiễu (lỗi); giải thuật học cây quyết định (như ID3, C4.5) vẫn xây dựng được cây trên dữ liệu có nhiễu (và có thể dùng cắt tỉa để giảm overfitting do nhiễu).\n- B đúng: Trong giải thuật học cây quyết định (như ID3), độ lợi thông tin (Information Gain) là tiêu chí chuẩn được dùng để đánh giá và chọn thuộc tính tốt nhất phân chia dữ liệu tại mỗi nút.\n- C sai: Dữ liệu huấn luyện vẫn có thể bị thiếu giá trị thuộc tính (missing values), các thuật toán cây quyết định như C4.5 có cơ chế xử lý trường hợp thiếu giá trị này.\n(Ghi chú: Tài liệu trong notebook có đề cập đến cây quyết định ID3/C4.5 và vấn đề dữ liệu nhiễu/thiếu giá trị ở mục 5.1.4, nhưng không trình bày chi tiết công thức Information Gain).",
+      "source_ref": "L12_Gioi thieu ve hoc may.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "low",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "pending"
+    },
+    {
+      "id": "ai_20211_10",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Logic mệnh đề (cú pháp, ngữ nghĩa, bảng chân lý)",
+      "question_type": "Dịch / biểu diễn câu sang logic",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Logic mệnh đề (cú pháp, ngữ nghĩa, bảng chân lý)",
+          "question_type": "Dịch / biểu diễn câu sang logic"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Amy, Betty, Cindy, và Diane đã có bữa trưa ở nhà hàng hải sản. Mỗi người gọi một món cá. Mỗi món cá chỉ có một trong hai loại màu: đỏ hoặc xanh. Sử dụng ký hiệu mệnh đề: A/B/C/D diễn đạt tương ứng cho phát biểu “Amy/Betty/Cindy/Diane có món cá màu đỏ”. Đâu là phát biểu đúng khi chuyển một phát biểu thành mệnh đề logic định đề tương ứng?",
+      "options": [
+        "A. “Amy và Betty có món cá khác màu”: $A\\Leftrightarrow(\\neg B)$",
+        "B. “Amy và Betty có món cá khác màu”: $(\\neg A)\\Leftrightarrow B$",
+        "C. “Amy, Cindy, và Diane chỉ có 2 người có món cá màu đỏ”: $((A\\land C\\land(\\neg D))\\lor(A\\land(\\neg C)\\land D)\\lor((\\neg A)\\land C\\land D))$",
+        "D. “Amy, Cindy, và Diane chỉ có 2 người có món cá màu đỏ”: $((A\\lor C\\lor(\\neg D))\\land(A\\lor(\\neg C)\\lor D)\\land((\\neg A)\\lor C\\lor D))$"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "A",
+      "explanation": "Với quy ước A, B, C, D lần lượt biểu diễn “Amy/Betty/Cindy/Diane có món cá màu đỏ” (và phủ định tương ứng là món cá màu xanh):\n- A: “Amy và Betty có món cá khác màu” được biểu diễn trực tiếp thành A ⇔ (¬B) (nếu Amy ăn cá đỏ thì Betty ăn cá xanh, và ngược lại) → ĐÚNG.\n- B: (¬A) ⇔ B cũng tương đương logic với A ⇔ (¬B).\n- C: “Amy, Cindy, và Diane chỉ có 2 người có món cá màu đỏ” gồm đúng 3 trường hợp (A và C đỏ, D xanh) ∨ (A và D đỏ, C xanh) ∨ (C và D đỏ, A xanh) → biểu thức ((A ∧ C ∧ (¬D)) ∨ (A ∧ (¬C) ∧ D) ∨ ((¬A) ∧ C ∧ D)) cũng ĐÚNG về mặt logic.\n- D: ((A ∨ C ∨ (¬D)) ∧ (A ∨ (¬C) ∧ D) ∧ ...) SAI vì cho phép cả 3 người đều gọi cá màu đỏ (A=Đúng, C=Đúng, D=Đúng làm biểu thức D vẫn Đúng).\nDo câu hỏi cấu hình chế độ chọn một đáp án (single) nhưng có các phương án tương đương đúng về mặt logic, chọn phương án A (dịch trực tiếp sát phát biểu đầu tiên theo cấu trúc chuẩn trong bài tập gốc) và đặt mức độ tin cậy là low.",
+      "source_ref": "L9_Logic dinh de_Phan 1.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "low",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "pending"
+    },
+    {
+      "id": "ai_20211_07",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 5: Học máy",
+      "topic": "Phân lớp Naïve Bayes và ứng dụng phân loại văn bản",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 5: Học máy",
+          "topic": "Phân lớp Naïve Bayes và ứng dụng phân loại văn bản",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Phát biểu nào sau đây là không chính xác về Naive Bayes? (Có thể chọn nhiều đáp án.)",
+      "options": [
+        "A. Thuộc tính có miền giá trị rời rạc",
+        "B. Các thuộc tính phụ thuộc khi biết thông tin lớp của dữ liệu",
+        "C. Các thuộc tính có vai trò ngang nhau"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "B",
+      "explanation": "Theo tài liệu môn học về phân loại Naïve Bayes:\n- B là phát biểu KHÔNG CHÍNH XÁC: Giả thuyết cốt lõi (assumption) của Naïve Bayes là các thuộc tính hoàn toàn ĐỘC LẬP có điều kiện (conditionally independent) với nhau khi biết thông tin nhãn lớp của dữ liệu, chứ không phải phụ thuộc.\n- C chính xác: Trong công thức phân loại Naïve Bayes c_NB = argmax P(c_i) · ∏ P(z_j | c_i), các thuộc tính được nhân tích trực tiếp không gắn trọng số khác nhau nên có vai trò ngang nhau.\n- A: Trong khung lý thuyết và ví dụ bảng học ở bài giảng, Naive Bayes làm việc trực tiếp với các thuộc tính rời rạc (và gặp khó khăn với thuộc tính liên tục nếu không rời rạc hóa hoặc giả định phân phối xác suất như Gaussian).",
+      "source_ref": "L14_Naive Bayes.pdf; NMTTNT_Tai Lieu Doc.pdf; Trắc nghiệm tuần 14_ Xem lại lần làm thử.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_16",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Logic vị từ (FOL): cú pháp, ngữ nghĩa và lượng từ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Logic vị từ (FOL): cú pháp, ngữ nghĩa và lượng từ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Ưu điểm chính của Logic vị từ bậc 1 so với logic mệnh đề trong việc biểu diễn tri thức và lập luận là gì?",
+      "options": [
+        "A. Logic vị từ bậc 1 cung cấp thông tin thứ tự về một vài loại tri thức",
+        "B. Logic vị từ bậc 1 có thể biểu diễn tập tri thức rộng hơn so với logic mệnh đề",
+        "C. Logic vị từ bậc 1 cung cấp thông tin bậc nhất về tri thức của chúng ta"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "B",
+      "explanation": "Trong tài liệu môn học, logic định đề (mệnh đề) bị hạn chế về khả năng diễn đạt vì không thể biểu diễn các đối tượng, quan hệ hay các quy luật tổng quát với lượng từ (∀, ∃). Logic vị từ bậc 1 (First-Order Logic) mở rộng logic mệnh đề bằng cách sử dụng hằng, biến, hàm, vị từ và lượng từ, nên có khả năng biểu diễn hầu hết các phát biểu logic và biểu diễn tập tri thức rộng hơn nhiều so với logic mệnh đề.",
+      "source_ref": "L11_Logic vi tu.pdf; L9_Logic dinh de_Phan 1.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_17",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Tìm kiếm cơ bản (BFS, DFS, DLS, IDS, UCS)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm cơ bản (BFS, DFS, DLS, IDS, UCS)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cấu trúc dữ liệu nào được sử dụng thuận tiện để triển khai DLS?",
+      "options": [
+        "A. Hàng đợi ưu tiên (hàng đợi được sắp xếp theo một giá trị ưu tiên của các phần tử)",
+        "B. Ngăn xếp",
+        "C. Hàng đợi",
+        "D. Không có câu trả lời nào (ở trên/dưới) phù hợp"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "B",
+      "explanation": "Tìm kiếm giới hạn độ sâu (DLS - Depth-Limited Search) bản chất là thuật toán tìm kiếm theo chiều sâu (DFS) có bổ sung điều kiện giới hạn độ sâu tối đa (depth_limit). Vì hoạt động theo cơ chế LIFO (vào sau ra trước) của DFS để duyệt sâu theo từng nhánh, cấu trúc dữ liệu thuận tiện nhất để triển khai tập biên (frontier/fringe) của DLS là Ngăn xếp (Stack).",
+      "source_ref": "L3-Tim-kiem-co-ban.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_13",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Logic mệnh đề (cú pháp, ngữ nghĩa, bảng chân lý)",
+      "question_type": "Đánh giá tính chất chân trị",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Logic mệnh đề (cú pháp, ngữ nghĩa, bảng chân lý)",
+          "question_type": "Đánh giá tính chất chân trị"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Trong logic định đề, mệnh đề $(P\\land Q)\\land\\neg R\\rightarrow\\neg Q$ là:",
+      "options": [
+        "A. thỏa mãn được (satisfiable)",
+        "B. không thỏa mãn được (unsatisfiable)",
+        "C. đúng đắn (valid)"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "A",
+      "explanation": "Xét mệnh đề logic định đề α = ((P ∧ Q) ∧ ¬R) → ¬Q:\n- Kiểm tra tính đúng đắn (valid): Thử gán mô hình P = Đúng, Q = Đúng, R = Sai. Khi đó (P ∧ Q) ∧ ¬R = (Đúng ∧ Đúng) ∧ Đúng = Đúng, còn ¬Q = Sai. Suy ra Đúng → Sai = Sai. Vì tồn tại mô hình làm α sai nên α không phải là đúng đắn (valid).\n- Kiểm tra tính thỏa mãn được (satisfiable): Thử gán mô hình có Q = Sai (ví dụ P = Đúng, Q = Sai, R = Đúng). Khi đó vế trái (P ∧ Q) ∧ ¬R = Sai và vế phải ¬Q = Đúng, suy ra Sai → Đúng = Đúng. Vì tồn tại ít nhất một mô hình làm α đúng nên mệnh đề này thỏa mãn được (satisfiable).",
+      "source_ref": "L9_Logic dinh de_Phan 1.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_20",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Tìm kiếm cục bộ (Hill-climbing, Simulated Annealing, Local Beam, Genetic)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm cục bộ (Hill-climbing, Simulated Annealing, Local Beam, Genetic)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Khi nào thuật toán leo đồi kết thúc?",
+      "options": [
+        "A. Đáp ứng tiêu chí dừng",
+        "B. Không có hàng xóm nào có hàm mục tiêu tốt hơn hoặc bằng trạng thái hiện tại",
+        "C. Đạt được cực đại, cực tiểu toàn cục",
+        "D. Tất cả các câu trả lời ở trên (hay dưới) đây"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "B",
+      "explanation": "Theo mô tả giải thuật tìm kiếm leo đồi (Hill-Climbing) trong tài liệu môn học: thuật toán liên tục xét nút hàng xóm tốt nhất của trạng thái hiện tại và dừng lại khi đạt tới đỉnh của hàm mục tiêu (nơi VALUE[neighbor] ≤ VALUE[current]), tức là không còn hàng xóm nào có giá trị hàm mục tiêu tốt hơn trạng thái hiện tại (trạng thái này có thể là cực đại toàn cục hoặc cực đại địa phương, nên C và D sai).",
+      "source_ref": "L4-Tim kiem voi tri thu bo sung.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "low",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "pending"
+    },
+    {
+      "id": "ai_20211_14",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 1: Giới thiệu về Trí tuệ nhân tạo",
+      "topic": "Định nghĩa TTNT và kiểm tra Turing",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 1: Giới thiệu về Trí tuệ nhân tạo",
+          "topic": "Định nghĩa TTNT và kiểm tra Turing",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Một trong các mục tiêu của Trí tuệ nhân tạo là: (Có thể chọn nhiều đáp án.)",
+      "options": [
+        "A. Để giải quyết các bài toán thực tế mà các phương pháp truyền thống không làm được hoặc có độ phức tạp quá cao",
+        "B. Để giải thích các loại trí thông minh khác nhau",
+        "C. Để tìm ra các lý do khoa học",
+        "D. Để giải quyết những vấn đề nhân tạo"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "A,B",
+      "explanation": "Theo định hướng phát triển của Trí tuệ nhân tạo, hai mục tiêu cốt lõi của lĩnh vực này gồm:\n- Mục tiêu kỹ thuật/ứng dụng (A): Xây dựng các hệ thống thông minh để giải quyết các bài toán thực tế phức tạp mà các phương pháp lập trình truyền thống không thực hiện được hoặc có độ phức tạp quá cao.\n- Mục tiêu khoa học (B): Nghiên cứu, mô hình hóa và giải thích các cơ chế nhận thức, các loại trí thông minh khác nhau của con người và tự nhiên.\nCác phương án C và D không phải mục tiêu của TTNT.",
+      "source_ref": "L1-Gioi-thieu.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "low",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "pending"
+    },
+    {
+      "id": "ai_20211_18",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Logic mệnh đề (cú pháp, ngữ nghĩa, bảng chân lý)",
+      "question_type": "Đánh giá tính chất chân trị",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Logic mệnh đề (cú pháp, ngữ nghĩa, bảng chân lý)",
+          "question_type": "Đánh giá tính chất chân trị"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Trong các biểu thức sau đây, hãy cho biết các biểu thức nào luôn đúng? (Có thể chọn nhiều đáp án.)",
+      "options": [
+        "A. $(A\\rightarrow B)\\leftrightarrow(B\\rightarrow A)$",
+        "B. $(A\\rightarrow B)\\leftrightarrow(\\neg B\\rightarrow\\neg A)$",
+        "C. $(A\\lor\\neg A)\\land B$",
+        "D. $(A\\lor B)\\rightarrow(B\\lor A)$"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "B,D",
+      "explanation": "Kiểm tra tính hằng đúng (luôn đúng trong mọi mô hình) của từng biểu thức:\n- A: (A → B) ↔ (B → A) sai khi A = Đúng, B = Sai (khi đó A → B là Sai, B → A là Đúng, phép tương đương cho kết quả Sai).\n- B: (A → B) ↔ (¬B → ¬A) luôn đúng (đây là luật phản đảo / contraposition: A → B ≡ ¬A ∨ B ≡ ¬(¬B) → ¬A ≡ ¬B → ¬A).\n- C: (A ∨ ¬A) ∧ B ≡ Đúng ∧ B ≡ B, sai khi B = Sai.\n- D: (A ∨ B) → (B ∨ A) luôn đúng vì phép tuyển có tính giao hoán (A ∨ B ≡ B ∨ A), nên vế trái và vế phải luôn cùng giá trị chân lý.",
+      "source_ref": "L9_Logic dinh de_Phan 1.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_15",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 5: Học máy",
+      "topic": "Thuật toán k-NN và các độ đo khoảng cách",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 5: Học máy",
+          "topic": "Thuật toán k-NN và các độ đo khoảng cách",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Khoảng cách Euclid giữa 2 điểm A(-1,4) và B(3,4)?",
+      "options": [
+        "A. 8",
+        "B. 4",
+        "C. 2",
+        "D. 3",
+        "E. 1"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "B",
+      "explanation": "Áp dụng công thức tính khoảng cách Euclid giữa hai điểm A(x1, y1) = (-1, 4) và B(x2, y2) = (3, 4):\nd(A, B) = √((x1 - x2)² + (y1 - y2)²) = √((-1 - 3)² + (4 - 4)²) = √((-4)² + 0²) = √16 = 4.",
+      "source_ref": "L13_KNN.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_19",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 2: Tác tử thông minh",
+      "topic": "Kiến trúc các kiểu tác tử",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 2: Tác tử thông minh",
+          "topic": "Kiến trúc các kiểu tác tử",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Hành động của tác tử phản xạ đơn giản phụ thuộc hoàn toàn vào?",
+      "options": [
+        "A. Hàm lợi ích",
+        "B. Lịch sử nhận thức môi trường",
+        "C. Nhận thức môi trường tại thời điểm hiện tại",
+        "D. Lý thuyết học"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "C",
+      "explanation": "Theo định nghĩa trong tài liệu môn học, tác tử phản xạ đơn giản (Simple Reflex Agent) lựa chọn hành động dựa trên các luật điều kiện–hành động (condition-action rules) khớp hoàn toàn với nhận thức môi trường tại thời điểm hiện tại (current percept), bỏ qua hoàn toàn lịch sử nhận thức trước đó.",
+      "source_ref": "L2-Tac-tu_Hnew.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_26",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Tìm kiếm đối kháng (Minimax, Alpha-Beta)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm đối kháng (Minimax, Alpha-Beta)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Trong giải thuật Alpha-Beta Pruning, các giá trị Alpha và Beta được cập nhật lúc nào (ở đâu)?",
+      "options": [
+        "A. Tại nút có giá trị ước lượng lớn hơn Beta và nhỏ hơn Alpha",
+        "B. Dọc theo đường đi tìm kiếm (trong cây tìm kiếm)",
+        "C. Tại nút đầu",
+        "D. Tại bước tìm kiếm cuối cùng (kết thúc của quá trình tìm kiếm)"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "B",
+      "explanation": "Trong giải thuật cắt tỉa Alpha-Beta (Alpha-Beta Pruning), cặp giá trị Alpha (cận dưới tốt nhất của MAX) và Beta (cận trên tốt nhất của MIN) được khởi tạo (-∞, +∞) tại gốc và được cập nhật động dọc theo đường đi tìm kiếm trong cây (khi duyệt theo chiều sâu DFS và quay lui trả giá trị từ nút con lên nút cha).",
+      "source_ref": "L5 -Tim kiem doi khang.pdf; NMTTNT_Tai Lieu Doc.pdf; Trắc nghiệm tuần 5_ Xem lại lần làm thử.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_25",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Tìm kiếm cơ bản (BFS, DFS, DLS, IDS, UCS)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm cơ bản (BFS, DFS, DLS, IDS, UCS)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Tìm kiếm theo chiều rộng là (có thể chọn nhiều đáp án): (Có thể chọn nhiều đáp án.)",
+      "options": [
+        "A. Hoàn chỉnh",
+        "B. Tối ưu (nếu chi phí mỗi bước bằng nhau)",
+        "C. Độ phức tạp về bộ nhớ nhỏ hơn tìm kiếm theo chiều sâu",
+        "D. Độ phức tạp về thời gian lớn hơn tìm kiếm theo chiều sâu"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "A,B",
+      "explanation": "Theo bảng đánh giá và so sánh các chiến lược tìm kiếm cơ bản (với b là hệ số phân nhánh tối đa, d là độ sâu lời giải nông nhất, m là độ sâu tối đa của cây):\n- A đúng: Tìm kiếm theo chiều rộng (BFS) có tính hoàn chỉnh (nếu b hữu hạn).\n- B đúng: BFS có tính tối ưu nếu chi phí mỗi bước bằng nhau (ví dụ đều bằng 1).\n- C sai: Độ phức tạp bộ nhớ của BFS là O(b^(d+1)) (hoặc O(b^d)), lớn hơn nhiều so với tìm kiếm theo chiều sâu DFS là O(bm).\n- D sai: Độ phức tạp thời gian của BFS là O(b^(d+1)), trong thực tế thường nhỏ hơn DFS là O(b^m) do m ≫ d.",
+      "source_ref": "L3-Tim-kiem-co-ban.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_27",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Logic vị từ (FOL): cú pháp, ngữ nghĩa và lượng từ",
+      "question_type": "Dịch / biểu diễn câu sang logic",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Logic vị từ (FOL): cú pháp, ngữ nghĩa và lượng từ",
+          "question_type": "Dịch / biểu diễn câu sang logic"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Chuyển đổi phát biểu sau sang logic vị từ: “Everyone loves someone”, trong đó love(x,y) mô tả x yêu y.",
+      "options": [
+        "A. $\\exists x\\forall y: love(x,y)$",
+        "B. $\\forall x\\exists y: love(x,y)$"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "B",
+      "explanation": "Xét phát biểu “Everyone loves someone” (Mọi người đều yêu một ai đó) với vị từ love(x, y) nghĩa là x yêu y:\n- B đúng: ∀x∃y: love(x, y) có nghĩa là với mọi người x, đều tồn tại một người y nào đó mà x yêu y.\n- A sai: ∃x∀y: love(x, y) có nghĩa là tồn tại một người x nào đó yêu tất cả mọi người y (“Someone loves everyone”).",
+      "source_ref": "L11_Logic vi tu.pdf; Trắc nghiệm tuần 11_ Xem lại lần làm thử.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_23",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Hệ thống suy diễn dựa trên luật (RBS)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Hệ thống suy diễn dựa trên luật (RBS)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Hạn chế của phương pháp biểu diễn tri thức dựa trên luật là gì? (Có thể chọn nhiều đáp án.)",
+      "options": [
+        "A. Chi phí đắt khi chúng ta cần có nhiều luật theo cách thủ công",
+        "B. Cần một thay đổi đáng kể đối với cơ sở luật khi thêm các luật mới",
+        "C. Khó đảm bảo tính nhất quán của cơ sở luật khi thêm các luật mới",
+        "D. Không thể giải thích các luật"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "A,B,C",
+      "explanation": "Theo mục nhược điểm/hạn chế của hệ thống biểu diễn tri thức dựa trên luật (RBS):\n- A đúng: Việc xây dựng và bảo trì cơ sở luật lớn theo cách thủ công tốn kém nhiều chi phí, thời gian và tài nguyên.\n- B đúng: Khi thêm các luật hoặc điều kiện mới, phải kiểm tra và điều chỉnh lại tương tác với các luật đã có trong cơ sở luật.\n- C đúng: Sự tương tác và trật tự giữa các luật dễ gây ra hiệu ứng không mong muốn hoặc mâu thuẫn, nên khó đảm bảo tính nhất quán khi bổ sung luật mới.\n- D sai: Hệ thống dựa trên luật dạng IF–THEN có ưu điểm là rõ ràng, dễ hiểu và dễ giải thích.",
+      "source_ref": "L8-Bieu dien tri thuc_H.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_28",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Tìm kiếm có thông tin (Greedy Best-First, A*, heuristic)",
+      "question_type": "So sánh / đánh giá chiến lược",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm có thông tin (Greedy Best-First, A*, heuristic)",
+          "question_type": "So sánh / đánh giá chiến lược"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Tại sao tìm kiếm có thông tin hiệu quả hơn tìm kiếm cơ bản? (Có thể chọn nhiều đáp án.)",
+      "options": [
+        "A. Tìm kiếm có thông tin sử dụng thông tin có trong định nghĩa bài toán",
+        "B. Tìm kiếm có thông tin khai thác tri thức cụ thể của bài toán",
+        "C. Tìm kiếm có thông tin tránh xem xét tất cả các trạng thái của không gian trạng thái",
+        "D. Tìm kiếm có thông tin đảm bảo tìm ra giải pháp tối ưu toàn cục"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "B,C",
+      "explanation": "So sánh tìm kiếm có thông tin (Informed search) với tìm kiếm cơ bản (Uninformed search):\n- B đúng: Tìm kiếm có thông tin khai thác tri thức đặc thù của bài toán (thường qua hàm đánh giá heuristic h(n)) để định hướng tìm kiếm.\n- C đúng: Nhờ định hướng về phía đích, thuật toán ưu tiên các nhánh tiềm năng và tránh phải xem xét toàn bộ các trạng thái trong không gian trạng thái.\n- A sai: Việc chỉ sử dụng thông tin có sẵn trong định nghĩa bài toán là đặc trưng của tìm kiếm cơ bản (tìm kiếm mù).\n- D sai: Không phải mọi thuật toán tìm kiếm có thông tin đều đảm bảo tối ưu toàn cục (ví dụ Greedy best-first search hay Leo đồi không đảm bảo tối ưu).",
+      "source_ref": "L4-Tim kiem voi tri thu bo sung.pdf; NMTTNT_Tai Lieu Doc.pdf; Phân tích các thuật toán tìm kiếm",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_30",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Hệ thống suy diễn dựa trên luật (RBS)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Hệ thống suy diễn dựa trên luật (RBS)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Trong các hệ thống lập luận dựa trên luật, quy tắc giải quyết xung đột là gì?",
+      "options": [
+        "A. Để sửa đổi hoặc loại bỏ các luật có thể dẫn đến kết luận mâu thuẫn từ cơ sở tri thức",
+        "B. Một cải tiến hiệu quả hơn đối với phương pháp chứng minh dựa trên phương pháp hợp giải",
+        "C. Khi không có các luật nào có thể áp dụng ở bước suy luận, các ràng buộc đối với các biến xung đột cần được loại bỏ.",
+        "D. Khi có một luật có thể được áp dụng ở bước suy diễn, cần phải chọn một trong những luật đó để áp dụng.."
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "D",
+      "explanation": "Theo slide Giải quyết xung đột trong hệ thống dựa trên luật: một xung đột (conflict) xảy ra khi tại một bước suy diễn có nhiều hơn một luật phù hợp với các sự kiện trong bộ nhớ làm việc và đều có thể áp dụng được. Khi đó, chiến lược/quy tắc giải quyết xung đột (CRS) được dùng để chọn ra một luật ưu tiên áp dụng tại bước suy diễn đó (phương án D; các phương án A, B, C đều mô tả sai bản chất).",
+      "source_ref": "L8-Bieu dien tri thuc_H.pdf; Trắc nghiệm tuần 8_ Xem lại lần làm thử.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_22",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Đánh giá chiến lược tìm kiếm",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Đánh giá chiến lược tìm kiếm",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Các thành phần chính để đánh giá chiến lược tìm kiếm là gì?",
+      "options": [
+        "A. Độ phức tạp về thời gian và bộ nhớ",
+        "B. Tính hoàn chỉnh",
+        "C. Tính tối ưu",
+        "D. Tất cả các thành phần đề cập"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "D",
+      "explanation": "Theo slide Các chiến lược tìm kiếm, một chiến lược tìm kiếm được đánh giá dựa trên 4 tiêu chí chính:\n1. Tính hoàn chỉnh (Completeness)\n2. Độ phức tạp về thời gian (Time complexity)\n3. Độ phức tạp về bộ nhớ (Space complexity)\n4. Tính tối ưu (Optimality)\nDo đó, đáp án đúng là D (Tất cả các thành phần đề cập).",
+      "source_ref": "L3-Tim-kiem-co-ban.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_29",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Logic mệnh đề (cú pháp, ngữ nghĩa, bảng chân lý)",
+      "question_type": "Đánh giá tính chất chân trị",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Logic mệnh đề (cú pháp, ngữ nghĩa, bảng chân lý)",
+          "question_type": "Đánh giá tính chất chân trị"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Phép biến đổi nào sau đây đúng?",
+      "options": [
+        "A. $(A\\leftrightarrow B)\\models(A\\lor B)$",
+        "B. $(A\\leftrightarrow B)\\models(A\\land B)$",
+        "C. $(A\\land B)\\models(A\\leftrightarrow B)$",
+        "D. $(A\\leftrightarrow B)\\models(\\neg A\\lor B)$"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "D",
+      "explanation": "Kiểm tra tính bao hàm ngữ nghĩa (⊨) của từng phương án:\n- A sai: Khi A = Sai và B = Sai thì (A ↔ B) = Đúng, nhưng (A ∨ B) = Sai.\n- B sai: Khi A = Sai và B = Sai thì (A ↔ B) = Đúng, nhưng (A ∧ B) = Sai.\n- D đúng: Theo các phép biến đổi tương đương trong slide Tương đương logic, ta có (A ↔ B) ≡ ((A → B) ∧ (B → A)) và (A → B) ≡ (¬A ∨ B). Do đó mọi mô hình làm (A ↔ B) đúng đều làm (¬A ∨ B) đúng, tức (A ↔ B) ⊨ (¬A ∨ B).\n- Lưu ý: Về mặt logic thuần túy, phương án C ((A ∧ B) ⊨ (A ↔ B)) cũng đúng vì khi A = Đúng và B = Đúng thì A ↔ B = Đúng; tuy nhiên theo mạch biến đổi tương đương trực tiếp của phép tương đương (↔) trong bài giảng, chọn D.",
+      "source_ref": "L9_Logic dinh de_Phan 1.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "low",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "pending"
+    },
+    {
+      "id": "ai_20211_21",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Tìm kiếm có thông tin (Greedy Best-First, A*, heuristic)",
+      "question_type": "Truy vết thuật toán",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm có thông tin (Greedy Best-First, A*, heuristic)",
+          "question_type": "Truy vết thuật toán"
+        },
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm cơ bản (BFS, DFS, DLS, IDS, UCS)",
+          "question_type": "Truy vết thuật toán"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Xét cây tìm kiếm như trong hình vẽ. $A$ là trạng thái (nút) đầu và các trạng thái (các nút) bị đổ nền mờ (shaded) là các trạng thái đích. Các mũi tên thể hiện các dịch chuyển có thể giữa các trạng thái, và giá trị số thể hiện trên một mũi tên biểu diễn chi phí dịch chuyển. Lưu ý rằng các dịch chuyển (giữa các trạng thái) là có hướng, ví dụ, $A\\rightarrow B$ là dịch chuyển hợp lệ, nhưng $B\\rightarrow A$ không phải là một dịch chuyển hợp lệ. Giá trị số thể hiện trong một hình thoi là giá trị ước lượng chi phí (tối thiểu) di chuyển từ trạng thái đó đến trạng thái đích. Đối với các trạng thái có cùng giá trị ước lượng, thì ưu tiên xét theo thứ tự trong bảng chữ cái. Những phát biểu nào sau đây là đúng? [Hình: cây có gốc A; đích tô nền là D, F, G. Cạnh có hướng và chi phí: A→B:2, A→C:1, A→D:3, B→E:2, B→F:1, C→G:1, C→H:3, D→J:1, D→K:1. Heuristic: h(A)=2; h(B)=h(C)=1; h(D)=h(E)=h(F)=h(G)=h(H)=h(J)=h(K)=0.] (Có thể chọn nhiều đáp án.)",
+      "options": [
+        "A. Giải thuật tìm kiếm A* trả về đường đi: A, C, G",
+        "B. Giải thuật tìm kiếm A* trả về đường đi tìm được: A, B, F",
+        "C. Giải thuật tìm kiếm tham lam (Greedy Best-First Search) trả về đường đi: A, D",
+        "D. Giải thuật tìm kiếm tham lam (Greedy Best-First Search) trả về đường đi: A, B, F",
+        "E. Giải thuật tìm kiếm theo chiều sâu (Depth-First Search) trả về đường đi: A, B, F",
+        "F. Giải thuật tìm kiếm với chi phí cực tiểu (Uniform-Cost Search) trả về đường đi: A, C, G"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "A,C,E,F",
+      "explanation": "Truy vết từng thuật toán với quy tắc ưu tiên theo thứ tự bảng chữ cái khi bằng giá trị và kiểm tra đích khi lấy nút ra khỏi Fringe (đối với A*, Greedy, UCS):\n\n1. Tìm kiếm A* (đánh giá theo f(n) = g(n) + h(n)):\n- Khởi tạo Fringe = [A(g=0, h=2, f=2)].\n- Lấy A (f=2), không phải đích. Mở rộng A → Fringe = [C(f=1+1=2), B(f=2+1=3), D(f=3+0=3)].\n- Lấy C (f=2), không phải đích. Mở rộng C → sinh G(g=1+1=2, h=0 ⇒ f=2) và H(g=1+3=4, h=0 ⇒ f=4). Fringe = [G(f=2), B(f=3), D(f=3), H(f=4)].\n- Lấy G (f=2) → G là trạng thái đích, thuật toán dừng.\n⇒ Đường đi trả về bởi A*: A, C, G (A đúng, B sai).\n\n2. Tìm kiếm tham lam (Greedy Best-First Search, đánh giá theo h(n)):\n- Khởi tạo Fringe = [A(h=2)].\n- Lấy A (h=2), không phải đích. Mở rộng A → Fringe = [D(h=0), B(h=1), C(h=1)].\n- Lấy D (h=0) → D là trạng thái đích, thuật toán dừng.\n⇒ Đường đi trả về bởi Greedy Best-First Search: A, D (C đúng, D sai).\n\n3. Tìm kiếm theo chiều sâu (DFS, ngăn xếp LIFO, ưu tiên bảng chữ cái):\n- Xét A → đi vào nhánh con đầu tiên là B → xét E (E < F, E không có con và không phải đích) → quay lui xét F.\n- F là trạng thái đích, thuật toán dừng.\n⇒ Đường đi từ gốc đến đích tìm được bởi DFS: A, B, F (E đúng).\n\n4. Tìm kiếm với chi phí cực tiểu (UCS, đánh giá theo g(n)):\n- Khởi tạo Fringe = [A(g=0)].\n- Lấy A (g=0) → mở rộng: Fringe = [C(g=1), B(g=2), D(g=3)].\n- Lấy C (g=1), không phải đích → mở rộng C: sinh G(g=1+1=2), H(g=1+3=4). Fringe = [B(g=2), G(g=2), D(g=3), H(g=4)].\n- B và G cùng g=2, ưu tiên theo bảng chữ cái nên lấy B (g=2), không phải đích → mở rộng B: sinh F(g=2+1=3), E(g=2+2=4). Fringe = [G(g=2), D(g=3), F(g=3), E(g=4), H(g=4)].\n- Lấy G (g=2) → G là trạng thái đích, thuật toán dừng.\n⇒ Đường đi trả về bởi UCS: A, C, G (F đúng).",
+      "source_ref": "L3-Tim-kiem-co-ban.pdf; L4-Tim kiem voi tri thu bo sung.pdf; NMTTNT_Tai Lieu Doc.pdf; Ôn tập Trí tuệ Nhân tạo",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "img_ai_20211_21",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20211_24",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 2: Tác tử thông minh",
+      "topic": "Kiến trúc các kiểu tác tử",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 2: Tác tử thông minh",
+          "topic": "Kiến trúc các kiểu tác tử",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Nội dung nào dưới đây cung cấp phản hồi tới mô hình học của tác tử có khả năng học?",
+      "options": [
+        "A. Không phải các thành phần trong các câu trả lời trên",
+        "B. Các bộ phận hoạt động",
+        "C. Cảm biến",
+        "D. Đánh giá (bình luận)"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": "D",
+      "explanation": "Theo mô hình kiến trúc Tác tử có khả năng học (Learning Agent) gồm 4 thành phần (Thành phần thực hiện - Performance element, Thành phần đánh giá - Critic, Thành phần học tập - Learning element, Thành phần tạo vấn đề - Problem generator):\n- Thành phần đánh giá (Critic) đánh giá hiệu quả hoạt động của tác tử dựa trên tiêu chuẩn đánh giá bên ngoài và gửi thông tin phản hồi (feedback) trực tiếp tới Thành phần học tập (Learning element) để điều chỉnh, cải tiến Thành phần thực hiện.\n- Cảm biến (Sensors) thu nhận nhận thức từ môi trường (đưa vào Thành phần thực hiện và Thành phần đánh giá), còn Bộ phận hoạt động (Actuators) thực thi hành động ra môi trường.",
+      "source_ref": "NMTTNT_Tai Lieu Doc.pdf; Giảng Chi tiết Chương 2 Tác tử",
+      "confidence": "high",
+      "examId": "ai_20211",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "exam": {
+    "id": "ai_20181_le",
+    "subjectId": "ai",
+    "name": "AI 20181 — đề lẻ",
+    "minutes": 90,
+    "createdAt": 1798463834249
+  },
+  "questions": [
+    {
+      "id": "ai_20181_le_01",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 2: Tác tử thông minh",
+      "topic": "Mô tả môi trường công việc (PEAS)",
+      "question_type": "Phân tích tình huống PEAS",
+      "classifications": [
+        {
+          "chapter": "Chương 2: Tác tử thông minh",
+          "topic": "Mô tả môi trường công việc (PEAS)",
+          "question_type": "Phân tích tình huống PEAS"
+        },
+        {
+          "chapter": "Chương 2: Tác tử thông minh",
+          "topic": "Các kiểu môi trường hoạt động",
+          "question_type": "Phân loại / xác định đặc tính"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(2 điểm) Xét bài toán thiết kế một Tác tử lái xe ô tô tự động: 1. (1 điểm) Mô tả 4 yếu tố PEAS (Performance measure – Environment – Actuators - Sensors) môi trường hoạt động của tác tử đó. 2. (1 điểm) Giải thích các yếu tố (các đặc điểm) của kiểu môi trường hoạt động tác tử đó.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "1. Mô tả 4 yếu tố PEAS của Tác tử lái xe ô tô tự động:\n- P (Performance measure - Tiêu chí đánh giá hiệu quả hoạt động): An toàn (không gây tai nạn), di chuyển nhanh chóng đến đích, tuân thủ đúng luật giao thông, mang lại sự thoải mái/hài lòng cho hành khách, tiết kiệm nhiên liệu và tối ưu chi phí vận hành.\n- E (Environment - Môi trường xung quanh): Đường phố và các làn đường, các phương tiện khác cùng tham gia giao thông, người đi bộ, biển báo và đèn tín hiệu giao thông, điều kiện thời tiết/ánh sáng, cùng hành khách trên xe.\n- A (Actuators - Các bộ phận hành động): Vô lăng (bánh lái), chân ga, phanh, đèn tín hiệu (xi-nhan, đèn chiếu sáng), còi xe, màn hình/loa giao tiếp với hành khách.\n- S (Sensors - Các bộ phận cảm biến): Máy quay (camera), radar/LiDAR, hệ thống định vị GPS, đồng hồ đo tốc độ, đồng hồ đo khoảng cách quãng đường, và các bộ cảm biến động cơ/va chạm.\n\n2. Giải thích các đặc điểm của kiểu môi trường hoạt động (theo 6 chiều phân loại):\n- Quan sát được một phần (Partially observable): Cảm biến chỉ thu nhận thông tin trong tầm quét giới hạn; có các điểm mù, vật cản che khuất, điều kiện thời tiết xấu và tác tử không thể biết trước ý định của các tài xế hay người đi bộ khác.\n- Ngẫu nhiên / Bất định (Stochastic): Trạng thái tiếp theo của giao thông không thể xác định trước hoàn toàn do chịu ảnh hưởng từ hành vi bất ngờ của người đi bộ, phương tiện khác, thời tiết và tình trạng mặt đường.\n- Liên tiếp (Sequential): Mỗi quyết định điều khiển ở hiện tại (rẽ, phanh, tăng tốc, chuyển làn) đều phụ thuộc vào trạng thái trước đó và ảnh hưởng trực tiếp đến vị trí, vận tốc và các hành động tiếp theo trong suốt hành trình.\n- Động (Dynamic): Trong lúc tác tử đang tính toán và ra quyết định, môi trường xung quanh (xe cộ, người đi bộ, đèn tín hiệu) vẫn liên tục chuyển động và thay đổi theo thời gian.\n- Liên tục (Continuous): Các đại lượng trạng thái (vị trí, vận tốc, gia tốc, thời gian) và các hành động điều khiển (góc đánh lái, lực ga, lực phanh) thay đổi liên tục theo giá trị thực.\n- Đa tác tử (Multi-agent): Có nhiều tác tử khác cùng tham gia giao thông (các xe tự hành hoặc người lái khác, người đi bộ), vừa mang tính hợp tác (tuân thủ luật, tránh va chạm) vừa mang tính cạnh tranh (giành làn đường, quyền ưu tiên).",
+      "source_ref": "L2-Tac-tu_Hnew.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20181_le",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20181_le_02",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Tìm kiếm đối kháng (Minimax, Alpha-Beta)",
+      "question_type": "Truy vết thuật toán",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm đối kháng (Minimax, Alpha-Beta)",
+          "question_type": "Truy vết thuật toán"
+        },
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm đối kháng (Minimax, Alpha-Beta)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(3 điểm) Cho một cây trò chơi đối kháng như bên dưới: - Lượt tiếp theo là của người chơi Max. - Giá trị lượng giá tại nút lá được cho sẵn. Sử dụng thuật toán alpha-beta cắt tỉa để duyệt cây. 1. (1 điểm) Điều kiện xảy ra cắt 1 nhánh tìm kiếm khi nào? 2. (2 điểm) Áp dụng thuật toán alpha-beta cắt tỉa chỉ ra giá trị ước lượng của mỗi đỉnh, và cạnh nào được cắt nhánh (chú ý: Chỉ cần ghi giá trị vào ô vuông, và cắt các cạnh trong hình, không cần giải thích)?\n\n[Hình: cây có gốc MAX, tầng tiếp theo là MIN gồm A, B, C; mỗi nút MIN có 3 con MAX.] Các nhóm lá của 9 nút MAX, theo thứ tự từ trái sang phải, chép từ hình: A1=[6], A2=[4,8,3,2], A3=[2,4,7,9]; B1=[8], B2=[4,2,3,4], B3=[1,5,9,8]; C1=[3], C2=[9,4,3,2], C3=[1,9,6,2].",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "1. Điều kiện xảy ra cắt một nhánh tìm kiếm trong thuật toán Alpha-Beta:\n- Gọi α là giá trị của nước đi tốt nhất (lớn nhất / cận dưới) đối với MAX tính đến hiện tại dọc theo đường đi từ gốc; β là giá trị của nước đi tốt nhất (nhỏ nhất / cận trên) đối với MIN tính đến hiện tại dọc theo đường đi từ gốc.\n- Một nút n chỉ còn ý nghĩa xem xét khi giá trị của nó thỏa mãn α ≤ v(n) ≤ β.\n- Điều kiện cắt tỉa cụ thể theo mã giả chuẩn:\n  + Tại nút MAX: sau khi cập nhật v = max(v, giá_trị_con), nếu v ≥ β thì dừng duyệt các nhánh con còn lại và trả về v (cắt tỉa Beta).\n  + Tại nút MIN: sau khi cập nhật v = min(v, giá_trị_con), nếu v ≤ α thì dừng duyệt các nhánh con còn lại và trả về v (cắt tỉa Alpha).\n  (Tức là khi nhánh đang xét không thể cải thiện giá trị hàm tiện ích đã đảm bảo ở nút cha/tổ tiên thì cắt bỏ các nhánh con còn lại).\n\n2. Kết quả duyệt cây bằng thuật toán cắt tỉa Alpha-Beta (duyệt DFS từ trái sang phải):\n- Giá trị ước lượng tại các đỉnh:\n  + Gốc (MAX): 6\n  + Tầng MIN: A = 6; B = 4 (tại thời điểm cắt: v = 4 ≤ α = 6); C = 3 (tại thời điểm cắt: v = 3 ≤ α = 6)\n  + Tầng MAX con của A: A1 = 6; A2 = 8 (tại thời điểm cắt: v = 8 ≥ β = 6); A3 = 7 (tại thời điểm cắt: v = 7 ≥ β = 6)\n  + Tầng MAX con của B: B1 = 8; B2 = 4; B3 = không duyệt (bị cắt)\n  + Tầng MAX con của C: C1 = 3; C2 = không duyệt (bị cắt); C3 = không duyệt (bị cắt)\n- Các cạnh bị cắt nhánh:\n  + Tại A2 (MAX, nhận β = 6): sau khi duyệt lá 4 và 8 (v = 8 ≥ β = 6), cắt 2 cạnh từ A2 tới lá 3 và lá 2.\n  + Tại A3 (MAX, nhận β = 6): sau khi duyệt lá 2, 4 và 7 (v = 7 ≥ β = 6), cắt cạnh từ A3 tới lá 9.\n  + Tại B (MIN, nhận α = 6): sau khi duyệt B1 (= 8, β = 8) và B2 (= 4, v = 4 ≤ α = 6), cắt cạnh B → B3 (bỏ qua toàn bộ nút B3 và 4 lá 1, 5, 9, 8).\n  + Tại C (MIN, nhận α = 6): sau khi duyệt C1 (= 3, v = 3 ≤ α = 6), cắt 2 cạnh C → C2 và C → C3 (bỏ qua toàn bộ cây con C2 gồm 4 lá 9, 4, 3, 2 và cây con C3 gồm 4 lá 1, 9, 6, 2).",
+      "source_ref": "L5 -Tim kiem doi khang.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20181_le",
+      "subjectId": "ai",
+      "imageKey": "img_ai_20181_le_02",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20181_le_03",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Suy diễn và chứng minh mệnh đề (Modus Ponens, tiến/lùi, hợp giải)",
+      "question_type": "Chứng minh / suy diễn logic",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Suy diễn và chứng minh mệnh đề (Modus Ponens, tiến/lùi, hợp giải)",
+          "question_type": "Chứng minh / suy diễn logic"
+        },
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Dạng chuẩn CNF, DNF và dạng Horn",
+          "question_type": "Biến đổi tương đương / chuyển dạng chuẩn CNF"
+        },
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Logic mệnh đề (cú pháp, ngữ nghĩa, bảng chân lý)",
+          "question_type": "Dịch / biểu diễn câu sang logic"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(3 điểm) Một cửa hàng bị một tên trộm lấy trộm đồ và công an tình nghi 5 người. Sau khi thẩm vấn mỗi người, công an thu được các câu trả lời như sau: Arnold: Edward không lấy trộm. Brian lấy trộm.\nBrian: Charlie không lấy trộm. Edward không lấy trộm.\nCharlie: Edward lấy trộm. Arnold không lấy trộm.\nDerek: Charlie lấy trộm. Brian lấy trộm.\nEdward: Derek lấy trộm. Arnold không lấy trộm.\nBiết rằng trong 2 câu trả lời của mỗi người thì có 1 câu đúng và 1 câu sai, và chỉ có 1 trong 5 người là tên trộm. 1. (1 điểm) Biểu diễn các phát biểu trên theo logic định đề với các ký hiệu định đề như sau: A= Arnold lấy trộm. B= Brian lấy trộm. C= Charlie lấy trộm. D= Derek lấy trộm. E= Edward lấy trộm Gợi ý: - “Edward không lấy trộm. Brian lấy trộm” được biểu diễn là: $(E \\land B) \\lor (\\neg E \\land \\neg B)$ - “Trong 5 người thì chỉ 1 người lấy trộm” được biểu diễn là: $(A\\Rightarrow\\neg B\\land\\neg C\\land\\neg D\\land\\neg E)\\land(D\\Rightarrow\\neg A\\land\\neg B\\land\\neg C\\land\\neg E)\\land(B\\Rightarrow\\neg A\\land\\neg C\\land\\neg D\\land\\neg E)\\land(E\\Rightarrow\\neg A\\land\\neg B\\land\\neg C\\land\\neg D)\\land(C\\Rightarrow\\neg A\\land\\neg B\\land\\neg D\\land\\neg E)$ 2. (1 điểm) Chuyển các biểu thức logic định đề về dạng chuẩn CNF. 3. (1 điểm) Chứng minh “Charlie lấy trộm” bằng phương pháp hợp giải.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "1. Biểu diễn các phát biểu theo logic định đề (mỗi người có 1 câu đúng và 1 câu sai):\n- Arnold (¬E và B): (E ∧ B) ∨ (¬E ∧ ¬B)\n- Brian (¬C và ¬E): (¬C ∧ E) ∨ (C ∧ ¬E)\n- Charlie (E và ¬A): (E ∧ A) ∨ (¬E ∧ ¬A)\n- Derek (C và B): (C ∧ ¬B) ∨ (¬C ∧ B)\n- Edward (D và ¬A): (D ∧ A) ∨ (¬D ∧ ¬A)\n- Chỉ có 1 trong 5 người là tên trộm:\n  (A ⇒ ¬B ∧ ¬C ∧ ¬D ∧ ¬E) ∧ (B ⇒ ¬A ∧ ¬C ∧ ¬D ∧ ¬E) ∧ (C ⇒ ¬A ∧ ¬B ∧ ¬D ∧ ¬E) ∧ (D ⇒ ¬A ∧ ¬B ∧ ¬C ∧ ¬E) ∧ (E ⇒ ¬A ∧ ¬B ∧ ¬C ∧ ¬D) ∧ (A ∨ B ∨ C ∨ D ∨ E)\n\n2. Chuyển các biểu thức về dạng chuẩn CNF:\n- Từ phát biểu của 5 người (áp dụng luật phân phối (X ∧ Y) ∨ (Z ∧ W) ≡ (X ∨ Z) ∧ (X ∨ W) ∧ (Y ∨ Z) ∧ (Y ∨ W), loại bỏ các mệnh đề chứa cặp đối nhau luôn đúng):\n  + Arnold: (E ∨ ¬B) ∧ (¬E ∨ B)\n  + Brian: (¬C ∨ ¬E) ∧ (C ∨ E)\n  + Charlie: (E ∨ ¬A) ∧ (¬E ∨ A)\n  + Derek: (C ∨ B) ∧ (¬C ∨ ¬B)\n  + Edward: (D ∨ ¬A) ∧ (¬D ∨ A)\n- Từ điều kiện chỉ có 1 người lấy trộm (khử kéo theo X ⇒ Y ≡ ¬X ∨ Y, tách liên kết ∧ và bỏ mệnh đề trùng lặp):\n  + Các mệnh đề loại trừ từng cặp (tối đa 1 người): (¬A ∨ ¬B), (¬A ∨ ¬C), (¬A ∨ ¬D), (¬A ∨ ¬E), (¬B ∨ ¬C), (¬B ∨ ¬D), (¬B ∨ ¬E), (¬C ∨ ¬D), (¬C ∨ ¬E), (¬D ∨ ¬E)\n  + Mệnh đề có ít nhất 1 người: (A ∨ B ∨ C ∨ D ∨ E)\n\n3. Chứng minh “Charlie lấy trộm” (C) bằng phương pháp hợp giải (phản chứng):\n- Bước 1: Phủ định kết luận cần chứng minh và thêm vào tập mệnh đề CNF:\n  (M0): ¬C\n- Bước 2: Áp dụng liên tiếp luật hợp giải:\n  1. Hợp giải (M0): ¬C với mệnh đề của Derek (D1): C ∨ B (triệt tiêu ¬C, C)\n     ⇒ thu được (M1): B.\n  2. Hợp giải (M1): B với mệnh đề của Arnold (A1): E ∨ ¬B (triệt tiêu B, ¬B)\n     ⇒ thu được (M2): E.\n  3. Hợp giải (M1): B với mệnh đề loại trừ cặp (U_BE): ¬B ∨ ¬E (triệt tiêu B, ¬B)\n     ⇒ thu được (M3): ¬E.\n  4. Hợp giải (M2): E với (M3): ¬E (triệt tiêu E, ¬E)\n     ⇒ thu được {} (mệnh đề rỗng / có mâu thuẫn).\n- Kết luận: Xuất hiện mâu thuẫn {}, chứng tỏ giả thiết phản chứng ¬C là sai. Vậy mệnh đề “Charlie lấy trộm” (C) được chứng minh là ĐÚNG.",
+      "source_ref": "L9_Logic dinh de_Phan 1.pdf; L10_Logic dinh de_Phan 2.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20181_le",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20181_le_04",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 5: Học máy",
+      "topic": "Phân lớp Naïve Bayes và ứng dụng phân loại văn bản",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 5: Học máy",
+          "topic": "Phân lớp Naïve Bayes và ứng dụng phân loại văn bản",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(2 điểm) Cho tập dữ liệu thống kê về các trường hợp trộm xe như sau:\n\n| Example No. | Color | Type | Origin | Stolen? |\n| --- | --- | --- | --- | --- |\n| 1 | Red | Sports | Domestic | Yes |\n| 2 | Red | Sports | Domestic | No |\n| 3 | Red | Sports | Domestic | Yes |\n| 4 | Yellow | Sports | Domestic | No |\n| 5 | Yellow | Sports | Imported | Yes |\n| 6 | Yellow | SUV | Imported | No |\n| 7 | Yellow | SUV | Imported | Yes |\n| 8 | Yellow | SUV | Domestic | No |\n| 9 | Red | SUV | Imported | No |\n| 10 | Red | Sports | Imported | Yes |\n\n Trong đó, mỗi hàng là một ví dụ (example) được biểu diễn bởi các thuộc tính Color, Type, Origin, và thuộc tính phân loại Stolen. Áp dụng giải thuật phân loại Naïve Bayes, hãy diễn giải chi tiết quá trình phân loại (xác định nhãn lớp) của ví dụ đầu vào (Color = Red, Type = SUV, Origin = Domestic).",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "Áp dụng giải thuật phân loại Naïve Bayes với giả thuyết các thuộc tính độc lập có điều kiện đối với từng nhãn lớp:\nc_NB = argmax_{c_i ∈ {Yes, No}} P(Stolen = c_i) · ∏ P(z_j | Stolen = c_i)\n     = argmax_{c_i ∈ {Yes, No}} P(c_i) · P(Color = Red | c_i) · P(Type = SUV | c_i) · P(Origin = Domestic | c_i)\n\n1. Giai đoạn học (Training phase):\n- Tính xác suất tiên nghiệm P(c_i) trên tập dữ liệu gồm 10 ví dụ:\n  + Lớp Stolen = Yes (5 ví dụ: 1, 3, 5, 7, 10): P(Yes) = 5 / 10 = 0.5\n  + Lớp Stolen = No (5 ví dụ: 2, 4, 6, 8, 9): P(No) = 5 / 10 = 0.5\n\n- Tính xác suất có điều kiện của từng giá trị thuộc tính trong ví dụ z = (Color = Red, Type = SUV, Origin = Domestic) đối với mỗi phân lớp:\n  + Đối với lớp Stolen = Yes (5 mẫu: 1, 3, 5, 7, 10):\n    • P(Color = Red | Yes) = 3 / 5 = 0.6 (ví dụ 1, 3, 10)\n    • P(Type = SUV | Yes) = 1 / 5 = 0.2 (ví dụ 7)\n    • P(Origin = Domestic | Yes) = 2 / 5 = 0.4 (ví dụ 1, 3)\n  + Đối với lớp Stolen = No (5 mẫu: 2, 4, 6, 8, 9):\n    • P(Color = Red | No) = 2 / 5 = 0.4 (ví dụ 2, 9)\n    • P(Type = SUV | No) = 3 / 5 = 0.6 (ví dụ 6, 8, 9)\n    • P(Origin = Domestic | No) = 3 / 5 = 0.6 (ví dụ 2, 4, 8)\n\n2. Giai đoạn phân lớp (Classification phase):\n- Tính xác suất khả năng xảy ra (likelihood) P(z | c_i) và giá trị P(c_i) · P(z | c_i) cho từng phân lớp:\n  + Đối với lớp Stolen = Yes:\n    • P(z | Yes) = (3 / 5) × (1 / 5) × (2 / 5) = 6 / 125 = 0.048\n    • P(Yes) · P(z | Yes) = 0.5 × 0.048 = 0.024\n  + Đối với lớp Stolen = No:\n    • P(z | No) = (2 / 5) × (3 / 5) × (3 / 5) = 18 / 125 = 0.144\n    • P(No) · P(z | No) = 0.5 × 0.144 = 0.072\n\n(Nếu chuẩn hóa xác suất hậu nghiệm: P(Yes | z) = 0.024 / (0.024 + 0.072) = 0.25; P(No | z) = 0.072 / (0.024 + 0.072) = 0.75).\n\n3. Kết luận:\nVì P(No) · P(z | No) = 0.072 > P(Yes) · P(z | Yes) = 0.024, ví dụ đầu vào (Color = Red, Type = SUV, Origin = Domestic) được phân loại vào nhãn lớp No (không bị trộm).",
+      "source_ref": "L14_Naive Bayes.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20181_le",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    }
+  ]
+}

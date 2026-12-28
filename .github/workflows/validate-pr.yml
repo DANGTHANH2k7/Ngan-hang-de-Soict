@@ -60,10 +60,19 @@ jobs:
                       if (seen.has(q.id)) errors.push(f + ': trùng id ' + q.id);
                       seen.add(q.id);
                       if (!q.content) errors.push(f + ': câu ' + q.id + ' thiếu content');
-                      if (!Array.isArray(q.options) || q.options.length < 2) {
+                      if (q.selection_mode && !['single', 'multiple'].includes(q.selection_mode)) errors.push(f + ' [' + q.id + ']: selection_mode không hợp lệ');
+                      if (q.classifications !== undefined && (!Array.isArray(q.classifications) || q.classifications.some(b => !b || typeof b !== 'object' || Array.isArray(b) || ['chapter','topic','question_type'].some(k => typeof b[k] !== 'string')))) errors.push(f + ' [' + q.id + ']: classifications không hợp lệ');
+                      if (q.format !== 'essay' && q.answer) {
+                        const raw = Array.isArray(q.answer) ? q.answer.join(',') : String(q.answer);
+                        const letters = raw.toUpperCase().split(/[\s,;|]+/).filter(Boolean);
+                        const allowed = (q.options || []).map((o,i) => String(o).match(/^([A-Z])[.)\s]/i)?.[1].toUpperCase() || String.fromCharCode(65+i));
+                        if (letters.some(v => !/^[A-Z]$/.test(v) || !allowed.includes(v))) errors.push(f + ' [' + q.id + ']: đáp án ngoài phương án hoặc sai định dạng');
+                        if (q.selection_mode === 'single' && new Set(letters).size > 1) errors.push(f + ' [' + q.id + ']: câu chọn một có nhiều đáp án');
+                      }
+                      if (q.format !== 'essay' && (!Array.isArray(q.options) || q.options.length < 2)) {
                         warnings.push(f + ' [' + q.id + ']: ít hơn 2 phương án');
                       }
-                      if (!q.answer) warnings.push(f + ' [' + q.id + ']: thiếu answer (null)');
+                      if (q.format !== 'essay' && !q.answer) warnings.push(f + ' [' + q.id + ']: thiếu answer (null)');
                       if (!q.source_ref) warnings.push(f + ' [' + q.id + ']: thiếu source_ref');
                       if (q.needs_review) warnings.push(f + ' [' + q.id + ']: needs_review = true');
                     }

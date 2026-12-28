@@ -1,0 +1,155 @@
+{
+  "exam": {
+    "id": "ai_20191",
+    "subjectId": "ai",
+    "name": "AI 20191 — đề chẵn",
+    "minutes": 90,
+    "createdAt": 1798463834249
+  },
+  "questions": [
+    {
+      "id": "ai_20191_01",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 2: Tác tử thông minh",
+      "topic": "Mô tả môi trường công việc (PEAS)",
+      "question_type": "Phân tích tình huống PEAS",
+      "classifications": [
+        {
+          "chapter": "Chương 2: Tác tử thông minh",
+          "topic": "Mô tả môi trường công việc (PEAS)",
+          "question_type": "Phân tích tình huống PEAS"
+        },
+        {
+          "chapter": "Chương 2: Tác tử thông minh",
+          "topic": "Các kiểu môi trường hoạt động",
+          "question_type": "Phân loại / xác định đặc tính"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(2 điểm): Xét bài toán thiết kế một Tác tử nhận dạng vân tay để mở khóa điện thoại: 1.(1 điểm) Mô tả 4 yếu tố PEAS (Performance measure – Environment – Actuators - Sensors) môi trường hoạt động của tác tử đó? 2.(1 điểm) Giải thích các yếu tố (các đặc điểm) của kiểu môi trường hoạt động tác tử đó?",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "1. Mô tả 4 yếu tố PEAS của Tác tử nhận dạng vân tay để mở khóa điện thoại:\n- P (Performance measure - Tiêu chí đánh giá hiệu quả hoạt động): Độ chính xác nhận dạng cao (tỷ lệ chấp nhận đúng chủ sở hữu cao, giảm tối đa tỷ lệ nhận nhầm người lạ FAR và tỷ lệ từ chối nhầm chủ sở hữu FRR), tốc độ xử lý/mở khóa nhanh, tiêu thụ ít năng lượng pin và bảo mật dữ liệu vân tay.\n- E (Environment - Môi trường xung quanh): Ngón tay người dùng (chủ sở hữu hoặc người lạ), trạng thái bề mặt vân tay (khô, ướt, dính bụi, trầy xước, góc đặt và lực ấn khác nhau), điều kiện ánh sáng/nhiệt độ xung quanh và hệ thống khóa màn hình của điện thoại.\n- A (Actuators - Các bộ phận hành động): Cơ chế mở khóa màn hình (truy cập vào hệ điều hành), cơ chế giữ khóa/yêu cầu thử lại hoặc khóa tạm thời/yêu cầu mật khẩu khi sai nhiều lần, hiển thị thông báo trên màn hình hoặc rung phản hồi.\n- S (Sensors - Các bộ phận cảm biến): Cảm biến vân tay (cảm biến quang học, điện dung hoặc siêu âm) để thu nhận hình ảnh/đặc trưng đường vân tay, cảm biến chạm/tiếp xúc để kích hoạt quét.\n\n2. Giải thích các đặc điểm của kiểu môi trường hoạt động (theo 6 tiêu chí phân loại):\n- Quan sát được một phần (Partially observable): Cảm biến chỉ thu nhận được hình ảnh một phần vùng da tiếp xúc tại thời điểm chạm; thông tin có thể bị nhiễu, mờ do ngón tay ướt, bẩn, đặt lệch hoặc bị che khuất nên tác tử không quan sát được toàn bộ trạng thái thực của người dùng.\n- Ngẫu nhiên / Không xác định (Stochastic): Không thể xác định trước hoàn toàn ai sẽ chạm vào cảm biến ở lần tiếp theo, góc đặt ngón tay, lực ấn hay tình trạng bề mặt da như thế nào.\n- Phân đoạn (Episodic): Mỗi lần đặt ngón tay quét vân tay để quyết định mở khóa hay từ chối là một giai đoạn độc lập, không phụ thuộc vào các lần mở khóa thành công trước đó (lưu ý: nếu điện thoại có đếm số lần nhập sai liên tiếp để khóa tạm thời thì có yếu tố liên tiếp ở mức quản lý phiên, nhưng xét riêng tác vụ nhận dạng vân tay là phân đoạn).\n- Tĩnh (Static) / Động (Dynamic): Trong khoảng thời gian một khung hình vân tay đã được chụp lại để tác tử đối chiếu, dữ liệu ảnh không tự thay đổi nên có thể xem là tĩnh; tuy nhiên nếu xét trong quá trình người dùng đặt, di chuyển hoặc nhấc ngón tay trên cảm biến thì trạng thái vật lý thay đổi theo thời gian.\n- Liên tục (Continuous): Dữ liệu đầu vào từ cảm biến (tín hiệu điện dung, quang học, độ ẩm, vị trí và góc xoay của ngón tay) biến đổi liên tục (mặc dù tập hành động đầu ra của tác tử là rời rạc: Mở khóa / Từ chối).\n- Tác tử đơn lẻ (Single-agent): Tác tử nhận dạng vân tay hoạt động độc lập để phân loại mẫu và mở khóa, không tương tác phối hợp hay cạnh tranh theo lượt với một tác tử thông minh khác.",
+      "source_ref": "L2-Tac-tu_Hnew.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20191",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20191_02",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Tìm kiếm đối kháng (Minimax, Alpha-Beta)",
+      "question_type": "Truy vết thuật toán",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm đối kháng (Minimax, Alpha-Beta)",
+          "question_type": "Truy vết thuật toán"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(3 điểm): Cho một cây trò chơi đối kháng như bên dưới: (Lượt tiếp theo là của người chơi Max và Giá trị lượng giá tại nút lá được cho sẵn.) Sử dụng thuật toán duyệt cây: 1.(1 điểm) Áp dụng thuật toán Minimax hãy chỉ ra điểm của mỗi đỉnh trong quá trình duyệt cây (chú ý: Chỉ cần ghi giá trị vào ô trống trong hình) và cạnh được Max lựa chọn cho việc đi tiếp theo? 2.(2 điểm) Áp dụng thuật toán alpha-beta cắt tỉa chỉ ra giá trị ước lượng của mỗi đỉnh, và cạnh nào được cắt nhánh (chú ý: Chỉ cần đánh dấu x tại các cạnh bị cắt nhánh trong hình, giải thích bằng cách ghi giá trị alpha (hoặc beta) của đỉnh đó tại thời điểm điều kiện cắt nhánh xảy ra)?\n\n[Hình: cây trò chơi đối kháng, các con được liệt kê từ trái sang phải.] Gốc MAX có 4 con MIN, ký hiệu tạm M1,M2,M3,M4 để mô tả hình. M1 có 1 con MAX với lá [6,4]. M2 có 3 con MAX với các nhóm lá [2,5], [3,6], [10]. M3 có 2 con MAX với các nhóm lá [1], [1]. M4 có 2 con MAX với các nhóm lá [2,1], [9,8,20]. Các ký hiệu M1–M4 chỉ dùng mô tả vị trí, không có trong hình gốc.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "1. Áp dụng thuật toán Minimax (duyệt từ dưới lên):\n- Tầng MAX (các nút cha trực tiếp của lá, từ trái sang phải):\n  + Con của M1: max(6, 4) = 6\n  + Các con của M2: N21 = max(2, 5) = 5; N22 = max(3, 6) = 6; N23 = max(10) = 10\n  + Các con của M3: N31 = max(1) = 1; N32 = max(1) = 1\n  + Các con của M4: N41 = max(2, 1) = 2; N42 = max(9, 8, 20) = 20\n- Tầng MIN (M1, M2, M3, M4):\n  + M1 = min(6) = 6\n  + M2 = min(5, 6, 10) = 5\n  + M3 = min(1, 1) = 1\n  + M4 = min(2, 20) = 2\n- Tầng gốc MAX:\n  + Gốc MAX = max(M1, M2, M3, M4) = max(6, 5, 1, 2) = 6\n⇒ Cạnh được MAX lựa chọn để đi tiếp theo là cạnh nối từ Gốc MAX đến M1 (nhánh ngoài cùng bên trái, giá trị Minimax = 6).\n\n2. Áp dụng thuật toán cắt tỉa Alpha-Beta (duyệt DFS từ trái sang phải):\n- Khởi tạo tại Gốc MAX: α = -∞, β = +∞.\n- Nhánh M1 (MIN, nhận α = -∞, β = +∞):\n  + Duyệt con MAX của M1 với lá [1, 2]: lần lượt xét 6 (v = 6, α = 6) và 4 (v = 6) ⇒ trả về 6.\n  + M1 nhận v = 6 ⇒ β_M1 = 6; hết con nên trả về 6 cho Gốc MAX.\n  + Gốc MAX nhận v = 6 ⇒ cập nhật α_Gốc = max(-∞, 6) = 6.\n- Nhánh M2 (MIN, nhận α = 6, β = +∞):\n  + Duyệt con trái N21 (MAX, nhận α = 6, β = +∞) với lá [3, 4]: xét 2 (v = 2), xét 5 (v = 5) ⇒ trả về 5 cho M2.\n  + M2 nhận v = 5 ⇒ kiểm tra điều kiện cắt tỉa Alpha tại MIN: v ≤ α (5 ≤ 6) ⇒ ĐÚNG! Cắt tỉa Alpha tại M2 (với α = 6, giá trị ước lượng tại M2 ≤ 5).\n  + Đánh dấu X cắt 2 cạnh: M2 → N22 (bỏ qua nút N22 và lá [1, 5]) và M2 → N23 (bỏ qua nút N23 và lá [6]).\n  + M2 trả về 5 cho Gốc MAX (v_Gốc = max(6, 5) = 6, α_Gốc giữ nguyên = 6).\n- Nhánh M3 (MIN, nhận α = 6, β = +∞):\n  + Duyệt con trái N31 (MAX, nhận α = 6, β = +∞) với lá [7]: v = 1 ⇒ trả về 1 cho M3.\n  + M3 nhận v = 1 ⇒ kiểm tra điều kiện cắt tỉa Alpha tại MIN: v ≤ α (1 ≤ 6) ⇒ ĐÚNG! Cắt tỉa Alpha tại M3 (với α = 6, giá trị ước lượng tại M3 ≤ 1).\n  + Đánh dấu X cắt cạnh: M3 → N32 (bỏ qua nút N32 và lá [7]).\n  + M3 trả về 1 cho Gốc MAX (v_Gốc = max(6, 1) = 6, α_Gốc giữ nguyên = 6).\n- Nhánh M4 (MIN, nhận α = 6, β = +∞):\n  + Duyệt con trái N41 (MAX, nhận α = 6, β = +∞) với lá [3, 7]: xét 2 (v = 2), xét 1 (v = 2) ⇒ trả về 2 cho M4.\n  + M4 nhận v = 2 ⇒ kiểm tra điều kiện cắt tỉa Alpha tại MIN: v ≤ α (2 ≤ 6) ⇒ ĐÚNG! Cắt tỉa Alpha tại M4 (với α = 6, giá trị ước lượng tại M4 ≤ 2).\n  + Đánh dấu X cắt cạnh: M4 → N42 (bỏ qua nút N42 và 3 lá [8-10]).\n  + M4 trả về 2 cho Gốc MAX (v_Gốc = max(6, 2) = 6).\n- Tổng kết giá trị ước lượng tại các đỉnh được duyệt:\n  + Gốc MAX = 6\n  + M1 = 6 (con MAX = 6)\n  + M2 ≤ 5 (con N21 = 5; N22, N23 bị cắt)\n  + M3 ≤ 1 (con N31 = 1; N32 bị cắt)\n  + M4 ≤ 2 (con N41 = 2; N42 bị cắt)\n- Tổng cộng có 4 cạnh bị cắt nhánh: M2 → N22, M2 → N23, M3 → N32 và M4 → N42 (đều do cắt tỉa Alpha khi v ≤ α = 6).",
+      "source_ref": "L5 -Tim kiem doi khang.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20191",
+      "subjectId": "ai",
+      "imageKey": "img_ai_20191_02",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20191_03",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Suy diễn và chứng minh mệnh đề (Modus Ponens, tiến/lùi, hợp giải)",
+      "question_type": "Chứng minh / suy diễn logic",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Suy diễn và chứng minh mệnh đề (Modus Ponens, tiến/lùi, hợp giải)",
+          "question_type": "Chứng minh / suy diễn logic"
+        },
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Dạng chuẩn CNF, DNF và dạng Horn",
+          "question_type": "Biến đổi tương đương / chuyển dạng chuẩn CNF"
+        },
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Logic mệnh đề (cú pháp, ngữ nghĩa, bảng chân lý)",
+          "question_type": "Dịch / biểu diễn câu sang logic"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(3 điểm): Amy, Betty, Cindy và Diane đến cửa hàng hải sản để ăn trưa. Mỗi người trong họ đã gọi 1 món cá. Mỗi món cá chỉ có 1 màu: đỏ hoặc xanh. Bồi bàn đã báo lại rằng: - Phát biểu 1: Trong 3 người Amy, Cindy và Diane, có 2 người gọi món cá màu đỏ. - Phát biểu 2: Betty và Cindy có món cá khác màu - Phát biểu 3: Cindy và Diane có món cá khác màu - Phát biểu 4: Amy và Betty có món cá khác màu 1. (1 điểm) Biểu diễn các Phát biểu 1, 2, 3, 4 trên dưới dạng logic định đề với các ký hiệu định đề như sau: A: Amy gọi món cá màu đỏ; B: Betty gọi món cá màu đỏ; C: Cindy gọi món cá màu đỏ; D: Diane gọi món cá màu đỏ Gợi ý: Phát biểu 1: $(A \\land C \\land \\neg D) \\lor (A \\land \\neg C \\land D) \\lor (\\neg A \\land C \\land D)$ Phát biểu 2: $(B \\Leftrightarrow \\neg C)$ 2. (1 điểm) Chuyển các phát biểu trên về dạng chuẩn CNF (Yêu cầu viết rõ từng bước biến đổi) 3. (1 điểm) Chứng minh bằng phương pháp hợp giải: Betty gọi món cá màu xanh",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "1. Biểu diễn các phát biểu dưới dạng logic định đề (với A, B, C, D là gọi cá màu đỏ; ¬A, ¬B, ¬C, ¬D là gọi cá màu xanh):\n- Phát biểu 1 (Trong 3 người Amy, Cindy và Diane có đúng 2 người gọi cá màu đỏ):\n  F1: (A ∧ C ∧ ¬D) ∨ (A ∧ ¬C ∧ D) ∨ (¬A ∧ C ∧ D)\n- Phát biểu 2 (Betty và Cindy khác màu):\n  F2: B ⇔ ¬C\n- Phát biểu 3 (Cindy và Diane khác màu):\n  F3: C ⇔ ¬D\n- Phát biểu 4 (Amy và Betty khác màu):\n  F4: A ⇔ ¬B\n\n2. Chuyển các phát biểu về dạng chuẩn CNF (từng bước biến đổi):\n- Biến đổi F1 = (A ∧ C ∧ ¬D) ∨ (A ∧ ¬C ∧ D) ∨ (¬A ∧ C ∧ D):\n  + Bước 1 (đặt nhân tử chung A ở 2 cụm đầu và dùng luật phân phối):\n    (A ∧ C ∧ ¬D) ∨ (A ∧ ¬C ∧ D) ≡ A ∧ ((C ∧ ¬D) ∨ (¬C ∧ D))\n    ≡ A ∧ (C ∨ ¬C) ∧ (C ∨ D) ∧ (¬D ∨ ¬C) ∧ (¬D ∨ D)\n    Vì (C ∨ ¬C) ≡ Đúng và (¬D ∨ D) ≡ Đúng nên rút gọn thành:\n    A ∧ (C ∨ D) ∧ (¬C ∨ ¬D)\n  + Bước 2 (phân phối với cụm thứ 3 là ¬A ∧ C ∧ D):\n    F1 ≡ [A ∧ (C ∨ D) ∧ (¬C ∨ ¬D)] ∨ (¬A ∧ C ∧ D)\n    ≡ [A ∨ (¬A ∧ C ∧ D)] ∧ [(C ∨ D) ∨ (¬A ∧ C ∧ D)] ∧ [(¬C ∨ ¬D) ∨ (¬A ∧ C ∧ D)]\n    • Cụm 1: A ∨ (¬A ∧ C ∧ D) ≡ (A ∨ ¬A) ∧ (A ∨ C) ∧ (A ∨ D) ≡ (A ∨ C) ∧ (A ∨ D)\n    • Cụm 2: (C ∨ D) ∨ (¬A ∧ C ∧ D) ≡ (C ∨ D ∨ ¬A) ∧ (C ∨ D) ∧ (C ∨ D) ≡ (C ∨ D) (theo luật hấp thụ)\n    • Cụm 3: (¬C ∨ ¬D) ∨ (¬A ∧ C ∧ D) ≡ (¬C ∨ ¬D ∨ ¬A) ∧ (¬C ∨ ¬D ∨ C) ∧ (¬C ∨ ¬D ∨ D) ≡ (¬A ∨ ¬C ∨ ¬D)\n    ⇒ F1 ≡ (A ∨ C) ∧ (A ∨ D) ∧ (C ∨ D) ∧ (¬A ∨ ¬C ∨ ¬D)\n\n- Biến đổi F2 = (B ⇔ ¬C):\n  + Bước 1 (khử phép tương đương X ⇔ Y ≡ (X ⇒ Y) ∧ (Y ⇒ X)): (B ⇒ ¬C) ∧ (¬C ⇒ B)\n  + Bước 2 (khử phép kéo theo X ⇒ Y ≡ ¬X ∨ Y và bỏ phủ định kép): (¬B ∨ ¬C) ∧ (C ∨ B)\n\n- Biến đổi F3 = (C ⇔ ¬D):\n  + Bước 1 (khử phép tương đương): (C ⇒ ¬D) ∧ (¬D ⇒ C)\n  + Bước 2 (khử phép kéo theo và bỏ phủ định kép): (¬C ∨ ¬D) ∧ (D ∨ C)\n\n- Biến đổi F4 = (A ⇔ ¬B):\n  + Bước 1 (khử phép tương đương): (A ⇒ ¬B) ∧ (¬B ⇒ A)\n  + Bước 2 (khử phép kéo theo và bỏ phủ định kép): (¬A ∨ ¬B) ∧ (B ∨ A)\n\nTập mệnh đề CNF của cơ sở tri thức KB (bỏ mệnh đề trùng C ∨ D):\n(1) A ∨ C\n(2) A ∨ D\n(3) C ∨ D\n(4) ¬A ∨ ¬C ∨ ¬D\n(5) ¬B ∨ ¬C\n(6) B ∨ C\n(7) ¬C ∨ ¬D\n(8) ¬A ∨ ¬B\n(9) A ∨ B\n\n3. Chứng minh bằng phương pháp hợp giải: “Betty gọi món cá màu xanh” (¬B):\n- Bước 1: Phủ định kết luận cần chứng minh α = ¬B, ta được ¬α = ¬(¬B) ≡ B. Thêm (10) B vào tập mệnh đề.\n- Bước 2: Áp dụng liên tiếp luật hợp giải:\n  1. Hợp giải (10) B và (5) ¬B ∨ ¬C (triệt tiêu B, ¬B) ⇒ thu được (11) ¬C.\n  2. Hợp giải (10) B và (8) ¬A ∨ ¬B (triệt tiêu B, ¬B) ⇒ thu được (12) ¬A.\n  3. Hợp giải (11) ¬C và (1) A ∨ C (triệt tiêu ¬C, C) ⇒ thu được (13) A.\n  4. Hợp giải (12) ¬A và (13) A (triệt tiêu ¬A, A) ⇒ thu được {} (mệnh đề rỗng / mâu thuẫn).\n- Kết luận: Xuất hiện mâu thuẫn {}, chứng tỏ giả thiết phản chứng B là sai. Vậy Betty gọi món cá màu xanh (¬B) là ĐÚNG.",
+      "source_ref": "L9_Logic dinh de_Phan 1.pdf; L10_Logic dinh de_Phan 2.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20191",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20191_04",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 5: Học máy",
+      "topic": "Thuật toán k-NN và các độ đo khoảng cách",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 5: Học máy",
+          "topic": "Thuật toán k-NN và các độ đo khoảng cách",
+          "question_type": "Tính toán / áp dụng công thức"
+        },
+        {
+          "chapter": "Chương 5: Học máy",
+          "topic": "Thuật toán k-NN và các độ đo khoảng cách",
+          "question_type": "Đánh giá / phân tích mô hình"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(2 điểm) Cho một tập dữ liệu gồm có 5 mẫu: $\\{((1,1),-1),((1,7),+1),((3,3),+1),((5,4),-1),((2,5),-1)\\}$. Trong đó, mỗi mẫu được định dạng như sau $((x_i,y_i),c_i)$ với $x_i$ và $y_i$ là thuộc tính của dữ liệu (nguyên dương); $c_i$ là nhãn lớp.\n1. (1 điểm) Sử dụng k-NN với $k=3$ và khoảng cách Manhattan $d((u,v),(p,q))=|u-p|+|v-q|$ để phân loại cho dữ liệu có thuộc tính $(3,6)$.\n2. (0.5 điểm) Kết quả phân loại của k-NN với khoảng cách Euclit có thay đổi không khi ta cho trọng số mỗi thuộc tính là $0.5$. Tại sao?\n3. (0.5 điểm) Khi số $k$ tăng từ 1 tới bằng tất cả mẫu trong tập huấn luyện, kết quả đánh giá trên tập test luôn tăng đúng không? Kết quả điều gì sẽ xảy ra trong tập test khi $k$ bằng tất cả mẫu trong tập huấn luyện.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "1. Phân loại điểm z = (3, 6) bằng k-NN với k = 3 và khoảng cách Manhattan d((u, v), (p, q)) = |u - p| + |v - q|:\nTính khoảng cách từ z = (3, 6) đến từng mẫu trong tập huấn luyện:\n- Mẫu 1 (1, 1), nhãn -1: d = |1 - 3| + |1 - 6| = 2 + 5 = 7\n- Mẫu 2 (1, 7), nhãn +1: d = |1 - 3| + |7 - 6| = 2 + 1 = 3\n- Mẫu 3 (3, 3), nhãn +1: d = |3 - 3| + |3 - 6| = 0 + 3 = 3\n- Mẫu 4 (5, 4), nhãn -1: d = |5 - 3| + |4 - 6| = 2 + 2 = 4\n- Mẫu 5 (2, 5), nhãn -1: d = |2 - 3| + |5 - 6| = 1 + 1 = 2\n\nSắp xếp theo khoảng cách tăng dần:\n1) (2, 5) — d = 2, nhãn -1\n2) (1, 7) — d = 3, nhãn +1\n3) (3, 3) — d = 3, nhãn +1\n4) (5, 4) — d = 4, nhãn -1\n5) (1, 1) — d = 7, nhãn -1\n\nVới k = 3, tập 3 láng giềng gần nhất NB(z) gồm: {(2, 5) nhãn -1, (1, 7) nhãn +1, (3, 3) nhãn +1}.\nThực hiện biểu quyết đa số (max-voting): nhãn +1 có 2 phiếu, nhãn -1 có 1 phiếu.\n⇒ Kết luận: Điểm (3, 6) được phân loại vào nhãn lớp +1.\n\n2. Kết quả phân loại của k-NN với khoảng cách Euclid khi cho trọng số mỗi thuộc tính là 0.5:\n- Không thay đổi.\n- Giải thích: Theo công thức khoảng cách Euclid có trọng số thuộc tính d_w(x, z) = √(∑ w_i · (x_i - z_i)²), khi gán cùng trọng số w_1 = w_2 = 0.5 cho mọi thuộc tính thì:\n  d_w(x, z) = √(0.5·(x_1 - z_1)² + 0.5·(x_2 - z_2)²) = √0.5 · √((x_1 - z_1)² + (x_2 - z_2)²) = √0.5 · d_Euclid(x, z).\n  Vì mọi khoảng cách đều được nhân với cùng một hằng số dương (√0.5), thứ tự sắp xếp khoảng cách giữa các điểm huấn luyện đến điểm cần phân loại không hề thay đổi. Do đó, tập k láng giềng gần nhất giữ nguyên và kết quả phân loại không thay đổi.\n\n3. Ảnh hưởng khi tăng k từ 1 tới tất cả mẫu (N) trong tập huấn luyện:\n- Phát biểu “kết quả đánh giá trên tập test luôn tăng” là KHÔNG ĐÚNG. Khi k quá nhỏ (k = 1), mô hình dễ bị ảnh hưởng bởi nhiễu (overfitting). Tăng k lên một mức hợp lý giúp giảm nhiễu và cải thiện độ chính xác trên tập test; nhưng nếu tăng k quá lớn, mô hình sẽ lan sang các vùng dữ liệu ít liên quan (underfitting), làm sai số tăng lên và kết quả dự đoán trên tập test bị tệ đi.\n- Khi k bằng tất cả số mẫu trong tập huấn luyện (k = N): Mọi điểm cần dự đoán trên tập test đều xét chung một tập láng giềng là toàn bộ tập huấn luyện. Với cơ chế biểu quyết đa số, mô hình sẽ luôn gán nhãn lớp chiếm đa số trong tập huấn luyện cho mọi điểm trên tập test bất kể giá trị thuộc tính của chúng là gì (cụ thể ở tập dữ liệu trên có 3 mẫu -1 và 2 mẫu +1 nên mọi điểm test đều bị phân loại thành -1).",
+      "source_ref": "L13_KNN.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20191",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    }
+  ]
+}

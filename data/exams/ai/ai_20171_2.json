@@ -1,0 +1,150 @@
+{
+  "exam": {
+    "id": "ai_20171_2",
+    "subjectId": "ai",
+    "name": "AI 20171 — bộ 2",
+    "minutes": 90,
+    "createdAt": 1798463834249
+  },
+  "questions": [
+    {
+      "id": "ai_20171_2_01",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 2: Tác tử thông minh",
+      "topic": "Mô tả môi trường công việc (PEAS)",
+      "question_type": "Phân tích tình huống PEAS",
+      "classifications": [
+        {
+          "chapter": "Chương 2: Tác tử thông minh",
+          "topic": "Mô tả môi trường công việc (PEAS)",
+          "question_type": "Phân tích tình huống PEAS"
+        },
+        {
+          "chapter": "Chương 2: Tác tử thông minh",
+          "topic": "Các kiểu môi trường hoạt động",
+          "question_type": "Phân loại / xác định đặc tính"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(2đ) a. Mô tả 4 yếu tố PEAS (Performance measure – Environment – Actuators - Sensors) trong các tác tử trong bài tập lớn của sinh viên. b. Giải thích các yếu tố (các đặc điểm) của kiểu môi trường tác tử đó.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "answer": null,
+      "explanation": "Do đề bài mở theo đề tài bài tập lớn (BTL) của từng sinh viên (không cố định một hệ thống duy nhất trong tài liệu), dưới đây trình bày khung phân tích PEAS và 6 đặc điểm môi trường chuẩn theo bài giảng, kèm minh họa chi tiết cho một tác tử BTL tiêu biểu (Tác tử chơi cờ / trò chơi đối kháng hoặc Tác tử tìm đường/hút bụi; ở đây lấy ví dụ Tác tử chơi cờ tự động có tính giờ):\n\na. Mô tả 4 yếu tố PEAS của tác tử trong bài tập lớn:\n- P (Performance measure - Tiêu chí đánh giá hiệu quả hoạt động): Thước đo khách quan đánh giá mức độ thành công của tác tử. Với tác tử chơi cờ: thắng ván cờ (hoặc hòa nếu ở thế yếu), tối đa hóa điểm số/lợi thế quân cờ, tuân thủ đúng luật chơi và quản lý tốt thời gian thi đấu để không bị xử thua do hết giờ.\n- E (Environment - Môi trường xung quanh): Không gian/địa điểm nơi tác tử hoạt động. Với tác tử chơi cờ: bàn cờ, vị trí các quân cờ hiện tại, đối thủ (người hoặc tác tử khác), luật chơi và đồng hồ tính giờ.\n- A (Actuators - Các bộ phận hành động): Cơ chế vật lý hoặc kỹ thuật số mà tác tử dùng để tác động lên môi trường. Với tác tử chơi cờ: cơ cấu/cánh tay gắp đặt quân cờ (hoặc giao diện phần mềm xuất nước đi hợp lệ) và thao tác nhấn/chuyển lượt đồng hồ.\n- S (Sensors - Các bộ phận cảm biến): Cơ quan/bộ phận thu nhận thông tin từ môi trường. Với tác tử chơi cờ: camera/cảm biến bàn cờ (hoặc bộ đọc trạng thái bàn cờ số hóa) để nhận biết vị trí quân cờ, nước đi của đối thủ và bộ đọc thời gian còn lại trên đồng hồ.\n\nb. Giải thích 6 đặc điểm (kiểu môi trường) của môi trường hoạt động:\n1. Quan sát được hoàn toàn (Fully observable) hay một phần (Partially observable): Với tác tử chơi cờ, môi trường quan sát được hoàn toàn vì cảm biến cho phép truy cập đầy đủ toàn bộ trạng thái bàn cờ và thời gian tại mọi thời điểm.\n2. Xác định (Deterministic) hay ngẫu nhiên (Stochastic): Trạng thái kế tiếp được xác định hoàn toàn bởi trạng thái hiện tại và hành động của tác tử; tuy nhiên do có đối thủ nên được gọi là môi trường chiến lược (Strategic).\n3. Phân đoạn (Episodic) hay liên tiếp (Sequential): Là môi trường liên tiếp, vì mỗi nước đi ở hiện tại phụ thuộc vào lịch sử các nước đi trước và ảnh hưởng trực tiếp đến các trạng thái, quyết định về sau.\n4. Tĩnh (Static), bán động (Semi-dynamic) hay động (Dynamic): Nếu trò chơi không tính giờ là môi trường tĩnh (bàn cờ không tự đổi khi tác tử suy nghĩ); nếu có tính giờ là môi trường bán động (bàn cờ không đổi nhưng điểm hiệu quả giảm dần theo thời gian trôi qua).\n5. Rời rạc (Discrete) hay liên tục (Continuous): Không gian trạng thái bàn cờ và tập nước đi hợp lệ là hữu hạn, phân biệt rõ ràng nên là môi trường rời rạc (nếu không tính yếu tố thời gian liên tục của đồng hồ).\n6. Đơn tác tử (Single-agent) hay đa tác tử (Multi-agent): Có hai tác tử cùng tham gia đối kháng trực tiếp vì mục tiêu xung đột nhau nên là môi trường đa tác tử cạnh tranh (Competitive multi-agent).",
+      "source_ref": "L2-Tac-tu_Hnew.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "low",
+      "examId": "ai_20171_2",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "pending"
+    },
+    {
+      "id": "ai_20171_2_02",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Tìm kiếm đối kháng (Minimax, Alpha-Beta)",
+      "question_type": "Truy vết thuật toán",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm đối kháng (Minimax, Alpha-Beta)",
+          "question_type": "Truy vết thuật toán"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(3đ) Cho cây trò chơi đối kháng như hình vẽ. Trong đó max là máy tính và chuẩn bị đi. Hãy sử dụng thuật toán alpha-beta cắt tỉa để duyệt cây và chỉ ra những cạnh bị cắt và số lượng đỉnh không phải duyệt so với thuật toán max-min.\n\n[Hình: cây trò chơi đối kháng.] Cấu trúc chép từ hình, theo thứ tự trái sang phải: A(MAX) có B,C; B(MIN) có D,E; C(MIN) có F,G; D(MAX) có H; E(MAX) có I,J,K; F(MAX) có L; G(MAX) có M. Giá trị lá: H=5, I=4, J=9, K=13, L=3, M=10.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "Áp dụng thuật toán cắt tỉa Alpha-Beta (duyệt theo chiều sâu DFS từ trái sang phải). Quy ước:\n- Khởi tạo tại gốc A(MAX): α = -∞, β = +∞.\n- Tại nút MAX: cập nhật v = max(v, giá_trị_con); nếu v ≥ β thì cắt tỉa Beta (dừng duyệt các con còn lại và trả về v); nếu chưa cắt thì cập nhật α = max(α, v).\n- Tại nút MIN: cập nhật v = min(v, giá_trị_con); nếu v ≤ α thì cắt tỉa Alpha (dừng duyệt các con còn lại và trả về v); nếu chưa cắt thì cập nhật β = min(β, v).\n\nQuá trình duyệt chi tiết:\n1. Bắt đầu tại A(MAX) với (α = -∞, β = +∞). Truyền (-∞, +∞) xuống con trái B(MIN).\n2. Tại B(MIN) với (α = -∞, β = +∞), truyền (-∞, +∞) xuống con trái D(MAX).\n3. Tại D(MAX) với (α = -∞, β = +∞):\n   - Duyệt lá H = 5 ⇒ v_D = max(-∞, 5) = 5. Kiểm tra 5 ≥ +∞ (sai). Cập nhật α_D = 5.\n   - Hết con của D ⇒ D trả về 5 cho B.\n4. Tại B(MIN): nhận giá trị 5 từ D ⇒ v_B = min(+∞, 5) = 5. Kiểm tra 5 ≤ -∞ (sai). Cập nhật β_B = 5.\n   - Tiếp tục truyền (α = -∞, β = 5) xuống con phải E(MAX).\n5. Tại E(MAX) với (α = -∞, β = 5):\n   - Duyệt lá I = 4 ⇒ v_E = max(-∞, 4) = 4. Kiểm tra 4 ≥ 5 (sai). Cập nhật α_E = 4.\n   - Duyệt lá J = 9 ⇒ v_E = max(4, 9) = 9.\n   - Kiểm tra điều kiện cắt: v_E ≥ β_E (9 ≥ 5) ⇒ ĐÚNG! Thực hiện CẮT TỈA BETA tại E.\n   - Cạnh bị cắt: E → K (không duyệt đỉnh K).\n   - E trả về 9 cho B.\n6. Tại B(MIN): nhận giá trị 9 từ E ⇒ v_B = min(5, 9) = 5. Hết con của B ⇒ B trả về 5 cho A.\n7. Tại A(MAX): nhận giá trị 5 từ B ⇒ v_A = max(-∞, 5) = 5. Kiểm tra 5 ≥ +∞ (sai). Cập nhật α_A = 5.\n   - Tiếp tục truyền (α = 5, β = +∞) xuống con phải C(MIN).\n8. Tại C(MIN) với (α = 5, β = +∞), truyền (α = 5, β = +∞) xuống con trái F(MAX).\n9. Tại F(MAX) với (α = 5, β = +∞):\n   - Duyệt lá L = 3 ⇒ v_F = max(-∞, 3) = 3. Kiểm tra 3 ≥ +∞ (sai).\n   - Hết con của F ⇒ F trả về 3 cho C.\n10. Tại C(MIN): nhận giá trị 3 từ F ⇒ v_C = min(+∞, 3) = 3.\n    - Kiểm tra điều kiện cắt: v_C ≤ α_C (3 ≤ 5) ⇒ ĐÚNG! Thực hiện CẮT TỈA ALPHA tại C.\n    - Cạnh bị cắt: C → G (không duyệt toàn bộ cây con gốc G, gồm đỉnh G và lá M).\n    - C trả về 3 cho A.\n11. Tại A(MAX): nhận giá trị 3 từ C ⇒ v_A = max(5, 3) = 5. Kết thúc tìm kiếm: A chọn nước đi A → B với giá trị Minimax = 5.\n\nTổng kết:\n- Các cạnh bị cắt: E → K và C → G (kéo theo không xét cạnh G → M).\n- Số lượng đỉnh không phải duyệt so với thuật toán Minimax (Max-Min): có 3 đỉnh không phải duyệt là K, G và M (Alpha-Beta duyệt 10/13 đỉnh của cây, tiết kiệm 3 đỉnh so với 13 đỉnh của Minimax).",
+      "source_ref": "L5 -Tim kiem doi khang.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20171_2",
+      "subjectId": "ai",
+      "imageKey": "img_ai_20171_2_02",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20171_2_03",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Hợp nhất (Unification) và hợp giải trong logic vị từ",
+      "question_type": "Chứng minh / suy diễn logic",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Hợp nhất (Unification) và hợp giải trong logic vị từ",
+          "question_type": "Chứng minh / suy diễn logic"
+        },
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Dạng chuẩn CNF, DNF và dạng Horn",
+          "question_type": "Biến đổi tương đương / chuyển dạng chuẩn CNF"
+        },
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Logic vị từ (FOL): cú pháp, ngữ nghĩa và lượng từ",
+          "question_type": "Dịch / biểu diễn câu sang logic"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(3đ): Giả sử chúng ta có cơ sở tri thức KB gồm các giả thiết sau: 1) “Bất kỳ bệnh nhân rát họng và viêm nhiễm thì viêm họng và đi chữa họng“ 2) “Bất kỳ bệnh nhân thân nhiệt $>37^{\\circ}$ thì sốt” 3) “ Bất kỳ bệnh nhân ốm trên 7 ngày và sốt thì viêm nhiễm” 4) “Bất kỳ bệnh nhân sốt và ho và kèm theo khó thở hoặc kèm theo tiếng ran thì viêm phổi” 5) Bất kỳ bệnh nhân viêm họng và không bị bệnh X thì bệnh nhân được cho uống thuốc Y 6) Bạn An có thân nhiệt $>37^{\\circ}$ và ốm trên 7 ngày 7) Bạn An bị rát họng 8) Bạn An không bị bệnh X a. Biểu diễn các giả thiết trên dưới dạng logic vị từ và đưa các biểu thức logic trên về dạng chuẩn CNF. b. Chứng minh “Bạn An được cho uống thuốc Y” đúng bằng phương pháp hợp giải.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "Định nghĩa các vị từ và hằng:\n- Biến: x (bệnh nhân); Hằng: An.\n- Vị từ: RatHong(x), ViemNhiem(x), ViemHong(x), ChuaHong(x), NhietDoTren37(x), Sot(x), OmTren7Ngay(x), Ho(x), KhoTho(x), TiengRan(x), ViemPhoi(x), BenhX(x), UongThuocY(x).\n\na. Biểu diễn các giả thiết dưới dạng Logic vị từ (FOL) và chuyển sang dạng chuẩn CNF:\n- Biểu diễn FOL:\n  1) ∀x: (RatHong(x) ∧ ViemNhiem(x)) ⇒ (ViemHong(x) ∧ ChuaHong(x))\n  2) ∀x: NhietDoTren37(x) ⇒ Sot(x)\n  3) ∀x: (OmTren7Ngay(x) ∧ Sot(x)) ⇒ ViemNhiem(x)\n  4) ∀x: (Sot(x) ∧ Ho(x) ∧ (KhoTho(x) ∨ TiengRan(x))) ⇒ ViemPhoi(x)\n  5) ∀x: (ViemHong(x) ∧ ¬BenhX(x)) ⇒ UongThuocY(x)\n  6) NhietDoTren37(An) ∧ OmTren7Ngay(An)\n  7) RatHong(An)\n  8) ¬BenhX(An)\n\n- Chuyển về dạng chuẩn hội (CNF) (bỏ lượng từ ∀, khử ⇒ bằng A ⇒ B ≡ ¬A ∨ B, áp dụng De Morgan và luật phân phối):\n  1) ¬(RatHong(x) ∧ ViemNhiem(x)) ∨ (ViemHong(x) ∧ ChuaHong(x))\n     ≡ (¬RatHong(x) ∨ ¬ViemNhiem(x) ∨ ViemHong(x)) ∧ (¬RatHong(x) ∨ ¬ViemNhiem(x) ∨ ChuaHong(x))\n     Tách thành 2 mệnh đề:\n     (C1a) ¬RatHong(x) ∨ ¬ViemNhiem(x) ∨ ViemHong(x)\n     (C1b) ¬RatHong(x) ∨ ¬ViemNhiem(x) ∨ ChuaHong(x)\n  2) (C2) ¬NhietDoTren37(x) ∨ Sot(x)\n  3) (C3) ¬OmTren7Ngay(x) ∨ ¬Sot(x) ∨ ViemNhiem(x)\n  4) ¬(Sot(x) ∧ Ho(x) ∧ (KhoTho(x) ∨ TiengRan(x))) ∨ ViemPhoi(x)\n     ≡ (¬Sot(x) ∨ ¬Ho(x) ∨ (¬KhoTho(x) ∧ ¬TiengRan(x))) ∨ ViemPhoi(x)\n     Tách thành 2 mệnh đề:\n     (C4a) ¬Sot(x) ∨ ¬Ho(x) ∨ ¬KhoTho(x) ∨ ViemPhoi(x)\n     (C4b) ¬Sot(x) ∨ ¬Ho(x) ∨ ¬TiengRan(x) ∨ ViemPhoi(x)\n  5) (C5) ¬ViemHong(x) ∨ BenhX(x) ∨ UongThuocY(x)\n  6) Tách thành 2 mệnh đề:\n     (C6a) NhietDoTren37(An)\n     (C6b) OmTren7Ngay(An)\n  7) (C7) RatHong(An)\n  8) (C8) ¬BenhX(An)\n\nb. Chứng minh “Bạn An được cho uống thuốc Y” — UongThuocY(An) bằng phương pháp hợp giải (phản chứng):\n- Bước 1: Phủ định kết luận cần chứng minh và thêm vào tập mệnh đề:\n  (C9) ¬UongThuocY(An)\n- Bước 2: Áp dụng liên tiếp luật hợp giải kết hợp phép thế đồng nhất θ:\n  1. Hợp giải (C6a) NhietDoTren37(An) và (C2) ¬NhietDoTren37(x) ∨ Sot(x) với phép thế θ = {x/An}\n     ⇒ thu được (C10) Sot(An).\n  2. Hợp giải (C10) Sot(An) và (C3) ¬OmTren7Ngay(x) ∨ ¬Sot(x) ∨ ViemNhiem(x) với θ = {x/An}\n     ⇒ thu được (C11) ¬OmTren7Ngay(An) ∨ ViemNhiem(An).\n  3. Hợp giải (C6b) OmTren7Ngay(An) và (C11) ¬OmTren7Ngay(An) ∨ ViemNhiem(An)\n     ⇒ thu được (C12) ViemNhiem(An).\n  4. Hợp giải (C12) ViemNhiem(An) và (C1a) ¬RatHong(x) ∨ ¬ViemNhiem(x) ∨ ViemHong(x) với θ = {x/An}\n     ⇒ thu được (C13) ¬RatHong(An) ∨ ViemHong(An).\n  5. Hợp giải (C7) RatHong(An) và (C13) ¬RatHong(An) ∨ ViemHong(An)\n     ⇒ thu được (C14) ViemHong(An).\n  6. Hợp giải (C14) ViemHong(An) và (C5) ¬ViemHong(x) ∨ BenhX(x) ∨ UongThuocY(x) với θ = {x/An}\n     ⇒ thu được (C15) BenhX(An) ∨ UongThuocY(An).\n  7. Hợp giải (C8) ¬BenhX(An) và (C15) BenhX(An) ∨ UongThuocY(An)\n     ⇒ thu được (C16) UongThuocY(An).\n  8. Hợp giải (C16) UongThuocY(An) và (C9) ¬UongThuocY(An)\n     ⇒ thu được {} (mệnh đề rỗng / mâu thuẫn).\n- Kết luận: Xuất hiện mâu thuẫn {}, chứng tỏ giả thiết phản chứng là sai. Vậy mệnh đề “Bạn An được cho uống thuốc Y” (UongThuocY(An)) là ĐÚNG.",
+      "source_ref": "L11_Logic vi tu.pdf; L10_Logic dinh de_Phan 2.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20171_2",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20171_2_04",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 5: Học máy",
+      "topic": "Phân lớp Naïve Bayes và ứng dụng phân loại văn bản",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 5: Học máy",
+          "topic": "Phân lớp Naïve Bayes và ứng dụng phân loại văn bản",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(2đ): Cho tập dữ liệu D như sau:\n\n| A | B | C | Y |\n| --- | --- | --- | --- |\n| 0 | 1 | 1 | True |\n| 1 | 1 | 0 | True |\n| 1 | 0 | 1 | False |\n| 1 | 1 | 1 | False |\n| 0 | 1 | 1 | True |\n| 0 | 0 | 0 | True |\n| 0 | 1 | 1 | False |\n| 1 | 0 | 1 | False |\n| 0 | 1 | 0 | True |\n| 1 | 1 | 1 | True |\n\n Trong đó, mỗi hàng là một ví dụ (instance/example) được biểu diễn bởi các thuộc tính A, B, C và Y. Miền giá trị của các thuộc tính đầu vào A, B, C là {0,1}, miền giá trị thuộc tính phân loại Y là {True, False}. Áp dụng giải thuật phân loại Naïve Bayes, hãy diễn giải chi tiết quá trình phân loại (xác định nhãn lớp) của ví dụ đầu vào (A=1, B=0, C=1).",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "Áp dụng giải thuật phân loại Naïve Bayes với giả thiết các thuộc tính độc lập có điều kiện đối với từng nhãn lớp:\nc_NB = argmax_{c_i ∈ {True, False}} P(Y = c_i) × P(A = 1 | Y = c_i) × P(B = 0 | Y = c_i) × P(C = 1 | Y = c_i)\n\nBước 1: Tính xác suất tiên nghiệm (prior) của mỗi nhãn lớp trên tập D (10 mẫu):\n- Số mẫu có Y = True: 6 mẫu (các dòng 1, 2, 5, 6, 9, 10) ⇒ P(Y = True) = 6 / 10 = 0.6\n- Số mẫu có Y = False: 4 mẫu (các dòng 3, 4, 7, 8) ⇒ P(Y = False) = 4 / 10 = 0.4\n\nBước 2: Tính xác suất có điều kiện của từng giá trị thuộc tính đầu vào z = (A=1, B=0, C=1) theo từng lớp:\n- Đối với lớp Y = True (6 mẫu):\n  + P(A = 1 | Y = True) = 2 / 6 = 1 / 3 ≈ 0.3333 (dòng 2, 10)\n  + P(B = 0 | Y = True) = 1 / 6 ≈ 0.1667 (dòng 6)\n  + P(C = 1 | Y = True) = 3 / 6 = 0.5 (dòng 1, 5, 10)\n- Đối với lớp Y = False (4 mẫu):\n  + P(A = 1 | Y = False) = 3 / 4 = 0.75 (dòng 3, 4, 8)\n  + P(B = 0 | Y = False) = 2 / 4 = 0.5 (dòng 3, 8)\n  + P(C = 1 | Y = False) = 4 / 4 = 1.0 (dòng 3, 4, 7, 8)\n\nBước 3: Tính likelihood P(z | Y) và tích xác suất P(Y) × P(z | Y) cho mỗi lớp:\n- Đối với lớp Y = True:\n  + P(z | Y = True) = (2/6) × (1/6) × (3/6) = 1 / 36 ≈ 0.0278\n  + P(Y = True) × P(z | Y = True) = 0.6 × (1/36) = 1 / 60 ≈ 0.0167\n- Đối với lớp Y = False:\n  + P(z | Y = False) = (3/4) × (2/4) × (4/4) = 0.75 × 0.5 × 1.0 = 0.375\n  + P(Y = False) × P(z | Y = False) = 0.4 × 0.375 = 0.15\n\n(Nếu chuẩn hóa xác suất hậu nghiệm: P(Y=True | z) = 0.0167 / (0.0167 + 0.15) = 0.1; P(Y=False | z) = 0.9).\n\nBước 4: Kết luận:\nVì P(Y = False) × P(z | Y = False) = 0.15 > P(Y = True) × P(z | Y = True) ≈ 0.0167, ví dụ đầu vào (A=1, B=0, C=1) được phân loại vào nhãn lớp False.",
+      "source_ref": "L14_Naive Bayes.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20171_2",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    }
+  ]
+}

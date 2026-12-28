@@ -1,0 +1,145 @@
+{
+  "exam": {
+    "id": "ai_20171_1",
+    "subjectId": "ai",
+    "name": "AI 20171 — bộ 1",
+    "minutes": 90,
+    "createdAt": 1798463834249
+  },
+  "questions": [
+    {
+      "id": "ai_20171_1_01",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 2: Tác tử thông minh",
+      "topic": "Mô tả môi trường công việc (PEAS)",
+      "question_type": "Phân tích tình huống PEAS",
+      "classifications": [
+        {
+          "chapter": "Chương 2: Tác tử thông minh",
+          "topic": "Mô tả môi trường công việc (PEAS)",
+          "question_type": "Phân tích tình huống PEAS"
+        },
+        {
+          "chapter": "Chương 2: Tác tử thông minh",
+          "topic": "Các kiểu môi trường hoạt động",
+          "question_type": "Phân loại / xác định đặc tính"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(2 điểm) Xét bài toán thiết kế một Tác tử chơi cờ có tính giờ. 1-a (1 điểm). Mô tả 4 yếu tố PEAS (Performance measure – Environment – Actuators - Sensors) của môi trường hoạt động của tác tử đó. 1-b (1 điểm). Giải thích các yếu tố (các đặc điểm) của kiểu môi trường hoạt động của tác tử đó.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "1-a. Mô tả 4 yếu tố PEAS cho Tác tử chơi cờ có tính giờ:\n- P (Performance measure - Tiêu chí đánh giá hiệu quả hoạt động): Thắng ván cờ (hoặc hòa nếu không thể thắng), tối đa hóa điểm số/hệ số, tuân thủ đúng luật chơi và quản lý tốt thời gian để không bị thua do hết giờ.\n- E (Environment - Môi trường xung quanh): Bàn cờ, vị trí các quân cờ trên bàn, đối thủ (người hoặc máy), đồng hồ tính giờ thi đấu và luật chơi cờ.\n- A (Actuators - Các bộ phận hành động): Cơ cấu di chuyển quân cờ (cánh tay robot gắp/đặt quân trên bàn cờ vật lý hoặc bộ hiển thị/xuất nước đi trên giao diện điện tử) và cơ cấu nhấn đồng hồ tính giờ sau khi hoàn thành nước đi.\n- S (Sensors - Các bộ phận cảm biến): Camera/cảm biến hình ảnh (hoặc bộ đọc trạng thái bàn cờ điện tử) để nhận biết vị trí các quân cờ và nước đi của đối thủ; bộ cảm biến/đọc thời gian còn lại trên đồng hồ.\n\n1-b. Giải thích các đặc điểm của kiểu môi trường hoạt động (theo 6 chiều phân loại):\n1. Quan sát được hoàn toàn (Fully observable): Cảm biến của tác tử cho phép truy cập đầy đủ toàn bộ trạng thái hiện tại của bàn cờ (vị trí tất cả các quân cờ) và thời gian trên đồng hồ tại mỗi thời điểm.\n2. Xác định / Chiến lược (Deterministic / Strategic): Trạng thái tiếp theo của bàn cờ được xác định hoàn toàn dựa trên trạng thái hiện tại và nước đi của tác tử (ngoại trừ hành động chưa biết trước của đối thủ — môi trường xác định đối với tác tử nhưng có đối thủ cạnh tranh được gọi là môi trường chiến lược).\n3. Liên tiếp (Sequential): Mỗi quyết định chọn nước đi ở hiện tại phụ thuộc vào các nước đi trước đó và ảnh hưởng trực tiếp đến các trạng thái, nước đi tiếp theo trong suốt ván cờ (không phải phân đoạn).\n4. Bán động (Semi-dynamic): Trong lúc tác tử cân nhắc suy nghĩ nước đi, trạng thái bàn cờ (môi trường) không tự thay đổi, nhưng hiệu quả hoạt động của tác tử thay đổi theo thời gian trôi qua do đồng hồ tính giờ.\n5. Rời rạc (Discrete): Tập các trạng thái bàn cờ (số ô hữu hạn) và tập các nước đi hợp lệ là hữu hạn, được định nghĩa phân biệt rõ ràng (nếu xét riêng đồng hồ thời gian thì thời gian trôi liên tục, nhưng không gian trạng thái - hành động của bàn cờ là rời rạc).\n6. Đa tác tử cạnh tranh (Multi-agent / Competitive): Có hai tác tử (tác tử và đối thủ) cùng tham gia và cạnh tranh đối kháng trực tiếp để giành chiến thắng.",
+      "source_ref": "L2-Tac-tu_Hnew.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20171_1",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20171_1_02",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+      "topic": "Tìm kiếm có thông tin (Greedy Best-First, A*, heuristic)",
+      "question_type": "Truy vết thuật toán",
+      "classifications": [
+        {
+          "chapter": "Chương 3: Giải quyết vấn đề bằng tìm kiếm",
+          "topic": "Tìm kiếm có thông tin (Greedy Best-First, A*, heuristic)",
+          "question_type": "Truy vết thuật toán"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(3 điểm) Xét bài toán tìm kiếm trên đồ thị như sau: - Mỗi cạnh nối 2 đỉnh có chi phí như trên hình vẽ (Ví dụ: cạnh SC chi phí là 6). - S là trạng thái xuất phát, G1, G2 và G3 là các trạng thái đích. - Mỗi nút có giá trị ước lượng đến đích như hình vẽ (Ví dụ: S đến đích là 9). Yêu cầu: - Sử dụng giải thuật tìm kiếm A*, hãy diễn giải chi tiết quá trình tìm kiếm đường đi từ S đến đích. Trong đó nêu rõ thứ tự xét duyệt các nút, cấu trúc Fringe, Closed và các phần tử trong 2 cấu trúc này trong quá trình duyệt đồ thị.\n\n[Hình: đồ thị có hướng, chi phí trên cạnh và heuristic trong nút.] Dữ liệu chép từ hình: h(S)=9, h(A)=7, h(B)=10, h(C)=10, h(D)=6, h(E)=1, h(F)=7, h(G1)=h(G2)=h(G3)=0. Các cạnh (nguồn → đích: chi phí): S→A:3; S→B:1; S→C:6; S→D:3; A→G1:10; A→E:7; E→G1:1; D→B:5; D→G2:6; B→C:3; B→F:2; C→G3:11; G3→F:1; F→D:3.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "Giải thuật tìm kiếm A* sử dụng hàm đánh giá f(n) = g(n) + h(n), với g(n) là chi phí thực tế từ nút gốc S đến n và h(n) là chi phí ước lượng từ n đến đích. Thuật toán dừng khi nút đích được lấy ra khỏi Fringe.\n\nQuá trình tìm kiếm từng bước:\n\n- Khởi tạo:\n  + Fringe = [S(g=0, h=9, f=9)]\n  + Closed = ∅\n\n- Bước 1: Lấy nút có f nhỏ nhất trong Fringe là S (f=9). S không phải đích, đưa S vào Closed.\n  + Mở rộng S, sinh các nút con:\n    • A: g(A) = 0 + 3 = 3, h(A) = 7 ⇒ f(A) = 3 + 7 = 10 (cha: S)\n    • B: g(B) = 0 + 1 = 1, h(B) = 10 ⇒ f(B) = 1 + 10 = 11 (cha: S)\n    • C: g(C) = 0 + 6 = 6, h(C) = 10 ⇒ f(C) = 6 + 10 = 16 (cha: S)\n    • D: g(D) = 0 + 3 = 3, h(D) = 6 ⇒ f(D) = 3 + 6 = 9 (cha: S)\n  + Fringe = [D(f=9, g=3), A(f=10, g=3), B(f=11, g=1), C(f=16, g=6)]\n  + Closed = {S}\n\n- Bước 2: Lấy nút có f nhỏ nhất trong Fringe là D (f=9). D không phải đích, đưa D vào Closed.\n  + Mở rộng D, sinh các nút con:\n    • B (qua D): g(B) = 3 + 5 = 8, h(B) = 10 ⇒ f(B) = 8 + 10 = 18. Trong Fringe đã có B(f=11, g=1) tốt hơn (11 < 18) nên giữ nguyên B(f=11, g=1).\n    • G2 (qua D): g(G2) = 3 + 6 = 9, h(G2) = 0 ⇒ f(G2) = 9 + 0 = 9 (cha: D).\n  + Fringe = [G2(f=9, g=9), A(f=10, g=3), B(f=11, g=1), C(f=16, g=6)]\n  + Closed = {S, D}\n\n- Bước 3: Lấy nút có f nhỏ nhất trong Fringe là G2 (f=9).\n  + Kiểm tra đích: G2 là trạng thái đích.\n  + Thuật toán DỪNG. (Nếu cập nhật Closed khi lấy ra: Closed = {S, D, G2}; Fringe còn lại = [A(f=10, g=3), B(f=11, g=1), C(f=16, g=6)]).\n\nKết luận:\n- Thứ tự xét duyệt (mở rộng/kiểm tra) các nút: S → D → G2.\n- Đường đi tối ưu tìm được: S → D → G2 với tổng chi phí là 9.",
+      "source_ref": "L4-Tim kiem voi tri thu bo sung.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20171_1",
+      "subjectId": "ai",
+      "imageKey": "img_ai_20171_1_02",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20171_1_03",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 4: Logic và suy diễn",
+      "topic": "Suy diễn và chứng minh mệnh đề (Modus Ponens, tiến/lùi, hợp giải)",
+      "question_type": "Chứng minh / suy diễn logic",
+      "classifications": [
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Suy diễn và chứng minh mệnh đề (Modus Ponens, tiến/lùi, hợp giải)",
+          "question_type": "Chứng minh / suy diễn logic"
+        },
+        {
+          "chapter": "Chương 4: Logic và suy diễn",
+          "topic": "Dạng chuẩn CNF, DNF và dạng Horn",
+          "question_type": "Biến đổi tương đương / chuyển dạng chuẩn CNF"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(3 điểm) Giả sử chúng ta có cơ sở tri thức KB gồm các giả thiết sau:\n1. $y \\land z \\Rightarrow e$.\n2. $x \\land z \\Rightarrow f \\land g$.\n3. $t \\lor z \\Rightarrow x \\lor y$.\n4. $y \\land t \\Rightarrow g$.\n5. $z \\land e \\Rightarrow g$.\n6. $t \\Rightarrow e$.\n7. $(y \\land t) \\Rightarrow h$.\n8. $z$.\n9. $t$.\n3-a (1 điểm). Đưa các biểu thức logic trên về dạng chuẩn CNF.\n3-b (2 điểm). Chứng minh biểu thức $(g \\land e)$ là đúng bằng phương pháp hợp giải.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "3-a. Đưa các biểu thức logic trong KB về dạng chuẩn hội (CNF) bằng cách khử phép kéo theo (A ⇒ B ≡ ¬A ∨ B), áp dụng luật De Morgan và luật phân phối:\n1. y ∧ z ⇒ e  ≡  ¬(y ∧ z) ∨ e  ≡  ¬y ∨ ¬z ∨ e\n2. x ∧ z ⇒ f ∧ g  ≡  ¬(x ∧ z) ∨ (f ∧ g)  ≡  (¬x ∨ ¬z) ∨ (f ∧ g)  ≡  (¬x ∨ ¬z ∨ f) ∧ (¬x ∨ ¬z ∨ g)\n3. t ∨ z ⇒ x ∨ y  ≡  ¬(t ∨ z) ∨ x ∨ y  ≡  (¬t ∧ ¬z) ∨ x ∨ y  ≡  (¬t ∨ x ∨ y) ∧ (¬z ∨ x ∨ y)\n4. y ∧ t ⇒ g  ≡  ¬(y ∧ t) ∨ g  ≡  ¬y ∨ ¬t ∨ g\n5. z ∧ e ⇒ g  ≡  ¬(z ∧ e) ∨ g  ≡  ¬z ∨ ¬e ∨ g\n6. t ⇒ e  ≡  ¬t ∨ e\n7. (y ∧ t) ⇒ h  ≡  ¬(y ∧ t) ∨ h  ≡  ¬y ∨ ¬t ∨ h\n8. z\n9. t\n\nTập mệnh đề tuyển (CNF) của KB gồm:\n(C1): ¬y ∨ ¬z ∨ e\n(C2a): ¬x ∨ ¬z ∨ f\n(C2b): ¬x ∨ ¬z ∨ g\n(C3a): ¬t ∨ x ∨ y\n(C3b): ¬z ∨ x ∨ y\n(C4): ¬y ∨ ¬t ∨ g\n(C5): ¬z ∨ ¬e ∨ g\n(C6): ¬t ∨ e\n(C7): ¬y ∨ ¬t ∨ h\n(C8): z\n(C9): t\n\n3-b. Chứng minh biểu thức α = (g ∧ e) là đúng bằng phương pháp hợp giải (phản chứng):\n- Bước 1: Phủ định kết luận cần chứng minh và đưa về CNF:\n  ¬α = ¬(g ∧ e) ≡ ¬g ∨ ¬e  → thêm mệnh đề (C10): ¬g ∨ ¬e vào tập mệnh đề.\n\n- Bước 2: Áp dụng liên tiếp luật hợp giải:\n  1. Hợp giải (C9): t và (C6): ¬t ∨ e (triệt tiêu t, ¬t) ⇒ thu được (C11): e.\n  2. Hợp giải (C8): z và (C5): ¬z ∨ ¬e ∨ g (triệt tiêu z, ¬z) ⇒ thu được (C12): ¬e ∨ g.\n  3. Hợp giải (C11): e và (C12): ¬e ∨ g (triệt tiêu e, ¬e) ⇒ thu được (C13): g.\n  4. Hợp giải (C11): e và (C10): ¬g ∨ ¬e (triệt tiêu e, ¬e) ⇒ thu được (C14): ¬g.\n  5. Hợp giải (C13): g và (C14): ¬g (triệt tiêu g, ¬g) ⇒ thu được {} (mệnh đề rỗng / mâu thuẫn).\n\n- Kết luận: Vì thu được mệnh đề rỗng {}, tập mệnh đề KB ∧ ¬(g ∧ e) là không thể thỏa mãn được. Do đó, biểu thức (g ∧ e) là ĐÚNG (được suy ra từ KB).",
+      "source_ref": "L9_Logic dinh de_Phan 1.pdf; L10_Logic dinh de_Phan 2.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20171_1",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    },
+    {
+      "id": "ai_20171_1_04",
+      "subject": "Nhập môn Trí tuệ nhân tạo",
+      "chapter": "Chương 5: Học máy",
+      "topic": "Phân lớp Naïve Bayes và ứng dụng phân loại văn bản",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 5: Học máy",
+          "topic": "Phân lớp Naïve Bayes và ứng dụng phân loại văn bản",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "(2 điểm) Cho tập dữ liệu D như sau:\n\n| A | B | C | Y |\n| --- | --- | --- | --- |\n| 0 | 1 | 1 | True |\n| 1 | 1 | 0 | True |\n| 1 | 0 | 1 | False |\n| 1 | 1 | 1 | False |\n| 0 | 1 | 1 | True |\n| 0 | 0 | 0 | True |\n| 0 | 1 | 1 | False |\n| 1 | 0 | 1 | False |\n| 0 | 1 | 0 | True |\n| 1 | 1 | 1 | True |\n\n Trong đó, mỗi hàng là một ví dụ (instance/example) được biểu diễn bởi các thuộc tính A, B, C và Y. Miền giá trị của các thuộc tính đầu vào A, B, C là {0,1}, miền giá trị thuộc tính phân loại Y là {True, False}. Áp dụng giải thuật phân loại Naïve Bayes, hãy diễn giải chi tiết quá trình phân loại (xác định nhãn lớp) của ví dụ đầu vào (A=1, B=0, C=1).",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "answer": null,
+      "explanation": "Áp dụng giải thuật phân loại Naïve Bayes: c_NB = argmax_{c_i ∈ {True, False}} P(Y = c_i) · P(A=1 | Y=c_i) · P(B=0 | Y=c_i) · P(C=1 | Y=c_i).\n\nBước 1: Thống kê và tính xác suất tiên nghiệm P(Y) trên tập dữ liệu D (tổng số 10 mẫu):\n- Số mẫu có Y = True: 6 mẫu (các dòng 1, 2, 5, 6, 9, 10) ⇒ P(Y = True) = 6 / 10 = 0.6.\n- Số mẫu có Y = False: 4 mẫu (các dòng 3, 4, 7, 8) ⇒ P(Y = False) = 4 / 10 = 0.4.\n\nBước 2: Tính các xác suất có điều kiện (likelihood) cho ví dụ đầu vào (A=1, B=0, C=1):\n- Với lớp Y = True (6 mẫu):\n  + P(A = 1 | Y = True) = 2 / 6 = 1 / 3 ≈ 0.3333 (xuất hiện ở dòng 2, 10)\n  + P(B = 0 | Y = True) = 1 / 6 ≈ 0.1667 (xuất hiện ở dòng 6)\n  + P(C = 1 | Y = True) = 3 / 6 = 0.5 (xuất hiện ở dòng 1, 5, 10)\n\n- Với lớp Y = False (4 mẫu):\n  + P(A = 1 | Y = False) = 3 / 4 = 0.75 (xuất hiện ở dòng 3, 4, 8)\n  + P(B = 0 | Y = False) = 2 / 4 = 0.5 (xuất hiện ở dòng 3, 8)\n  + P(C = 1 | Y = False) = 4 / 4 = 1.0 (xuất hiện ở dòng 3, 4, 7, 8)\n\nBước 3: Tính giá trị tích xác suất cho từng lớp:\n- Lớp Y = True:\n  V(True) = P(Y = True) · P(A=1 | True) · P(B=0 | True) · P(C=1 | True)\n          = (6/10) × (2/6) × (1/6) × (3/6) = 0.6 × (1/3) × (1/6) × 0.5 = 1 / 60 ≈ 0.0167.\n\n- Lớp Y = False:\n  V(False) = P(Y = False) · P(A=1 | False) · P(B=0 | False) · P(C=1 | False)\n           = (4/10) × (3/4) × (2/4) × (4/4) = 0.4 × 0.75 × 0.5 × 1.0 = 0.15 (hay 9 / 60).\n\n(Nếu chuẩn hóa xác suất hậu nghiệm: P(Y=True | A=1,B=0,C=1) = 0.1; P(Y=False | A=1,B=0,C=1) = 0.9).\n\nBước 4: So sánh và kết luận:\nVì V(False) = 0.15 > V(True) ≈ 0.0167, ví dụ đầu vào (A=1, B=0, C=1) được phân loại vào nhãn lớp False.",
+      "source_ref": "L14_Naive Bayes.pdf; NMTTNT_Tai Lieu Doc.pdf",
+      "confidence": "high",
+      "examId": "ai_20171_1",
+      "subjectId": "ai",
+      "imageKey": "",
+      "status": "approved"
+    }
+  ]
+}
