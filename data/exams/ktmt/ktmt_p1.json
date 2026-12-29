@@ -1483,10 +1483,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_43",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "`t0 = -10` có biểu diễn unsigned 0xFFFFFFF6, lớn hơn `t1 = 10`, vì vậy `bltu t0, t1, else` không nhảy. Chương trình đặt `a0 = 10`, cộng 5, rồi in 15. Chọn C.",
+      "source_ref": "PDF P1, trang 13, chương trình trong ảnh",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1519,10 +1519,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_44",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "`t0 = 6` (0110₂), `t1 = 12` (1100₂). AND cho `t2 = 4`, OR cho `t3 = 14`, XOR cho `t4 = 10`. Chọn A.",
+      "source_ref": "PDF P1, trang 13, chương trình trong ảnh",
+      "confidence": "high",
       "status": "pending"
     },
     {
