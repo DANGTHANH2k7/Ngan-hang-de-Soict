@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "subjects": [
     {
       "id": "ai",
@@ -8,6 +8,14 @@
       "updatedAt": "2026-12-24",
       "rev": "7d5d477",
       "path": "data/subjects/ai.json"
+    },
+    {
+      "id": "ktmt",
+      "title": "Kiến trúc máy tính (IT3030)",
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-29",
+      "rev": "717c6f3",
+      "path": "data/subjects/ktmt.json"
     }
   ],
   "exams": [
@@ -113,8 +121,8 @@
       "subjectId": "ai",
       "count": 30,
       "contributor": "DangThanh",
-      "updatedAt": "2026-12-28",
-      "rev": "e6617c5",
+      "updatedAt": "2026-12-29",
+      "rev": "9de4780",
       "path": "data/exams/ai/ai_20211.json",
       "images": [
         {
@@ -141,8 +149,8 @@
       "subjectId": "ai",
       "count": 54,
       "contributor": "DangThanh",
-      "updatedAt": "2026-12-28",
-      "rev": "e6617c5",
+      "updatedAt": "2026-12-29",
+      "rev": "9de4780",
       "path": "data/exams/ai/ai_20221.json",
       "images": [
         {
@@ -185,10 +193,19 @@
       "subjectId": "ai",
       "count": 30,
       "contributor": "DANGTHANH2k7",
-      "updatedAt": "2026-12-24",
-      "rev": "c31daa9",
+      "updatedAt": "2026-12-29",
+      "rev": "9de4780",
       "path": "data/exams/ai/ai_20232_2.json",
-      "images": []
+      "images": [
+        {
+          "key": "img_ai_ai_20232_2_03",
+          "path": "images/img_ai_ai_20232_2_03.webp"
+        },
+        {
+          "key": "img_ai_ai_20232_2_19",
+          "path": "images/img_ai_ai_20232_2_19.webp"
+        }
+      ]
     },
     {
       "id": "ai_20241_2",
@@ -196,10 +213,244 @@
       "subjectId": "ai",
       "count": 36,
       "contributor": "DANGTHANH2k7",
-      "updatedAt": "2026-12-24",
-      "rev": "7d5d477",
+      "updatedAt": "2026-12-29",
+      "rev": "9de4780",
       "path": "data/exams/ai/ai_20241_2.json",
       "images": []
+    },
+    {
+      "id": "ktmt_20241",
+      "title": "Kiến trúc máy tính - cuối kì 20241",
+      "subjectId": "ktmt",
+      "count": 20,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-29",
+      "rev": "834bd64",
+      "path": "data/exams/ktmt/ktmt_20241.json",
+      "images": []
+    },
+    {
+      "id": "ktmt_20242",
+      "title": "Kiến trúc máy tính - cuối kì 20242",
+      "subjectId": "ktmt",
+      "count": 34,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-29",
+      "rev": "834bd64",
+      "path": "data/exams/ktmt/ktmt_20242.json",
+      "images": []
+    },
+    {
+      "id": "ktmt_20251",
+      "title": "Kiến trúc máy tính - cuối kì 20251",
+      "subjectId": "ktmt",
+      "count": 32,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-29",
+      "rev": "834bd64",
+      "path": "data/exams/ktmt/ktmt_20251.json",
+      "images": [
+        {
+          "key": "img_ktmt_20251_05",
+          "path": "images/img_ktmt_20251_05.webp"
+        },
+        {
+          "key": "img_ktmt_20251_08",
+          "path": "images/img_ktmt_20251_08.webp"
+        },
+        {
+          "key": "img_ktmt_20251_09",
+          "path": "images/img_ktmt_20251_09.webp"
+        },
+        {
+          "key": "img_ktmt_20251_11",
+          "path": "images/img_ktmt_20251_11.webp"
+        },
+        {
+          "key": "img_ktmt_20251_14",
+          "path": "images/img_ktmt_20251_14.webp"
+        },
+        {
+          "key": "img_ktmt_20251_21",
+          "path": "images/img_ktmt_20251_21.webp"
+        },
+        {
+          "key": "img_ktmt_20251_22",
+          "path": "images/img_ktmt_20251_22.webp"
+        },
+        {
+          "key": "img_ktmt_20251_24",
+          "path": "images/img_ktmt_20251_24.webp"
+        },
+        {
+          "key": "img_ktmt_20251_25",
+          "path": "images/img_ktmt_20251_25.webp"
+        },
+        {
+          "key": "img_ktmt_20251_28",
+          "path": "images/img_ktmt_20251_28.webp"
+        },
+        {
+          "key": "img_ktmt_20251_30",
+          "path": "images/img_ktmt_20251_30.webp"
+        }
+      ]
+    },
+    {
+      "id": "ktmt_on_tap_20251",
+      "title": "Kiến trúc máy tính - ôn tập cuối kì 20251",
+      "subjectId": "ktmt",
+      "count": 74,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-29",
+      "rev": "834bd64",
+      "path": "data/exams/ktmt/ktmt_on_tap_20251.json",
+      "images": [
+        {
+          "key": "img_ktmt_p2_04",
+          "path": "images/img_ktmt_p2_04.webp"
+        }
+      ]
+    },
+    {
+      "id": "ktmt_on_tap_20252",
+      "title": "Kiến trúc máy tính - ôn tập cuối kì 20252",
+      "subjectId": "ktmt",
+      "count": 154,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-29",
+      "rev": "834bd64",
+      "path": "data/exams/ktmt/ktmt_on_tap_20252.json",
+      "images": [
+        {
+          "key": "img_ktmt_p1_16",
+          "path": "images/img_ktmt_p1_16.webp"
+        },
+        {
+          "key": "img_ktmt_p1_25",
+          "path": "images/img_ktmt_p1_25.webp"
+        },
+        {
+          "key": "img_ktmt_p1_51",
+          "path": "images/img_ktmt_p1_51.webp"
+        },
+        {
+          "key": "img_ktmt_p1_68",
+          "path": "images/img_ktmt_p1_68.webp"
+        },
+        {
+          "key": "img_ktmt_p1_74",
+          "path": "images/img_ktmt_p1_74.webp"
+        },
+        {
+          "key": "img_ktmt_p2_04",
+          "path": "images/img_ktmt_p2_04.webp"
+        },
+        {
+          "key": "img_ktmt_p2_25",
+          "path": "images/img_ktmt_p2_25.webp"
+        },
+        {
+          "key": "img_ktmt_p2_28",
+          "path": "images/img_ktmt_p2_28.webp"
+        },
+        {
+          "key": "img_ktmt_p2_41",
+          "path": "images/img_ktmt_p2_41.webp"
+        },
+        {
+          "key": "img_ktmt_p2_46",
+          "path": "images/img_ktmt_p2_46.webp"
+        },
+        {
+          "key": "img_ktmt_p2_62",
+          "path": "images/img_ktmt_p2_62.webp"
+        },
+        {
+          "key": "img_ktmt_p2_66",
+          "path": "images/img_ktmt_p2_66.webp"
+        },
+        {
+          "key": "img_ktmt_p2_69",
+          "path": "images/img_ktmt_p2_69.webp"
+        }
+      ]
+    },
+    {
+      "id": "ktmt_p1",
+      "title": "Ôn thi cuối kỳ IT3030 - Kiến trúc máy tính (P1)",
+      "subjectId": "ktmt",
+      "count": 78,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-29",
+      "rev": "834bd64",
+      "path": "data/exams/ktmt/ktmt_p1.json",
+      "images": [
+        {
+          "key": "img_ktmt_p1_16",
+          "path": "images/img_ktmt_p1_16.webp"
+        },
+        {
+          "key": "img_ktmt_p1_25",
+          "path": "images/img_ktmt_p1_25.webp"
+        },
+        {
+          "key": "img_ktmt_p1_51",
+          "path": "images/img_ktmt_p1_51.webp"
+        },
+        {
+          "key": "img_ktmt_p1_68",
+          "path": "images/img_ktmt_p1_68.webp"
+        },
+        {
+          "key": "img_ktmt_p1_74",
+          "path": "images/img_ktmt_p1_74.webp"
+        }
+      ]
+    },
+    {
+      "id": "ktmt_p2",
+      "title": "Ôn tập cuối kỳ IT3030 - Kiến trúc máy tính (P2)",
+      "subjectId": "ktmt",
+      "count": 76,
+      "contributor": "DangThanh",
+      "updatedAt": "2026-12-29",
+      "rev": "834bd64",
+      "path": "data/exams/ktmt/ktmt_p2.json",
+      "images": [
+        {
+          "key": "img_ktmt_p2_04",
+          "path": "images/img_ktmt_p2_04.webp"
+        },
+        {
+          "key": "img_ktmt_p2_25",
+          "path": "images/img_ktmt_p2_25.webp"
+        },
+        {
+          "key": "img_ktmt_p2_28",
+          "path": "images/img_ktmt_p2_28.webp"
+        },
+        {
+          "key": "img_ktmt_p2_41",
+          "path": "images/img_ktmt_p2_41.webp"
+        },
+        {
+          "key": "img_ktmt_p2_46",
+          "path": "images/img_ktmt_p2_46.webp"
+        },
+        {
+          "key": "img_ktmt_p2_62",
+          "path": "images/img_ktmt_p2_62.webp"
+        },
+        {
+          "key": "img_ktmt_p2_66",
+          "path": "images/img_ktmt_p2_66.webp"
+        },
+        {
+          "key": "img_ktmt_p2_69",
+          "path": "images/img_ktmt_p2_69.webp"
+        }
+      ]
     }
   ],
   "notes": [
@@ -396,6 +647,110 @@
     {
       "key": "img_ai_20221_49",
       "path": "images/img_ai_20221_49.png"
+    },
+    {
+      "key": "img_ai_ai_20232_2_03",
+      "path": "images/img_ai_ai_20232_2_03.webp"
+    },
+    {
+      "key": "img_ai_ai_20232_2_19",
+      "path": "images/img_ai_ai_20232_2_19.webp"
+    },
+    {
+      "key": "img_ktmt_20251_05",
+      "path": "images/img_ktmt_20251_05.webp"
+    },
+    {
+      "key": "img_ktmt_20251_08",
+      "path": "images/img_ktmt_20251_08.webp"
+    },
+    {
+      "key": "img_ktmt_20251_09",
+      "path": "images/img_ktmt_20251_09.webp"
+    },
+    {
+      "key": "img_ktmt_20251_11",
+      "path": "images/img_ktmt_20251_11.webp"
+    },
+    {
+      "key": "img_ktmt_20251_14",
+      "path": "images/img_ktmt_20251_14.webp"
+    },
+    {
+      "key": "img_ktmt_20251_21",
+      "path": "images/img_ktmt_20251_21.webp"
+    },
+    {
+      "key": "img_ktmt_20251_22",
+      "path": "images/img_ktmt_20251_22.webp"
+    },
+    {
+      "key": "img_ktmt_20251_24",
+      "path": "images/img_ktmt_20251_24.webp"
+    },
+    {
+      "key": "img_ktmt_20251_25",
+      "path": "images/img_ktmt_20251_25.webp"
+    },
+    {
+      "key": "img_ktmt_20251_28",
+      "path": "images/img_ktmt_20251_28.webp"
+    },
+    {
+      "key": "img_ktmt_20251_30",
+      "path": "images/img_ktmt_20251_30.webp"
+    },
+    {
+      "key": "img_ktmt_p1_16",
+      "path": "images/img_ktmt_p1_16.webp"
+    },
+    {
+      "key": "img_ktmt_p1_25",
+      "path": "images/img_ktmt_p1_25.webp"
+    },
+    {
+      "key": "img_ktmt_p1_51",
+      "path": "images/img_ktmt_p1_51.webp"
+    },
+    {
+      "key": "img_ktmt_p1_68",
+      "path": "images/img_ktmt_p1_68.webp"
+    },
+    {
+      "key": "img_ktmt_p1_74",
+      "path": "images/img_ktmt_p1_74.webp"
+    },
+    {
+      "key": "img_ktmt_p2_04",
+      "path": "images/img_ktmt_p2_04.webp"
+    },
+    {
+      "key": "img_ktmt_p2_25",
+      "path": "images/img_ktmt_p2_25.webp"
+    },
+    {
+      "key": "img_ktmt_p2_28",
+      "path": "images/img_ktmt_p2_28.webp"
+    },
+    {
+      "key": "img_ktmt_p2_41",
+      "path": "images/img_ktmt_p2_41.webp"
+    },
+    {
+      "key": "img_ktmt_p2_46",
+      "path": "images/img_ktmt_p2_46.webp"
+    },
+    {
+      "key": "img_ktmt_p2_62",
+      "path": "images/img_ktmt_p2_62.webp"
+    },
+    {
+      "key": "img_ktmt_p2_66",
+      "path": "images/img_ktmt_p2_66.webp"
+    },
+    {
+      "key": "img_ktmt_p2_69",
+      "path": "images/img_ktmt_p2_69.webp"
     }
   ]
 }
