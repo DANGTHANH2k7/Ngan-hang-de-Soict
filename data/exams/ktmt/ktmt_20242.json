@@ -962,9 +962,9 @@
       "examId": "ktmt_20242",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Lệnh `jal ra, XYZ` nằm tại `0x00402034`:\n  + a) Sau khi thực hiện `jal ra, XYZ`, thanh ghi `ra` lưu địa chỉ lệnh kế tiếp (`0x00402034 + 4 = 0x00402038`), còn `PC` nhảy đến địa chỉ nhãn `XYZ` (`0x00402060`).\n  + b) Lệnh `ret` (tương đương `jalr x0, ra, 0`) nạp giá trị từ `ra` vào `PC` để trở về nơi gọi (giả sử `ra` không đổi trong `XYZ`), nên `PC = 0x00402038`.\n- Chốt kết quả: a) `PC = 0x00402060`, `ra = 0x00402038`; b) `PC = 0x00402038`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 91, 92); RISC-V Instruction Set Summary.pdf (Table B.1)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -993,9 +993,9 @@
       "examId": "ktmt_20242",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Mảng `M[]` gồm các phần tử số nguyên 32-bit (4 byte/phần tử), bắt đầu tại địa chỉ cơ sở `0x10020400`.\n- Do các lệnh dùng offset `0` (`lw t0, 0(s6)` và `lw t1, 0(s7)`), `s6` và `s7` phải chứa trực tiếp địa chỉ của `M[i]` và `M[j]`:\n  + Với `i = 9`: `s6 = 0x10020400 + 9 × 4 = 0x10020400 + 0x24 = 0x10020424`.\n  + Với `j = 6`: `s7 = 0x10020400 + 6 × 4 = 0x10020400 + 0x18 = 0x10020418`.\n- Chốt kết quả: `s6 = 0x10020424`, `s7 = 0x10020418`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 72, 73)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1032,10 +1032,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "F",
+      "explanation": "- Ý 1 (biến nguyên có dấu 32-bit `i = 0xFFFFFFF3`): lấy bù hai `0x0000000C + 1 = 13` ⇒ `i = -13` (tương ứng phương án C).\n- Ý 2 (chọn câu lệnh C tương ứng, với `s0 = f`, `s1 = g`, `s2 = h`, `s3 = i`):\n  + `slli t0, s1, 2` ⇒ `t0 = 4*g`\n  + `sub s3, s0, s2` ⇒ `s3 = f - h`\n  + `add s3, s3, t0` ⇒ `s3 = f - h + 4*g`\n  + `addi s3, s3, 5` ⇒ `s3 = f - h + 4*g + 5`\n  ⇒ Câu lệnh C tương ứng là `i = f - h + 4*g + 5` (phương án F).\n- Vì `selection_mode` là `single` và câu hỏi cuối chốt vào \"Chọn câu lệnh C tương ứng:\", chọn F (nếu đề tách 2 câu thì ý đầu là C).",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 25, 52, 73); CA.RISCV.2025-CH4.pdf (slide 51, 53)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1068,10 +1068,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Lưu ý kỹ thuật: mã máy `0x15330006` thực chất là mã máy hệ MIPS cũ (`000101 01001 10011 0000 0000 0000 0110₂` = `bne $t1, $s3, 6`, với `imm = 6` words = `24` bytes = `0x18`), không phải mã máy chuẩn RV32I (`op` của `bne` RISC-V là `1100011₂ = 0x63`).\n- Tính theo mã gốc của câu hỏi trong ngân hàng đề: `PC` kế tiếp là `0x00401040 + 4 = 0x00401044`, cộng độ dời `0x18` được `0x0040105C`.\n- Chọn D (độ tin cậy thấp do đề giữ mã máy MIPS cũ nhưng gắn nhãn RISC-V và công thức `PC + imm`).",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 29, 32)",
+      "confidence": "low",
       "status": "pending"
     },
     {
@@ -1104,10 +1104,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- `addi t0, zero, 0x1234` ⇒ `t0 = 0x00001234 = 0001 0010 0011 0100₂` (16 bit thấp).\n- `srli t1, t0, 3`: dịch phải logic `t0` đi `3` bit (chèn `0` vào bên trái) ⇒ `0000 0010 0100 0110₂ = 0x0246`.\n- Chọn A.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 53)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1140,10 +1140,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Công thức thời gian thực hiện trên pipeline `k = 5` công đoạn cho `n = 15` lệnh (không có hazard, thời gian 1 công đoạn `T = 0.2 ns`):\n  `t = (k + n - 1) × T = (5 + 15 - 1) × 0.2 ns = 19 × 0.2 ns = 3.8 ns`.\n- Chọn B.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 55, 56)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1176,10 +1176,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Lưu ý kỹ thuật: `0x2268FFFC` là mã máy hệ MIPS (`001000 10011 01000 1111111111111100₂`: `op = 8` là `addi`, `rs = 19` là `$s3`, `rt = 8` là `$t0`, `imm = 0xFFFC = -4`), không phải mã máy RV32I (`op[6:0] = 1111100₂`).\n- Đối chiếu với 4 phương án, lệnh tương ứng chính xác là `addi t0, s3, -4`.\n- Chọn D (độ tin cậy thấp do mã máy trong đề giữ nguyên từ đề MIPS cũ).",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 105, 112)",
+      "confidence": "low",
       "status": "pending"
     },
     {
@@ -1212,10 +1212,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Chuyển `X = 0x40400000` sang nhị phân 32-bit: `0 10000000 10000000000000000000000₂`.\n- Theo chuẩn IEEE 754 32-bit:\n  + Bit dấu `S = 0` (số dương).\n  + Phần mũ dịch chuyển `e = 10000000₂ = 128₁₀` ⇒ `E = 128 - 127 = 1`.\n  + Phần lẻ định trị `m = 100...0₂` ⇒ `1.m = 1.1₂ = 1.5`.\n- Giá trị thập phân: `X = (-1)⁰ × 1.5 × 2¹ = 3` (chọn A).",
+      "source_ref": "CA.RISCV.2025-CH4.pdf",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1248,10 +1248,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Trong kiến trúc RISC-V 32-bit đánh địa chỉ theo byte, mỗi word nhớ dài 32 bit (4 byte) nên địa chỉ của word nhớ (căn lề) phải là bội của 4 (chữ số Hexa cuối cùng là `0, 4, 8, C`).\n- Trong các phương án, chỉ có `0x00404508` tận cùng là `8` (chia hết cho 4); các địa chỉ còn lại tận cùng là `A`, `2`, `6` đều không chia hết cho 4.\n- Chọn A.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 31, 32)",
+      "confidence": "high",
       "status": "pending"
     },
     {

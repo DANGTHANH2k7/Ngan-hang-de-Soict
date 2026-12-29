@@ -508,9 +508,9 @@
       "examId": "ktmt_20241",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Độ rộng địa chỉ bộ nhớ chính: `N = 36` bit.\n- Kích thước mỗi Line = `64 byte = 2⁶ byte` ⇒ số bit trường Word là `W = 6` bit.\n- Dung lượng Cache = `8 MiB = 2²³ byte` ⇒ tổng số Line = `2²³ / 2⁶ = 2¹⁷` Line.\n- Tổ chức ánh xạ tập hợp 16 Line (`16 = 2⁴` Line/Set) ⇒ số Set = `2¹⁷ / 2⁴ = 2¹³` Set ⇒ số bit trường Set là `S = 13` bit.\n- Số bit trường Tag: `T = N - (S + W) = 36 - (13 + 6) = 17` bit.\n- Chốt kết quả: Số bit trường Set: `13`, Số bit trường Tag: `17`.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 49)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -539,7 +539,7 @@
       "examId": "ktmt_20241",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: nội dung đoạn lệnh hợp ngữ RISC-V trong đề bị lỗi OCR nặng (chỉ còn các mảnh ký tự như \"кр. пр. -5\", \"s0, 4(sp)\"), không hiển thị đầy đủ các đoạn lệnh và yêu cầu cụ thể.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -574,10 +574,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Tần số xung nhịp `f₀ = 3 GHz = 3 × 10⁹ Hz`, `CPI = 1.5`.\n- Tốc độ thực hiện lệnh tính theo triệu lệnh trên giây: `MIPS = f₀ / (CPI × 10⁶) = (3 × 10⁹) / (1.5 × 10⁶) = 2000 MIPS`.\n- Chọn D.",
+      "source_ref": "CA.RISCV.2025-CH1.pdf",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -606,7 +606,7 @@
       "examId": "ktmt_20241",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: lệnh hợp ngữ RISC-V cần xác định phương pháp định địa chỉ bị lỗi OCR (chỉ còn mảnh ký tự \"U //_ JOBL\"), nên không có cơ sở xác định các toán hạng và phương thức định địa chỉ tương ứng.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -641,10 +641,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Đường ống gồm `k = 5` công đoạn, thời gian mỗi công đoạn `T = 0.2 ns`, số lệnh `n = 20` (không có hazard).\n- Tổng thời gian thực hiện: `t = (k + n - 1) × T = (5 + 20 - 1) × 0.2 ns = 24 × 0.2 ns = 4.8 ns`.\n- Chọn B.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 55, 56)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -673,7 +673,7 @@
       "examId": "ktmt_20241",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đoạn mã chương trình con `count` và các yêu cầu tính toán của câu hỏi bị lỗi OCR hoàn toàn, không thể đọc được nội dung lệnh.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"

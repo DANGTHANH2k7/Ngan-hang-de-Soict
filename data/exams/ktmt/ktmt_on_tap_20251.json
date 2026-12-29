@@ -1207,10 +1207,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C,D",
+      "explanation": "- Trên bộ xử lý đơn chu kỳ RISC-V, chỉ các lệnh truy cập bộ nhớ dữ liệu mới sử dụng thành phần Data Memory: `lw` đọc bộ nhớ dữ liệu (`MemRead = 1`) và `sw` ghi bộ nhớ dữ liệu (`MemWrite = 1`).\n- Lệnh `beq` chỉ dùng ALU để so sánh hai thanh ghi (phép trừ) và bộ cộng tính địa chỉ đích rẽ nhánh; lệnh `R-type` chỉ dùng tập thanh ghi và ALU. Cả hai đều không đọc hay ghi bộ nhớ dữ liệu (`MemRead = 0, MemWrite = 0`).\n- Chọn C,D.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 10, 12, 42, 44)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1239,9 +1239,9 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Độ rộng địa chỉ bộ nhớ chính: `N = 36` bit.\n- Kích thước mỗi Line = `128 byte = 2⁷ byte` ⇒ số bit trường Word: `W = 7` bit.\n- Dung lượng Cache = `8 MiB = 2²³ byte` ⇒ tổng số Line = `2²³ / 2⁷ = 2¹⁶` Line.\n- Tổ chức ánh xạ tập hợp 16 Line (`16 = 2⁴` Line/Set) ⇒ số Set = `2¹⁶ / 2⁴ = 2¹²` Set ⇒ số bit trường Set: `S = 12` bit.\n- Số bit trường Tag: `T = N - (S + W) = 36 - (12 + 7) = 17` bit.\n- Biểu thức `P = S + 2 × T = 12 + 2 × 17 = 46`.\n- Chốt kết quả: `46`.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 49)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1270,7 +1270,7 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu xác định giá trị thanh ghi `PC` và `x1` dựa trên đoạn lệnh RISC-V kèm địa chỉ bên trái, nhưng nội dung đoạn mã lệnh và các địa chỉ tương ứng không được cung cấp.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -1306,10 +1306,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A,B,D,E",
+      "explanation": "- Cấu trúc cơ bản của bộ điều khiển truy cập bộ nhớ trực tiếp (DMAC) gồm 4 thành phần chính: Logic điều khiển (Control Logic), Thanh ghi dữ liệu (Data Register), Thanh ghi địa chỉ (Address Register) và Bộ đếm dữ liệu (Data Counter).\n- Thanh ghi con trỏ lệnh (PC/IP) thuộc về CPU, không nằm trong DMAC.\n- Chọn A,B,D,E.",
+      "source_ref": "CA.RISCV.2025-CH7.pdf",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1342,10 +1342,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Trong 3 kiểu thực hiện DMA:\n  + DMA truyền theo khối: DMAC chiếm bus truyền cả khối, làm CPU phải chờ lâu.\n  + DMA lấy chu kỳ: DMAC ép CPU treo tạm từng chu kỳ bus.\n  + DMA trong suốt (Transparent DMA): DMAC nhận biết những chu kỳ CPU không sử dụng bus để chiếm bus truyền dữ liệu, giúp CPU không bị dừng nhưng đòi hỏi mạch phát hiện phức tạp nên tối ưu và khó thực hiện hơn cả.\n- Chọn D.",
+      "source_ref": "CA.RISCV.2025-CH7.pdf (slide 40)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1374,9 +1374,9 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Bộ xử lý đường ống RISC-V gồm 5 công đoạn tuần tự:\n  1. `IF` (Instruction Fetch): Tìm nạp lệnh từ bộ nhớ lệnh.\n  2. `ID` (Instruction Decode / Register File Read): Giải mã lệnh và đọc thanh ghi.\n  3. `EX` (Execute / Address Calculation): Thực thi phép toán hoặc tính địa chỉ bằng ALU.\n  4. `MEM` (Memory Access): Truy nhập toán hạng bộ nhớ dữ liệu.\n  5. `WB` (Write Back): Ghi kết quả trả về tập thanh ghi.\n- Chốt kết quả: `IF/ID/EX/MEM/WB`.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 55, 67)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1409,10 +1409,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Lệnh `add s2, s4, s3` là lệnh số học kiểu R trên bộ xử lý đơn chu kỳ RISC-V.\n- `ALUSrc = 0` vì toán hạng thứ hai đưa vào ALU lấy từ thanh ghi nguồn thứ hai (`rs2`), không phải hằng số `imm`.\n- `RegWrite = 1` vì kết quả từ ALU cần được ghi vào thanh ghi đích `rd` (`s2`).\n- Vậy `ALUSrc/RegWrite = 0/1` (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 28, 42)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1445,10 +1445,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Với pipeline `k = 5` công đoạn, thời gian mỗi công đoạn `T = 0.2 ns` và `n = 20` lệnh không có hazard:\n  `t = (1 × k × T) + (n - 1) × T = (5 × 0.2) + (20 - 1) × 0.2 = 1.0 + 3.8 = 4.8 ns`.\n- Chọn B.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 55, 56)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1481,10 +1481,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Theo phân loại kiến trúc máy tính của Michael Flynn (1966), có 4 lớp: SISD, SIMD, MISD, MIMD.\n- Trong đó, kiến trúc **MISD** (Multiple Instruction Stream, Single Data Stream — nhiều dãy lệnh cùng xử lý một luồng dữ liệu) chưa tồn tại máy tính thực tế.\n- Chọn B.",
+      "source_ref": "CA.RISCV.2025-CH8.pdf (slide 5, 9)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1517,10 +1517,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A,C,D",
+      "explanation": "- A đúng: SSD dùng bộ nhớ bán dẫn flash nên tốc độ truy xuất nhanh và độ trễ thấp hơn nhiều so với HDD.\n- B sai: Giá thành trên mỗi đơn vị lưu trữ (GB) của SSD đắt hơn HDD.\n- C đúng: SSD không có đĩa quay và đầu đọc cơ học nên không gây tiếng ồn.\n- D đúng: Do không có bộ phận chuyển động cơ học, SSD ít bị lỗi cơ học và chống sốc vật lý tốt hơn HDD.\n- Chọn A,C,D.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 55, 56)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1553,10 +1553,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Địa chỉ bộ nhớ `N = 32` bit; kích thước mỗi block = `64 bytes = 2⁶ bytes` ⇒ trường Word `W = 6` bit; mỗi block chứa `64 / 4 = 16` word 32-bit (`32 × 16` bit dữ liệu).\n- Tổng số block = `16 KiB / 64 B = 2¹⁴ / 2⁶ = 2⁸ = 256` blocks.\n- Cache 4-way set associative ⇒ số Set = `256 / 4 = 64` sets (`2⁶`) ⇒ trường Set `S = 6` bit.\n- Số bit trường Tag: `T = 32 - (6 + 6) = 20` bit; mỗi line có 1 bit hợp lệ (valid bit).\n- Tổng kích thước cache = `64 × 4 × (1 + 20 + 32 × 16)` bit (chọn D).",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 49)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1585,9 +1585,9 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Trên pipeline 5 tầng (`IF → ID → EX → MEM → WB`) không có forwarding và không có hazard detection (ghi thanh ghi ở nửa đầu chu kỳ `WB`, đọc ở nửa sau chu kỳ `ID`; giả sử các thanh ghi ban đầu bằng `0`):\n  + Lệnh 1 (`ori x4, zero, 4`): `IF(1) → ID(2) → EX(3) → MEM(4) → WB(5)` (ghi `x4 = 4` ở nửa đầu chu kỳ 5).\n  + Lệnh 2 (`addi x5, zero, 5`): `IF(2) → ID(3) → EX(4) → MEM(5) → WB(6)` (chỉ ghi `x5 = 5` ở chu kỳ 6).\n  + Lệnh 3 (`nop`): `IF(3) → ID(4) → EX(5) → MEM(6) → WB(7)`.\n  + Lệnh 4 (`add x6, x4, x5`): `IF(4) → ID(5)` (đọc `x4, x5` ở nửa sau chu kỳ 5).\n- Tại chu kỳ 5, `x4` đã được ghi (`4`), còn `x5` chưa được ghi (vẫn là `0`) ⇒ `x6 = 4 + 0 = 4`.\n- Chốt kết quả: `4`.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 55, 59, 60)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1616,9 +1616,9 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Theo quy ước thanh ghi RISC-V: `t0 = x5`, `t1 = x6`, `t2 = x7`, `t3 = x28`.\n- Với `x5 = 0x5A6B7C8D`, `x6 = 0x000FFF00`:\n  + `xor x7, x5, x6`: `0x5A6B7C8D ^ 0x000FFF00 = 0x5A64838D` ⇒ `t2 = 0x5A64838D`.\n  + `xor x28, x7, x6`: `0x5A64838D ^ 0x000FFF00 = 0x5A6B7C8D` ⇒ `t3 = 0x5A6B7C8D`.\n- Chốt kết quả: `0x5A64838D/0x5A6B7C8D`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 27, 47)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1651,10 +1651,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Chu kỳ xung nhịp `T0 = 1 / f0 = 1 / (7.9 × 10⁹ Hz) = (1 / 7.9) × 10⁻⁹ s ≈ 0.1266 ns ≈ 0.13 ns`.\n- Chọn D.",
+      "source_ref": "CA.RISCV.2025-CH1.pdf (slide 27, 33)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1683,9 +1683,9 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Độ rộng địa chỉ bộ nhớ chính: `N = 32` bit.\n- Cache có `1024 = 2¹⁰` Set (`S0..S1023`) ⇒ số bit trường Set là `S = 10` bit.\n- Tổ chức 4-line/set ⇒ tổng số Line = `1024 × 4 = 4096 = 2¹²` Line.\n- Dung lượng cache `128 KiB = 2¹⁷` byte ⇒ kích thước mỗi Line = `2¹⁷ / 2¹² = 2⁵ = 32` byte ⇒ số bit trường Word là `W = 5` bit.\n- Số bit trường Tag: `T = N - (S + W) = 32 - (10 + 5) = 17` bit.\n- Chốt kết quả: `17`.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 49)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1718,9 +1718,9 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Khi thực hiện `beq s0, t5, L1` với `s0 = 0x1` và `t5 = 0x10`, ALU thực hiện phép trừ `s0 - t5 = 0x1 - 0x10 ≠ 0` nên bit `Zero` ở đầu ra ALU bằng `0`.\n- Do đó phương án B (`1`) và C (`Không thể xác định`) đều sai, nhưng phương án A bị `[KHÔNG ĐỌC RÕ]` nên chưa thể chốt chữ cái đáp án trắc nghiệm (thiếu nội dung phương án A).",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 31, 45)",
+      "confidence": "low",
       "status": "pending"
     },
     {
@@ -1753,10 +1753,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Lệnh `add s2, s4, s3` có dạng `add rd, rs1, rs2`, trong đó thanh ghi nguồn thứ nhất `rs1` là `s4` (`x20 = 10100₂`).\n- Trên datapath đơn chu kỳ RISC-V, đầu vào `Read register 1` nhận trường `Instruction[19:15]` tức `rs1` ⇒ giá trị là `10100`.\n- Chọn D.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 27, 104); CA.RISCV.2025-CH5.pdf (slide 42)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1785,9 +1785,9 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Lệnh `sw s0, -8(s6)` (trong đề OCR thành `sw 50, - 8(s6)`) thực hiện lưu từ thanh ghi `s0` vào bộ nhớ tại địa chỉ `s6 - 8` trên bộ xử lý đơn chu kỳ RISC-V.\n- Giá trị các tín hiệu điều khiển theo thứ tự `Branch/MemRead/MemtoReg/ALUOp/MemWrite/ALUSrc/RegWrite`:\n  + `Branch = 0` (không rẽ nhánh).\n  + `MemRead = 0` (không đọc bộ nhớ dữ liệu).\n  + `MemtoReg = 0` (không ghi về thanh ghi).\n  + `ALUOp = 00` (ALU thực hiện phép cộng tính địa chỉ).\n  + `MemWrite = 1` (cho phép ghi vào bộ nhớ dữ liệu).\n  + `ALUSrc = 1` (toán hạng thứ hai của ALU lấy từ hằng số `imm` đã mở rộng dấu).\n  + `RegWrite = 0` (không ghi vào tập thanh ghi).\n- Chốt kết quả: `0/0/0/00/1/1/0`.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 44)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1820,10 +1820,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Biến `x` kiểu `.byte` có giá trị thập phân `27 = 0x1b`.\n- Lệnh `lbu s0, 0(t0)` nạp 1 byte không dấu tại địa chỉ trong `t0` vào 8 bit thấp của `s0` và mở rộng không dấu (zero-extend) 24 bit cao bằng `0`.\n- Vậy `s0 = 0x0000001b` (chọn D).",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 66); RISC-V Instruction Set Summary.pdf",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1856,10 +1856,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Trong các thuật toán thay thế block trong cache (LRU, LFU, Random, FIFO), thuật toán LRU (Least Recently Used — thay thế block lâu nhất chưa được tham chiếu tới) tận dụng tốt nhất nguyên lý cục bộ theo thời gian nên cho hiệu quả tối ưu nhất.\n- Chọn A.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 51)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1892,10 +1892,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Trên datapath đơn chu kỳ RISC-V, đầu vào của đơn vị điều khiển chính CU (Control Unit) là trường mã lệnh `Instruction` (`op`, dài 7 bit).\n- Lệnh `lw` thuộc kiểu I có mã `op = 0000011₂` (chọn C).",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 108); CA.RISCV.2025-CH5.pdf (slide 43)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1928,10 +1928,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Máy tính có bus dữ liệu 32-bit và đánh địa chỉ theo byte nên bộ nhớ chính gồm 4 băng nhớ đan xen (Băng 0..3), đánh địa chỉ theo `addr mod 4` (2 bit địa chỉ thấp `A1 A0`).\n- Địa chỉ `0x10011647` có chữ số cuối là `7 = 0111₂`, hai bit thấp là `11₂ = 3` (`0x10011647 mod 4 = 3`).\n- Vậy byte nhớ nằm trên Băng 3 (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 27)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1960,7 +1960,7 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu tính tổng số chu kỳ xung nhịp để hoàn thành đoạn chương trình trên pipeline 5 tầng không có forwarding, nhưng nội dung đoạn chương trình RISC-V không được cung cấp nên không xác định được số lệnh và các vị trí chèn NOP.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -1995,10 +1995,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Máy tính có 1 bộ xử lý đa lõi (multi-core) gồm nhiều lõi xử lý độc lập thực hiện đồng thời các luồng lệnh khác nhau trên các luồng dữ liệu khác nhau (MIMD) và dùng chung một bộ nhớ chính (Shared Memory, mô hình SMP).\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH8.pdf (slide 10, 11, 30)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -2031,10 +2031,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Lệnh `addi x18, x19, -5` sử dụng toán hạng hằng số `-5` (12-bit `imm`) được mã hóa trực tiếp ngay trong mã lệnh.\n- Phương pháp mã hóa toán hạng hằng số nằm ngay trong lệnh gọi là **định địa chỉ tức thì** (Immediate Addressing).\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 126, 128)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -2063,7 +2063,7 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu xác định nội dung thanh ghi `t0` (`x5`) và `t1` (`x6`) dựa trên bảng vùng nhớ dữ liệu Little Endian tại `0x10012000` (\"như bảng sau\"), nhưng bảng dữ liệu bộ nhớ không được cung cấp nên không có giá trị các byte tại các ô nhớ tương ứng để nạp.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -2094,7 +2094,7 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu tính tổng số chu kỳ xung nhịp để đoạn mã RISC-V hoàn thành trên pipeline có forwarding và dự đoán branch-taken, nhưng đoạn mã RISC-V không được cung cấp nên không xác định được số lệnh và số lần rẽ nhánh.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -2128,7 +2128,7 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu chọn đoạn lệnh khôi phục `x18 (s2)`, `x19 (s3)` và `sp` trong 3 tùy chọn, nhưng nội dung chi tiết của các đoạn lệnh (Tùy chọn 1, Tùy chọn 2, Tùy chọn 3) và phần lưu ngăn xếp đầu chương trình con không được cung cấp.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
