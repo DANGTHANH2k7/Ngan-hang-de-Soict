@@ -1377,7 +1377,7 @@
         }
       ],
       "format": "mcq",
-      "selection_mode": "single",
+      "selection_mode": "multiple",
       "shared_context": "",
       "content": "When the cost of each step (exploring from a node to its child) is the same, **Iterative Deepening Search** is in general (multiple choices are allowed):",
       "options": [
@@ -1390,10 +1390,10 @@
       "has_figure": false,
       "figure_url": "",
       "needs_review": false,
-      "answer": "A",
-      "explanation": "Theo bảng đặc điểm của Tìm kiếm sâu dần (Iterative Deepening Search - IDS):\n- A (Optimal): Đúng, IDS có tính tối ưu khi chi phí mỗi bước (mỗi cạnh) bằng nhau.\n- B (Optimally efficient): Sai, vì IDS phải duyệt lặp lại các tầng phía trên qua mỗi vòng tăng giới hạn độ sâu.\n- C (Much much more time complex than depth-first search): Sai, độ phức tạp thời gian của IDS là O(b^(d+1)), trong thực tế thường nhỏ hơn DFS là O(b^m).\n- D (Complete): Đúng, IDS có tính hoàn chỉnh (với hệ số phân nhánh hữu hạn).\nDo đề bài yêu cầu chọn một đáp án duy nhất (single) và nhấn mạnh điều kiện “chi phí mỗi bước bằng nhau” — điều kiện đặc trưng cho tính tối ưu của IDS — nên chọn A (độ tin cậy low do nội dung câu hỏi có ghi chú chọn nhiều đáp án).",
-      "source_ref": "L3-Tim-kiem-co-ban.pdf; NMTTNT_Tai Lieu Doc.pdf; Ôn tập Trí tuệ Nhân tạo",
-      "confidence": "low",
+      "answer": "A,D",
+      "explanation": "IDS hoàn chỉnh khi hệ số phân nhánh hữu hạn và tìm được lời giải nếu tồn tại; với chi phí từng bước bằng nhau, lời giải nông nhất cũng có chi phí thấp nhất nên IDS tối ưu. Vì vậy chọn A và D. Việc lặp lại các tầng trên không làm IDS trở thành tối ưu hiệu quả, và so sánh thời gian với DFS không đúng trong mọi trường hợp.",
+      "source_ref": "AI - cuối kì 20221.pdf, câu 39 (ảnh nhúng gốc).",
+      "confidence": "high",
       "examId": "ai_20221",
       "subjectId": "ai",
       "imageKey": "",

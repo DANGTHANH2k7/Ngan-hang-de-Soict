@@ -30,7 +30,8 @@
       "explanation": "Với $I_1$: $((0 \\lor 1) \\land 1) \\to (1 \\land 0) = 1 \\to 0 = 0 \\implies I_1 \\not\\models F$. Với $I_2$: $((1 \\lor 1) \\land 0) \\to (0 \\land 0) = 0 \\to 0 = 1 \\implies I_2 \\models F$. *(Bản OCR `20241_2` in nhầm ký hiệu $\\not\\models$ thành `#`.)*",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 1; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 1.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_02",
@@ -56,7 +57,8 @@
       "explanation": "Lập bảng chân lý với $(p,q) \\in \\{(0,0), (0,1), (1,0), (1,1)\\}$, cả 4 công thức $F_1, F_2, F_3, G$ đều cho cùng cột giá trị $(1, 0, 0, 1)$, nên $F_1 \\equiv F_2 \\equiv F_3 \\equiv G$.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 1–2; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 2.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_03",
@@ -82,7 +84,8 @@
       "explanation": "Camera thu toàn bộ mã (quan sát đầy đủ); cùng một mã cho kết quả duy nhất (xác định); từng lần quét độc lập (phân đoạn); mã không đổi trong lúc xử lý (tĩnh); dữ liệu pixel/khung rời rạc; chỉ có một thiết bị thực hiện (tác tử đơn).",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 2; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 2; đối chiếu phân loại môi trường trong `NMTTNT_Tai Lieu Doc.pdf` (mục 2.3.3–2.3.4) và `L2-Tac-tu_Hnew.pdf` (tr. 19).",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_04",
@@ -108,7 +111,8 @@
       "explanation": "Đổi $\\Sigma$ sang dạng CNF gồm các mệnh đề: $(1)\\; b \\lor d$, $(2)\\; c$, $(3)\\; \\neg b \\lor a \\lor d$, $(4)\\; \\neg c \\lor \\neg d \\lor f$, $(5)\\; \\neg c \\lor \\neg f \\lor h$, $(6)\\; \\neg c \\lor \\neg f \\lor k$. Thêm $(7)\\; d$: hợp giải $(4)$ với $(2)$ được $\\neg d \\lor f$; hợp giải với $(7)$ được $f$; hợp giải $(6)$ với $(2)$ được $\\neg f \\lor k$; hợp giải với $f$ suy ra $k$.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 3; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 3, 20.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_05",
@@ -134,7 +138,8 @@
       "explanation": "Phương án A dùng phép tuyển ($\\lor$) thay vì hội ($\\land$), nên chỉ cần chọn một đối tượng $x$ là sinh viên thì biểu thức đã đúng mà không bắt buộc `Got100(x, y)` xảy ra.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 4; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 3, 40.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_06",
@@ -160,7 +165,8 @@
       "explanation": "Theo bảng tổng hợp bài giảng (đối chiếu `NMTTNT_Tai Lieu Doc.pdf`, mục 3.3.6 và `Ôn tập Trí tuệ Nhân tạo`), BFS và IDS đảm bảo tính hoàn chỉnh; DFS không hoàn chỉnh vì có thể bị kẹt trong chu trình/nhánh vô hạn nếu không kiểm soát lặp.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 4–5; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 32.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_07",
@@ -186,7 +192,8 @@
       "explanation": "*(Lưu ý: bản `20241_2.pdf` OCR sai `CE` thành `CB`, đích `E` thành `B`, `f(n)` thành `g(n)`.)* Từ `ABAB` (độ dài 4, $h = 3$) có 3 nút con: `CEAB` ($h = 3$), `ABCE` ($h = 3$), và `ACB` ($h = 2$). Greedy best-first chọn nút có $h$ nhỏ nhất là `ACB`, sau đó áp dụng `CB → B` ra `AB`, `AB → CE` ra `CE`, và `CE → E` ra đích `E`.",
       "source_ref": "Ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 4–5; `AI - cuối kì 20241_2.pdf`, tr. 5.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_08",
@@ -212,7 +219,8 @@
       "explanation": "Các hệ thống AI/học máy cần tri thức chuyên gia hoặc tập dữ liệu đáng tin cậy để huấn luyện và suy luận, nhưng ở giai đoạn đầu dịch những dữ liệu đó chưa tồn tại.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 6; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 5.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_09",
@@ -238,7 +246,8 @@
       "explanation": "Sắp xếp theo bình phương khoảng cách $d^2$ từ $(4,4)$ tới đủ **16 điểm**:\n1. $(3,4) \\in C_1 : 1$\n2. $(5,4) \\in C_2 : 1$\n3. $(5,5) \\in C_1 : 2$\n4. $(4,2) \\in C_1 : 4$\n5. $(6,4) \\in C_2 : 4$\n6. $(6,3) \\in C_2 : 5$\n7. $(6,5) \\in C_2 : 5$\n8. $(2,6) \\in C_1 : 8$\n9. $(6,6) \\in C_2 : 8$\n10. $(7,4) \\in C_1 : 9$\n11. $(7,3) \\in C_2 : 10$\n12. $(6,7) \\in C_2 : 13$\n13. $(4,8) \\in C_1 : 16$\n14. $(1,1) \\in C_1 : 18$\n15. $(7,1) \\in C_1 : 18$\n16. $(8,8) \\in C_2 : 32$\n\n\nTừ đó: $k=3$ có $2\\,C_1, 1\\,C_2 \\implies C_1$; $k=9$ có $4\\,C_1, 5\\,C_2 \\implies C_2$; $k=15$ có $8\\,C_1, 7\\,C_2 \\implies C_1$.",
       "source_ref": "Ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 6, 29, 40; đối chiếu `Ôn tập Trí tuệ Nhân tạo`.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_10",
@@ -249,22 +258,23 @@
       "question_type": "",
       "format": "mcq",
       "shared_context": "",
-      "content": "Cho tập biểu thức:\n\n* Theo bản `20241_2.pdf`: $\\Sigma = \\{(a \\lor b) \\land c,\\; b \\to (a \\lor d),\\; (a \\land c) \\to f,\\; (c \\land f) \\to (h \\land k)\\}$\n* Theo ảnh gốc `20231_2.pdf` (tr. 8, 16): phần tử thứ 2 trông giống $b \\to (a \\land d)$\n\nHãy cho biết trong các tập biểu thức dưới đây, tập biểu thức nào tương đương với $\\Sigma$?",
+      "content": "Cho tập biểu thức Σ = {(a ∨ b) ∧ c, b → (a ∨ d), (a ∧ c) → f, (c ∧ f) → (h ∧ k)}. Tập biểu thức nào dưới đây tương đương với Σ?",
       "options": [
-        "A. $\\{a, b, c, b \\to a, b \\to d, a \\land c \\to f, c \\land f \\to h, c \\land f \\to k\\}$",
-        "B. $\\{a \\lor b, c, \\neg b \\lor a \\lor d, \\neg a \\lor \\neg c \\lor f, \\neg c \\lor \\neg f \\lor h, \\neg c \\lor \\neg f \\lor k\\}$",
-        "C. $\\{c \\lor a \\lor b, \\neg b \\lor a \\lor d, \\neg a \\lor \\neg c \\lor f, \\neg c \\lor \\neg f \\lor h, \\neg c \\lor \\neg f \\lor k\\}$",
-        "D. $\\{a, b, c, \\neg b \\lor a, \\neg b \\lor d, \\neg a \\lor \\neg c \\lor f, \\neg c \\lor \\neg f \\lor h, \\neg c \\lor \\neg f \\lor k\\}$"
+        "A. {a, b, c, b → d, b → a, (a ∧ c) → f, (c ∧ f) → h, (c ∧ f) → k}",
+        "B. {a ∨ b, c, ¬b ∨ a ∨ d, ¬a ∨ ¬c ∨ f, ¬c ∨ ¬f ∨ h, ¬c ∨ ¬f ∨ k}",
+        "C. {c ∨ a ∨ b, ¬b ∨ a ∨ d, ¬a ∨ ¬c ∨ f, ¬c ∨ ¬f ∨ h, ¬c ∨ ¬f ∨ k}",
+        "D. {a, b, c → d, ¬b ∨ a ∨ d, ¬c ∨ ¬f ∨ h, ¬c ∨ ¬f ∨ k}"
       ],
       "exam_freq": null,
       "has_figure": false,
       "imageKey": "",
       "needs_review": false,
       "answer": "B",
-      "explanation": "Chỉ có **B** giữ đúng $(a \\lor b) \\land c \\equiv \\{a \\lor b, c\\}$ (A và D biến đổi sai thành $a, b, c$; C gộp sai thành $c \\lor a \\lor b$). **Cảnh báo:** nếu đề gốc thực sự viết $b \\to (a \\land d)$, dạng CNF chuẩn của mệnh đề thứ 2 phải là $\\{\\neg b \\lor a, \\neg b \\lor d\\}$ chứ không phải $\\neg b \\lor a \\lor d$.",
-      "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 7–8; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 8, 16.",
+      "explanation": "Tách (a∨b)∧c thành hai clause a∨b và c. Thay các kéo theo bởi tuyển có phủ định, rồi phân phối (c∧f)→(h∧k) thành hai clause ¬c∨¬f∨h và ¬c∨¬f∨k. Sáu clause thu được đúng như phương án B; không thay ∨ trong b→(a∨d) bằng ∧ của bản đề khác.",
+      "source_ref": "AI - cuối kì 20241.pdf, trang 7, Câu 10.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_11",
@@ -290,7 +300,8 @@
       "explanation": "Áp dụng quy tắc phủ định lượng từ: $\\forall x \\exists y\\, P(x, y) \\equiv \\neg \\exists x \\neg(\\exists y\\, P(x, y)) \\equiv \\neg \\exists x \\forall y\\, \\neg P(x, y)$.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 8; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 7.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_12",
@@ -316,7 +327,8 @@
       "explanation": "Cú pháp logic vị từ (FOL) mở rộng từ logic mệnh đề bằng 5 thành phần: vị từ, biến, hằng, hàm và lượng từ ($\\forall, \\exists$). Diễn dịch/phép gán trị thuộc ngữ nghĩa, không phải cú pháp.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 8; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 7, 22; đối chiếu `L11_Logic vi tu.pdf`.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_13",
@@ -342,7 +354,8 @@
       "explanation": "File `20241_2.pdf` chép sai cả 4 phương án và chọn nhầm A ($O(b^m), O(d+1), O(bd)$). Theo bảng chuẩn Slide 57 trong tài liệu học phần (`Ôn tập Trí tuệ Nhân tạo`), độ phức tạp bộ nhớ lần lượt là BFS = $O(b^{d+1})$, DFS = $O(bm)$, IDS = $O(bd)$.",
       "source_ref": "Ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 38; đối chiếu `Ôn tập Trí tuệ Nhân tạo`.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_14",
@@ -368,7 +381,8 @@
       "explanation": "Theo lý thuyết trong `Ôn tập Trí tuệ Nhân tạo`, $A^*$ hoàn chỉnh khi không gian trạng thái hữu hạn **và** có cơ chế phát hiện/tránh lặp lại các trạng thái đã xét (tập `closed`).",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 9; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 9, 24, 30.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_15",
@@ -394,7 +408,8 @@
       "explanation": "Hội nghị Dartmouth năm 1956 là mốc chính thức ra đời thuật ngữ *Artificial Intelligence*. *(Trên ảnh tr. 24 của `20231_2.pdf`, thí sinh chọn nhầm 1965.)*",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 10; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 9, 24; đối chiếu `Trắc nghiệm Trí tuệ Nhân tạo`.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_16",
@@ -420,7 +435,8 @@
       "explanation": "Tác tử phản xạ đơn giản chỉ dùng luật điều kiện – hành động (*condition-action rules*) dựa trên trạng thái nhận thức hiện thời.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 10; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 10.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_17",
@@ -446,7 +462,8 @@
       "explanation": "Muốn đánh giá đúng/sai của $F$, vừa cần loại hết biến tự do (bị ràng buộc bởi lượng từ hoặc gán giá trị hằng), vừa cần một diễn dịch xác định nghĩa cho các ký hiệu hằng, hàm và vị từ (thành tố).",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 10–11; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 11.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_18",
@@ -472,7 +489,8 @@
       "explanation": "`NMTTNT_Tai Lieu Doc.pdf` (mục 1.4.1) và `Trắc nghiệm tuần 2` xác định Logic, Toán học và Kinh tế học là các ngành nền tảng của AI (không bao gồm Vật lý hay Chính trị học).",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 11; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 11, 14.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_19",
@@ -498,7 +516,8 @@
       "explanation": "Gom cụm khách hàng không có nhãn đầu ra trước là bài toán phân cụm, thuộc học không giám sát (theo `NMTTNT_Tai Lieu Doc.pdf`).",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 11–12; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 12, 39.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_20",
@@ -524,7 +543,8 @@
       "explanation": "Lời giải của bài toán tìm kiếm là một chuỗi các hành động (*seq*) chuyển từ trạng thái ban đầu tới trạng thái đích (đối chiếu tài liệu học phần *Tác tử giải quyết vấn đề*).",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 12; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 12.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_21",
@@ -550,7 +570,8 @@
       "explanation": "Đường đi ngắn nhất gồm 7 bước: `ACABEB` $\\xrightarrow{CA \\to E}$ `AEBEB` $\\xrightarrow{EBEB \\to BEB}$ `ABEB` $\\xrightarrow{AB \\to BA}$ `BAEB` $\\xrightarrow{EB \\to B}$ `BAB` $\\xrightarrow{AB \\to BA}$ `BBA` $\\xrightarrow{BB \\to C}$ `CA` $\\xrightarrow{CA \\to E}$ `E`.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 12–13; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 13, 37.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_22",
@@ -576,7 +597,8 @@
       "explanation": "Theo `NMTTNT_Tai Lieu Doc.pdf` (mục 3.3.6), trong 4 phương án chỉ có IDS là hoàn chỉnh.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 13; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 13, 15, 35.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_23",
@@ -602,7 +624,8 @@
       "explanation": "Từ $GT = \\{a, A, B, b\\}$, áp dụng $A \\land B \\to C$ thu được $C$; sau đó áp dụng $a \\land b \\land C \\to c$ thu được $c \\in KL$. Các phương án A, B, C không kích hoạt thêm luật nào sinh ra $KL$.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 14; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 14, 39.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_24",
@@ -628,7 +651,8 @@
       "explanation": "Loại bỏ kéo theo rồi áp dụng De Morgan: $\\neg(\\neg P(x) \\land Q(x, y)) \\lor R(x) \\equiv P(x) \\lor \\neg Q(x, y) \\lor R(x)$.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 14; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 15, 35.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_25",
@@ -654,7 +678,8 @@
       "explanation": "`NMTTNT_Tai Lieu Doc.pdf` định nghĩa hành vi của tác tử được mô tả toán học bởi hàm tác tử $f : P^* \\to A$.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 15; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 19, 34.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_26",
@@ -680,7 +705,8 @@
       "explanation": "*(Bản `20241_2.pdf` OCR sai `tồi hơn` thành `tối hơn` và $h$ thành $A$.)* Theo `NMTTNT_Tai Lieu Doc.pdf`, $h$ bị overfitting khi tồn tại $g$ **kém hơn** $h$ trên tập huấn luyện nhưng **tốt hơn** $h$ trên dữ liệu tương lai (như phát biểu C). Phương án B nói ngược lại nên sai.",
       "source_ref": "Ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 19, 34; `AI - cuối kì 20241_2.pdf`, tr. 15.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_27",
@@ -706,7 +732,8 @@
       "explanation": "Biến đổi rút gọn cho thấy $F \\equiv (\\neg p \\land \\neg q) \\lor \\neg r \\lor s \\equiv G$, do đó A và B đều đúng. Tại diễn dịch $I$: $F = (1 \\to 0) = 0$ và $G = (1 \\land 0) = 0$, nên C đúng và D sai.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 15–16; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 20.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_28",
@@ -732,7 +759,8 @@
       "explanation": "Nếu xóa ngay `E` ở bước đầu (`ACABEB → ACABB`), mọi nhánh biến đổi về sau đều không còn đủ chữ cái để khử hết `A` trước `C` và rút gọn về duy nhất `E` (dễ mắc kẹt tại `AC`, `AEC → AC`, hoặc `AB → BA`).",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 16; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 21, 28, 36.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_29",
@@ -758,7 +786,8 @@
       "explanation": "Robot lau nhà lựa chọn hành động để tối đa hóa hiệu năng làm sạch dựa trên cảm nhận môi trường — đúng tinh thần tác tử hành động hợp lý (*acting rationally*).",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 17; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 21, 23, 28; đối chiếu `Trắc nghiệm Trí tuệ Nhân tạo`.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_30",
@@ -784,7 +813,8 @@
       "explanation": "\"Tồn tại ít nhất hai\" bắt buộc dùng $\\exists x, y$ kết hợp phép hội ($\\land$) và điều kiện phân biệt $x \\ne y$. *(Trên ảnh tr. 22 của `20231_2.pdf`, thí sinh chọn nhầm A.)*",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 17; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 22, 30.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_31",
@@ -810,7 +840,8 @@
       "explanation": "$\\alpha$ là cận dưới tốt nhất của MAX (MAX chỉ quan tâm giá trị lớn hơn $\\alpha$, bỏ qua nhỏ hơn $\\alpha$); $\\beta$ là cận trên tốt nhất của MIN (MIN chỉ quan tâm giá trị nhỏ hơn $\\beta$, bỏ qua lớn hơn $\\beta$).",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 17–18; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 23, 26; đối chiếu `Giải thích hàm Minimax trong Terminal`.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_32",
@@ -836,7 +867,8 @@
       "explanation": "4 tiêu chí chuẩn: Hoàn chỉnh (*Completeness*), Tối ưu (*Optimality*), Độ phức tạp thời gian (*Time complexity*) và Độ phức tạp bộ nhớ (*Space complexity*).",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 18; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 25, 31, 33.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_33",
@@ -862,7 +894,8 @@
       "explanation": "$F$ còn chứa phép $\\to$ nên chưa ở CNF hay DNF; $G$ ở dạng DNF (không phải CNF). Cả $F$ và $G$ cùng nhận giá trị $(1, 0, 0, 1)$ nên $F \\equiv G$.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 18–19; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 26.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_34",
@@ -888,7 +921,8 @@
       "explanation": "Backtracking trong CSP hoạt động theo **tìm kiếm chiều sâu (DFS)**, không phải BFS (đối chiếu `Ôn Tập Bài Giảng CSP`).",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 19; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 27, 33.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_35",
@@ -914,7 +948,8 @@
       "explanation": "Cụm \"For every a, if ... then ...\" dịch trực tiếp thành $\\forall x : Poet(x) \\to Writer(x)$.",
       "source_ref": "`AI - cuối kì 20241_2.pdf`, tr. 19–20; ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 36.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20241_2_36",
@@ -940,7 +975,8 @@
       "explanation": "Vì tổng hai số có 3 chữ số tạo thành số có 4 chữ số nên bắt buộc $F = 1$. Xét cột đơn vị $2O \\equiv R \\pmod{10}$ với ràng buộc $O \\ne R$ **và $O, R \\ne F = 1$**:\n* Loại $O = 0 \\implies R = 0$ (trùng $O = R$).\n* **Loại $O = 1 \\implies R = 2$ (trùng $O = F = 1$)** — *file `20241_2.pdf` quên loại cặp này nên chọn sai đáp án A (9)!*\n* 8 cặp $(O, R)$ hợp lệ còn lại: $(2,4), (3,6), (4,8), (5,0), (6,2), (7,4), (8,6), (9,8)$.",
       "source_ref": "Ảnh gốc `AI - cuối kì 20231_2.pdf`, tr. 41; đối chiếu `Ôn tập Trí tuệ Nhân tạo`.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     }
   ]
 }
