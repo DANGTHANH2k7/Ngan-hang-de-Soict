@@ -1,0 +1,1087 @@
+{
+  "exam": {
+    "id": "ktmt_20251",
+    "subjectId": "ktmt",
+    "name": "Kiến trúc máy tính - cuối kì 20251",
+    "minutes": 90,
+    "timeLimitNote": "90 phút là thời lượng luyện mặc định."
+  },
+  "questions": [
+    {
+      "id": "ktmt_20251_01",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "What is the value of s0 after executing the following code?\n```\n.data\nx: .byte 27\n.text\nla t0, x\nlbu s0, 0(t0)\n```",
+      "options": [
+        "A. 0x0000ffe5",
+        "B. 0xffffffe5",
+        "C. 0x0000001b",
+        "D. 0x000000e5"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_02",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given the C code below:\n```\nint i, sum = 0;\nint A[128];\nfor (i = 0; i < 128; i++)\n    sum += A[i];\n```\nThe code runs on a CPU with direct-mapped cache. The cache size is 1 KiB and block size is 32 bytes. What is the miss rate when the CPU accesses array A during execution? Assume that there is no conflict with other programs during this time. Express the miss rate as a percentage, e.g. 10.5 for 10.5%.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_03",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Nối ghép thiết bị ngoại vi",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Nối ghép thiết bị ngoại vi",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given the 7-segment LED display device, with the data register mapped to the address: 0xFFFF0010\n7\n6\n5\n3\n2\n1\nByte at the address 0xFFFF0010\nWhich of the following code is to show the digit 1 on the 7-segment LED display?\nOption A\nli to, 0xFFFF0010\nli t1, 6\nsb t1, 8(te)\nOption B\nli to, 0xFFFF0010\nli t1, 1\nsb t1, 9(te)\nOption C\nli to, 0xFFFF0010\nli t1, 8x01\nsb t1, 8(te)\nOption D\n11 to, @xFFFF0010\nli t1, 0x3F\nsb t1, 0(te)\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option D",
+        "D. Option C"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "img_ktmt_20251_03",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_04",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given the following assembly code fragment, assume that variables f, g, h, i, j are in registers sO, s1, s2, s3, s4\nrespectively.\nblt s2, s1, L1\nbeq s3, s4, L1\nadd so, sø, si\njal x0, L2\nL1: sub s0, s0, s1\nL2:\nWhich of the following C code is equivalent to the above assembly code?\nif (g > h) && (i == j) {\nf = f + g;\n}\nelse {\nf = f - g;\nif (h ›= g) && (i == j) {\nf = f + g;\n}\nelse {\nf = f - g;\n}\nif (g › h) && (i l= j) {\nf = f + B;\n}\nelse {\nf = f - g;\n}\nif (h >= g) && (i l= j) (\nf = f + g;\n}\nelse {\nf = f - g;\n}",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_05",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "What is the value of register s4 in decimal after the code fragment below is executed?\naddi s1, zero, 80\naddi s2, zero, 56\nxor s3, s2, zero\naddi s3, s3, 1\nadd\n54, S1, s3\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "img_ktmt_20251_05",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_06",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Which of the following instructions is to load a word from memory address 0x10010004?",
+      "options": [
+        "A. li t0, 0x10010004\nlw t1, zero(t0)",
+        "B. lui t0, 0x1001\naddi t0, t0, 0x0004\nlw t1, 0(t0)",
+        "C. lw t1, 0x10010004(zero)",
+        "D. lui t0, 0x10010\naddi t0, t0, 0x004\nlw t1, 0(t0)"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_07",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "In the program below, the CPU is trying to read a byte from an I/O device. Which I/O programming method is used?\ntext\nli\nse,\n0xFFFF0004\n#Data register\nli\n#Status register\ns1, OxFFFF0000\nCheck:\n1w\ntl, 0(s1)\nandi t1, t1, 0x1\nbeq tl, zero, Check\n1w\nte, 0(s0) #read data from device",
+      "options": [
+        "A. Polling",
+        "B. Interrupt",
+        "C. DMA"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_08",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+          "question_type": "Truy vết / phân tích mã"
+        },
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        },
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given the datapath of RISC-V CPU as below.\nThe lines marked with X may be cut individually.\na) Assume that the line marked number 1 is cut. Select the instruction that will fail to execute\nb) Assume that the line marked number 2 is cut. Select the instruction that will fail to execute\nc) Assume that the line marked number 3 is cut. Select the instruction that will fail to execute\nd) [KHÔNG ĐỌC RÕ]\ne) Assume that the line marked number 5 is cut. Select the instruction that may fail to execute\n[Xem sơ đồ datapath và tín hiệu điều khiển đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "img_ktmt_20251_08",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_09",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given the C code below\nint i, sum = 0;\nint A[128];\nint B[256];\nfor (i = 0; 1 < 128; i++)\nB[1*2] = A[İ];\nThe code runs on a CPU with fully associative cache. The cache size of 16 KiB and block size is 64 bytes.\nWhat is the average overall miss rate when CPU accesses array A and B during the execution of the above code?\nAssume that there is no conflict with other programs during this time.\nNote: miss rate should be in percentage. Provide the answer of 10.5 if you mean 10.5%.\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "img_ktmt_20251_09",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_10",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given a CPU with 32 bit memory address A[31..0]. It has a 4-way set associative cache with total cache data size\nof 16 KiB and block size of 64 bytes. What is the size (in bits) of the cache?",
+      "options": [
+        "A. 64 × 4 x (1 + 20 + 32 × 16)",
+        "B. 64 × 2 x (1 + 20 + 32 × 16)",
+        "C. 64 × 2 × (1 + 20 + 32 × 8)",
+        "D. 64 × 4 × (1 + 19 + 16 × 16)"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_11",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given the below program running on a 5-stage pipelined RISC-V CPU. Execution time of each pipeline stage is one\nclock cycle.\naddi to, xe, 1\naddi t1, xe, 2\nadd so, t2, t3\nsub s1, t2, t3\nHow many clock cycles will be required for the program to finish including pipeline fill-up time?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "img_ktmt_20251_11",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_12",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "data\nA: word @xal2bc3d4\n.text\nla te, A\n1b s1, 2(t0)\nandi s2, s1, exfe\nFind the hexa decimal value stored in the register s2 after executing the above RISC-V assembly program. Given\nthat the RISC-V CPU in this machine is a little-endian processor.\n0x000000b2",
+      "options": [
+        "A. 0x00000002",
+        "B. 0x00000020",
+        "C. 0x00000040"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_13",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Điều khiển vào-ra bằng chương trình và ngắt (PIC)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Điều khiển vào-ra bằng chương trình và ngắt (PIC)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "What is the main disadvantage of polling when CPU reads from or writes to I/O devices?",
+      "options": [
+        "A. The CPU wastes time constantly checking device status.",
+        "B. It is more efficient than using interrupts.",
+        "C. Polling requires more hardware than interrupts.",
+        "D. Polling is not suitable for low-speed devices."
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_14",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given the below RISC-V assembly program, and it has been loaded to main memory.\nlui s0, OxFFFFO\naddi so, zero, e\nsiti t1, se, 100\nbeq tl, zero, else\naddi t2, zero, 1\naddi t3, zero, 20\nj\nendif\nelse:\naddi t2, zero, -1\naddi t3, zero, -20\nendif:\nnop\nAssume that the first instruction of this program is at the address 0x00400000\nWhat is hexa decimal value of PC register after executing the instruction beq.\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "img_ktmt_20251_14",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_15",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "What is the value of remister t1 in decimal after the fallawing care is executed?\nli s1, -15\n1i s2, 17\nsit to, si, s2\nbne te, zero, else\naddi t1, s1, 14\nj endif\nelse:\naddi t1, s2, -1\nendif:\nnop",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_16",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given a 32-bit integer array A[] allocated in memory at the base address of 0x20240214. The value of which\nelement in A will be held in tO after the below code is executed?\nlui t1, 0x20240\naddi\nt1, t1, 0x218\nIw to, 4(t1)",
+      "options": [
+        "A. A[0]",
+        "B. A[1]",
+        "C. A[2]",
+        "D. A[3]"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_17",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Đọc hình / bảng",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Đọc hình / bảng"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given a CPU with 32 bit memory address A[31..0], and 16 KiB direct-mapped cache with block size of 32 bytes.\nWhen access a word in memory, which address bits will be used to locate the corresponding cache block?",
+      "options": [
+        "A. A[14..6]",
+        "B. A[13..6]",
+        "C. A[14..5]",
+        "D. A[13..5]"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_18",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Điều khiển vào-ra bằng chương trình và ngắt (PIC)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Điều khiển vào-ra bằng chương trình và ngắt (PIC)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "What is polling in the context of I/0 programming?",
+      "options": [
+        "A. A method where the DMA Controller waits for a signal from a device",
+        "B. A method where the CPU communicates directly with memory",
+        "C. A method where the CPU checks the status of a device continuously",
+        "D. A method where a device interrupts the CPU when it has data ready"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_19",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given a CPU with 32 bit memory address space, and 16 KiB direct-mapped cache with block size of 64 bytes.\nWhat is the total size (in bits) of the whole cache including valid bit, tag, and data fields?\n256 × (1 + 20 + 32 × 16)",
+      "options": [
+        "A. 256 × (1 + 18 + 32 × 16)",
+        "B. 256 × (1 + 18 + 32 x 8)",
+        "C. 256 x (1 + 19 + 32 × 16)"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_20",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given RISC-V's R-format instruction with the machine code in hexa as below. What is its destination onerand?\n0x01c303b3",
+      "options": [
+        "A. x6",
+        "B. x28",
+        "C. x7"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_21",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+          "question_type": "Truy vết / phân tích mã"
+        },
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        },
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given the datapath with control unit shown in the figure below.\na) Which instruction requires the value of control signal ALUSrc to be 1?\nb) Which instruction requires the value of control signal ALUSrc to be 0?\nc) Which instruction requires the value of control signal MemtoReg to be 1?\nd) Which instruction requires the value of control signal Memtokeg to be U?\ne) Which of the following instruction does NOT use of the \"Imm Gen\" module?\n[Xem sơ đồ datapath và tín hiệu điều khiển đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "img_ktmt_20251_21",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_22",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given the code fragment below:\nadd x1, x2, x3\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. add x2, x1, x4 add x1, x1, x2",
+        "B. 10 * 250 (ps)",
+        "C. 9 * 250 (ps)",
+        "D. 7 * 250 (ps)",
+        "E. 8 * 250 (ps)",
+        "F. 11 * 250 (ps)"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "img_ktmt_20251_22",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_23",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "What is the value range of the immediate in the RISC-V addi instruction?",
+      "options": [
+        "A. [-4095, +4095]",
+        "B. [-2^31, +2^31 - 1]",
+        "C. [-2048, +2048]",
+        "D. [-2048, +2047]"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_24",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given the below RISC-V code.\naddi ti, zero, e\naddi to, zero, 10\nloop:\nbeq ti, to, exit\naddi ti, t1, 1\nj loop\nexit:\nAssume that the CPU has full support for data hazard detection and forwarding paths. Also it uses branch-taken\nbranch prediction to solve control hazard.\nWhat is the total number of clock cycles required for the above code to finish, including pipeline fill-up time?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "img_ktmt_20251_24",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_25",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given the code fragment below:\nadd x1, x2, x3\nadd x2, x1, x4\nadd x1, x1, x2\nThe code fragment is executed on a 5-stage pipelined CPU. The CPU has hazard detection but it only supports\nALU to ALU fowarding. The clock cycle is 250 ps. What is the CPU time to complete above code?\n(3 + 4 + 2 + 1) * 250 (ps)\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. (3 + 4) * 250 (ps)",
+        "B. (3 + 4 + 2 + 2) * 250 (ps) • (3 + 4 + 1) × 250 (ps)"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "img_ktmt_20251_25",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_26",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given x, y, z as 8-bit signed integer variables with values × = 85, y = 52. What is the value store in z after the\nassignment statement z = x + y is executed?\nWrite the answer in decimal number.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_27",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Điều khiển vào-ra bằng chương trình và ngắt (PIC)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Điều khiển vào-ra bằng chương trình và ngắt (PIC)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Consider following program:\neqv KEY_CODE 0xFFFF0004\neqv KEY_READY 0XFFFF0000\neqv DISPLAY_CODE @xFFFF000C\neqv DISPLAY_READY @xFFFF0008\n. text\nli al, KEY_CODE\nli al, KEY_READY\nli\nsO, DISPLAY_CODE\nli s1, DISPLAY_READY\nloop:\nWaitForKey:\n1w\nt1, 0(a1)\n# t1 = [al] = KEY_READY\nbea\nti, zero, WaitForkey\n# Polling\nReadKey:\n1w\nte, 0(a)\n# to = [a0] = KEY_CODE\nWaitForDis:\nt2, 0(s1)\n# t2 = [s1] = DISPLAY_READY\nbeq\nt2, zero, WaitForDis\n# Polling\nEncrypt:\naddi\nto, to, 2\nShowKey:\nSW\nte, 0(s0)\n100p\nWhich character will be printed to the Display MMIO simulator if user press the key 'A' in the Keyboard MMIO\nsimilator? (Write only the character without quotes, e.g., write A if you mean 'A')",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_28",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given the RISC-V code below running on a 5-stage RISC-V pipelined CPU. Execution time of each stage is one\nclock cycle.\naddi to, zero, 50\naddi t1, zero, e\nloop:\naddi t1, t1, 1\nbne t1, to, loop\nAssume that the CPU has full support for data hazard detection and forwarding paths. Also, it uses branch-taken\nbranch prediction to solve control hazard.\nWhat is the total number of clock cycles required for the above code to finish, including pipeline fill-up time?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "img_ktmt_20251_28",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_29",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given a 5-stage pipelined RISC-V CPU without forwarding paths. Execution time of each stage is one clock cycle.\nThe CPU has a hazard detection unit to stall the pipeline to avoid data hazard.\nThe below program executes on that CPU.\naddi to, zero, 10\naddi t1, zero, 20\nadd so, se, te\nHow many clock cycles will be required for the program to finish after bubbles are added?",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_30",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Given the C code below\nint i, sum = 0;\nint A[100];\nfor (i = 0; i ‹ 100; i++)\nsum += A[i];\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. Which statement below is correct?",
+        "B. Accesses to all variables demonstrate spatial locality.",
+        "C. Access to i and sum demonstrates spatial locality. Access to A[i] demonstrates temporal locality.",
+        "D. Accesses to all variables demonstrate temporal locality.",
+        "E. Access to i and sum demonstrates temporal locality. Access to A[i] demonstrates spatial locality."
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "img_ktmt_20251_30",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_31",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given a branch instruction beq with the machine code 0x01de0463\nWhat are the source registers of this instruction?",
+      "options": [
+        "A. x29, х30",
+        "B. x28, x29",
+        "C. x29, x28",
+        "D. x29, x29",
+        "E. х5, хб"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20251_32",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Given a RISC-V computer with four I/0 ports mapped to the following address:\nP1 at OxFFFF000C\nP2 at OxFFFF0010\nP3 at 0xFFFF0014\nP4 at OxFFFF0018\nWhat is the result of following assembly code?\nlui\nso, OxFFFFe\n1w\nSW\nte, 0x18 (s0)\nIw\nt1, 0x10(s0)\nSW\nt1, 0x14(s0)",
+      "options": [
+        "A. Input data from P1 and output it to P3; input data from P2 and output it to P4",
+        "B. Input data from P1 and output it P4; input data from P2 and output it to P3",
+        "C. Input data from P4 output it to P1, Input data from P3 output it to P2",
+        "D. Input data from P1 output it to P2, Input data from P3 output it to P4"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    }
+  ]
+}

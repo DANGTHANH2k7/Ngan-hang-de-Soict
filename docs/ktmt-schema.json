@@ -1,0 +1,118 @@
+{
+  "subject": "Kiến trúc máy tính (IT3030)",
+  "chapters": [
+    {
+      "chapter": "Chương 1. Giới thiệu chung",
+      "topics": [
+        "Máy tính và phân loại máy tính",
+        "Kiến trúc máy tính và phân lớp",
+        "Sự tiến hóa của công nghệ máy tính",
+        "Hiệu năng máy tính (CPU time, CPI, MIPS)"
+      ],
+      "question_types": [
+        "Lý thuyết / nhận biết khái niệm",
+        "Tính toán / áp dụng công thức",
+        "Đọc hình / bảng"
+      ]
+    },
+    {
+      "chapter": "Chương 2. Hệ thống máy tính",
+      "topics": [
+        "Các thành phần cơ bản của máy tính",
+        "Hoạt động cơ bản và chu trình lệnh",
+        "Liên kết hệ thống và cấu trúc bus"
+      ],
+      "question_types": [
+        "Lý thuyết / nhận biết khái niệm",
+        "Tính toán / áp dụng công thức",
+        "Đọc hình / bảng"
+      ]
+    },
+    {
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topics": [
+        "Tổng quan kiến trúc tập lệnh RISC-V",
+        "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+        "Các lệnh logic và điều khiển luồng",
+        "Lập trình mảng và chương trình con",
+        "Mã máy và phương thức định địa chỉ"
+      ],
+      "question_types": [
+        "Lý thuyết / nhận biết khái niệm",
+        "Tính toán / áp dụng công thức",
+        "Truy vết / phân tích mã",
+        "Đọc hình / bảng"
+      ]
+    },
+    {
+      "chapter": "Chương 4. Số học máy tính",
+      "topics": [
+        "Hệ thống số và logic số",
+        "Biểu diễn số nguyên và mã bù hai",
+        "Phép toán cộng, trừ, nhân, chia số nguyên",
+        "Số dấu phẩy động chuẩn IEEE 754"
+      ],
+      "question_types": [
+        "Lý thuyết / nhận biết khái niệm",
+        "Tính toán / áp dụng công thức",
+        "Đọc hình / bảng"
+      ]
+    },
+    {
+      "chapter": "Chương 5. Bộ xử lý",
+      "topics": [
+        "Hiệu năng và tổng quan thực thi lệnh",
+        "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+        "Bộ xử lý đa chu kỳ",
+        "Bộ xử lý đường ống (Pipeline) và xử lý xung đột"
+      ],
+      "question_types": [
+        "Lý thuyết / nhận biết khái niệm",
+        "Tính toán / áp dụng công thức",
+        "Truy vết / phân tích mã",
+        "Đọc hình / bảng"
+      ]
+    },
+    {
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topics": [
+        "Tổng quan phân cấp bộ nhớ và nguyên lý cục bộ",
+        "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
+        "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+        "Bộ nhớ ngoài (HDD, SSD, RAID)",
+        "Bộ nhớ ảo và phân trang"
+      ],
+      "question_types": [
+        "Lý thuyết / nhận biết khái niệm",
+        "Tính toán / áp dụng công thức",
+        "Đọc hình / bảng"
+      ]
+    },
+    {
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topics": [
+        "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+        "Điều khiển vào-ra bằng chương trình và ngắt (PIC)",
+        "Truy cập bộ nhớ trực tiếp (DMA)",
+        "Nối ghép thiết bị ngoại vi"
+      ],
+      "question_types": [
+        "Lý thuyết / nhận biết khái niệm",
+        "Truy vết / phân tích mã",
+        "Đọc hình / bảng"
+      ]
+    },
+    {
+      "chapter": "Chương 8. Các kiến trúc song song",
+      "topics": [
+        "Phân loại kiến trúc song song Flynn",
+        "Bộ xử lý đồ họa (GPU)",
+        "Đa xử lý bộ nhớ dùng chung và bộ nhớ phân tán"
+      ],
+      "question_types": [
+        "Lý thuyết / nhận biết khái niệm",
+        "Đọc hình / bảng"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2641 @@
+{
+  "exam": {
+    "id": "ktmt_p1",
+    "subjectId": "ktmt",
+    "name": "Ôn thi cuối kỳ IT3030 - Kiến trúc máy tính (P1)",
+    "minutes": 90,
+    "timeLimitNote": "90 phút là thời lượng luyện mặc định."
+  },
+  "questions": [
+    {
+      "id": "ktmt_p1_01",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả sử thanh ghi x10 chứa giá trị 0xFFFFFFF0\nvà x11 chứa 0x00000005. Sau khi thực thi\nđoạn mã sau, giá trị cuối cùng của thanh ghi\nx12 (dưới dạng thập phân) là bao nhiêu?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. 35",
+        "B. 25",
+        "C. 30",
+        "D. 31",
+        "E. 26",
+        "F. 36"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_01",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_02",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Khẳng định nào dưới đây là đúng?",
+      "options": [
+        "A. Khi cộng hai số nguyên không dấu n-bit, nếu Cout = 1 --> kết quả sai",
+        "B. Khi cộng hai số nguyên có dấu n-bit, nếu Cout = 1 và hai số ban đầu cùng dấu nhau --> kết quả sai",
+        "C. Khi cộng hai số nguyên có dấu n-bit, nếu hai số ban đầu trái dấu nhau --> kết quả đúng",
+        "D. Khi cộng hai số nguyên có dấu n-bit, nếu hai số ban đầu cùng dấu nhau và bit cao nhất của kết quả giống bit cao nhất của hai số ban đầu --> chưa thể kết luận tính đúng sai"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_03",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Sử dụng các giá trị ban đầu tương tự: x10 chứa 0xFFFFFFF0 và x11 chứa 0x00000005.\nSau khi thực thi đoạn mã sau, giá trị cuối cùng của thanh ghi x13 (dưới dạng thập phân)\nlà bao nhiêu?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. 25",
+        "B. 26",
+        "C. 31",
+        "D. 30"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_03",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_04",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 1. Giới thiệu chung",
+      "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 1. Giới thiệu chung",
+          "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Máy tính có bộ xử lý với tần số trung bình 5 GHz và CPI trung bình bằng 2. Giả sử có\nchương trình được thực hiện trên đó với 6 triệu lệnh. Hãy cho biết thời gian của bộ xử lý\nđể hoàn thành chương trình đó?",
+      "options": [
+        "A. 24 ms",
+        "B. 60 ms",
+        "C. 2.4 ms",
+        "D. 240 ms"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_05",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Lệnh jal x0, L1 trong hợp ngữ RISC-V (biết rằng địa chỉ lệnh jal x0, L1 là 0x004030AC và\nđịa chỉ lệnh L1 là 0x00403074) dịch ra mã máy sẽ thành? (viết đáp dưới dạng Hexa)\n(Bắt buộc có 0x ở đầu)\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_06",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Đoạn chương trình nào sau đây tương đương với lệnh giả li t0, 0x20241120 trong RISC-\nV?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. Đoạn chương trình 2",
+        "B. Đoạn chương trình 4"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_06",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_07",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả sử thanh ghi s0 đang chứa giá trị thập phân là 1024. Phạm vi của s1 gây ra tràn là\nbao nhiêu khi thực hiện lệnh:\nadd s2, s0, s1",
+      "options": [
+        "A. 0x7ffffc00 - 0x80000000",
+        "B. 0x7ffffc00 - 0x7fffffff",
+        "C. 0x7ffffc01 - 0x80000000",
+        "D. 0x7ffffbff - 0x7fffffff"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_08",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho lệnh máy RISC-V được biểu diễn theo số Hexa 0x012B2423. Hãy chỉ ra lệnh hợp ngữ\ntương ứng?",
+      "options": [
+        "A. sw",
+        "B. sh",
+        "C. lh",
+        "D. Không có đáp án nào đúng",
+        "E. addi"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_09",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cổng truy cập (Port) của thiết bị Vào/Ra (I/O) được ánh xạ vào không gian địa chỉ bộ\nnhớ (Memory-Mapped I/O) có ý nghĩa gì?",
+      "options": [
+        "A. CPU cần một tập lệnh I/O đặc biệt (ví dụ: IN/OUT) để giao tiếp với thiết bị.",
+        "B. Thiết bị I/O có bus dữ liệu riêng biệt với bộ nhớ chính.",
+        "C. Thiết bị I/O chỉ có thể được truy cập thông qua các lệnh LOAD/STORE, giống như truy cập bộ nhớ.",
+        "D. Thiết bị I/O có thể tự truy cập bộ nhớ mà không cần sự can thiệp của CPU."
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_10",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 1. Giới thiệu chung",
+      "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 1. Giới thiệu chung",
+          "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Một bộ xử lý chạy một chương trình với tần số xung nhịp 4 GHz. Chương trình gồm ba\nloại lệnh với các đặc điểm sau:\nLoại A: 40% tổng số lệnh với CPI là 1\nLoại B: 35% tổng số lệnh với CPI là 3\nLoại C: 25% tổng số lệnh với CPI là 5\nTổng số lệnh cho chương trình là 2 tỷ. Tổng thời gian thực thi là bao nhiêu?",
+      "options": [
+        "A. 1.1 giây",
+        "B. 1.25 giây",
+        "C. 1.35 giây",
+        "D. 1.4 giây"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_11",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Lệnh beq s0, t5, L1 trong hợp ngữ RISC-V dịch ra mã máy sẽ thành? (Viết đáp án theo số\nHexa) (địa chỉ lệnh: 0x00401050, địa chỉ L1: 0x00401060)\n(Bắt buộc có 0x ở đầu)\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_12",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 1. Giới thiệu chung",
+      "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 1. Giới thiệu chung",
+          "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Xét hai bộ xử lý sau đây làm cùng một công việc. P1 có tần số xung nhịp 4 GHz, CPI\ntrung bình 0.9 và yêu cầu thực hiện 5.0E9 lệnh cho công việc đó. P2 có tần số xung nhịp\n3 GHz, CPI trung bình 0.75 và yêu cầu thực hiện 1.0E9 lệnh cho công việc đó.\nP2 nhanh hơn P1 bao nhiêu khi làm công việc này?\nLưu ý: Giá trị của số dấu phẩy động xEy = x * pow(10, y)\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_13",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 2. Hệ thống máy tính",
+      "topic": "Liên kết hệ thống và cấu trúc bus",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 2. Hệ thống máy tính",
+          "topic": "Liên kết hệ thống và cấu trúc bus",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Bus dữ liệu (Data Bus) trong kiến trúc máy tính chịu trách nhiệm truyền tải loại thông\ntin nào?",
+      "options": [
+        "A. Các dữ liệu giữa các thành phần trong hệ thống máy tính",
+        "B. Các lệnh và dữ liệu giữa các thành phần trong hệ thống máy tính",
+        "C. Địa chỉ bộ nhớ của dữ liệu cần truy cập.",
+        "D. Tín hiệu điều khiển để đồng bộ hóa hoạt động."
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_14",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Lệnh bne t0, s0, L2 trong hợp ngữ RISC-V dịch ra mã máy sẽ thành? (Viết đáp án theo số\nHexa) (địa chỉ lệnh: 0x004008C, địa chỉ L2: 0x40070)\n(Bắt buộc có 0x ở đầu)\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_15",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Với phương pháp Vào - ra bằng chương trình, thành phần nào của máy tính trực tiếp\nđiều khiển vào ra?",
+      "options": [
+        "A. DMAC",
+        "B. Thiết bị vào - ra",
+        "C. CPU",
+        "D. RAM"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_16",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho biết hình dưới đây biểu diễn cho phép toán logic nào?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. NOR",
+        "B. XOR",
+        "C. AND",
+        "D. NAND"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_16",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_17",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Bản chất của bộ cộng bán phần 1 bit là?",
+      "options": [
+        "A. Thực hiện phép XOR và AND",
+        "B. Thực hiện phép OR và AND",
+        "C. Thực hiện phép NOR và NAND",
+        "D. Thực hiện phép OR và NAND"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_18",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Phát biểu nào là đúng về thứ tự lưu trữ các byte trong bộ nhớ chính?",
+      "options": [
+        "A. Intel x86 dùng big-endian",
+        "B. SunSPARC dùng middle-endian",
+        "C. ARM dùng little-edian hoặc big-endian tùy phiên bản",
+        "D. RISC-V dùng big-endian"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_19",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Lệnh addi s2, s1, -14 trong hợp ngữ RISC-V dịch ra mã máy sẽ thành? (Viết đáp án theo\nsố Hexa)\n(Bắt buộc có 0x ở đầu)\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_20",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Biến x thuộc kiểu word 32-bit nằm ở địa chỉ 0x10010200. Đoạn chương trình RISC-V nào\ndưới đây tương đương với câu lệnh ngôn ngữ C:\nx = x & 15\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. Đoạn chương trình 3",
+        "B. Đoạn chương trình 4"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_20",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_21",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 1. Giới thiệu chung",
+      "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 1. Giới thiệu chung",
+          "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Bộ xử lý có tần số xung nhịp 3GHz và CPI trung bình là 1.5. Hỏi số triệu lệnh được thực\nhiện trong 1 giây?",
+      "options": [
+        "A. 2 MIPS",
+        "B. 4.5 MIPS",
+        "C. 2000 MIPS",
+        "D. 500 MIPS"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_22",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Lệnh sw s11, -16(s4) trong hợp ngữ RISC-V dịch ra mã máy sẽ thành? (Viết đáp án theo\nsố Hexa)\n(Bắt buộc có 0x ở đầu)\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_23",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả sử x22 = 10, x23 = 5 và x24 = 0. Sau khi thực thi đoạn mã sau, giá trị cuối cùng của\nthanh ghi x24 là bao nhiêu (thập phân)?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. 11",
+        "B. 10",
+        "C. 1",
+        "D. 2"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_23",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_24",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giá trị thanh ghi s2 sau khi chạy chương\ntrình dưới là?\n(Viết dưới dạng số Hexa, bắt buộc có 0x ở\nđầu)\nNhập câu trả lời của bạn\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_24",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_25",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Phép toán cộng, trừ, nhân, chia số nguyên",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Phép toán cộng, trừ, nhân, chia số nguyên",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Mối quan hệ giữa đầu vào và đầu ra của bộ cộng toàn\nphần 1 bit Bộ cộng toàn phần 1 bit có:\nĐầu vào: A,B,C\nĐầu ra: S,Cout\nQuan hệ này được minh họa trong hình bên dưới. Câu\nhỏi:\nVới bộ giá trị đầu vào (A,B,C)=(1,1,0) hãy xác định giá trị\nđầu ra tương ứng: (S,Cout)= ?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. 0, 0",
+        "B. 0, 1",
+        "C. 1, 0",
+        "D. 1, 1"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_25",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_26",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 2. Hệ thống máy tính",
+      "topic": "Liên kết hệ thống và cấu trúc bus",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 2. Hệ thống máy tính",
+          "topic": "Liên kết hệ thống và cấu trúc bus",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Bus Địa chỉ (Address Bus) có đặc điểm nào sau đây, đặc biệt là về hướng truyền?",
+      "options": [
+        "A. Là bus một chiều (unidirectional), truyền địa chỉ từ CPU/DMA đến bộ nhớ/I/O.",
+        "B. Là bus hai chiều (bidirectional), truyền cả địa chỉ và dữ liệu.",
+        "C. Là bus hai chiều, truyền tín hiệu điều khiển và dữ liệu.",
+        "D. Là bus một chiều, truyền tín hiệu điều khiển từ bộ nhớ đến CPU."
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_27",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Lệnh RISC-V nào sau đây có yêu cầu thực hiện phép trừ ?",
+      "options": [
+        "A. lw s1, 12(s2)",
+        "B. slli t1, t2, 8",
+        "C. and s0, s1, s2",
+        "D. beq s1, s2, Label1"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_28",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Toán hạng đích trong lệnh RISC-V sw dưới đây có hợp lệ không?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. Có, nhưng mã này yêu cầu quyền đặc biệt để thực thi",
+        "B. Không, nó không nằm trong phân đoạn dữ liệu hợp lệ",
+        "C. Có",
+        "D. Không, nó không có một địa chỉ hợp lệ"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_28",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_29",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho một hệ thống RISC-V little-endian với dữ liệu\nđược lưu trữ trong một số vị trí bộ nhớ được hiển\nthị bên dưới:\nGiá trị của thanh ghi s1 sau khi đoạn mã bên dưới\nđược thực thi là gì:\n(Bắt buộc có 0x ở đầu)\nNhập câu trả lời của bạn\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_29",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_30",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Số dấu phẩy động chuẩn IEEE 754",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Số dấu phẩy động chuẩn IEEE 754",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả thiết X là số thực dấu phẩy động theo định dạng IEEE 754 và được biểu diễn bởi\n0xC1E00000. Hỏi giá trị X ở dạng số thực hệ thập phân là gì? (Đáp án viết ít chữ số 0\nnhất có thể)\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_31",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Ngăn xếp của RISC-V mở rộng bằng cách giảm địa chỉ bộ nhớ.\nĐoạn chương trình nào dưới đây là phù hợp để cấp phát và lưu một word vào bộ nhớ\nngăn xếp?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. Đoạn chương trình 2",
+        "B. Đoạn chương trình 3"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_31",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_32",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Triển khai câu lệnh C sau trong RISC-V:\na = b + *c\nGiả sử rằng a, b nằm trong các thanh ghi a1, a2 và c là một con trỏ nằm trong thanh ghi\na3\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. Đoạn chương trình 3",
+        "B. Đoạn chương trình 2"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_32",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_33",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Sau khi thực thi đoạn mã sau, giá trị cuối cùng của thanh ghi x15 là bao nhiêu (thập\nphân)? Giả sử ban đầu x14 chứa 4 và x15 chứa 0\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. 4",
+        "B. 0",
+        "C. 5",
+        "D. 6"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_33",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_34",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Sau khi chạy chương trình, giá trị ở thanh ghi s2 là?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. 0x000000c0",
+        "B. 0x000000a0",
+        "C. 0x000000c3",
+        "D. 0x000000d0"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_34",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_35",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Sau khi chạy chương trình, giá trị của thanh ghi s5 là?\nNhập câu trả lời của bạn\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_35",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_36",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Lệnh beq rs1, rs2, offset là ví dụ điển hình cho loại hoạt động cơ bản nào của máy tính?",
+      "options": [
+        "A. Hoạt động điều khiển luồng (Control Flow Operation)",
+        "B. Hoạt động I/O (I/O Operation)",
+        "C. Hoạt động số học (Arithmetic Operation)",
+        "D. Hoạt động truyền dữ liệu (Data Transfer Operation)"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_37",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lập trình mảng và chương trình con",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lập trình mảng và chương trình con",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Phát biểu nào đúng về hoạt động của con trỏ ngăn xếp SP (Stack Pointer)?",
+      "options": [
+        "A. Khi cất thêm một ngăn xếp, nội dung của SP được tăng",
+        "B. SP là thanh ghi chứa địa chỉ của ngăn nhớ đáy ngăn xếp",
+        "C. SP nằm ở bộ nhớ chính",
+        "D. Không có phát biểu nào đúng"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_38",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho máy tính dùng bộ xử lý theo kiến trúc\nRISC-V. Giả sử hệ thống có 04 cổng vào-ra\n32-bit được gán các địa chỉ tương ứng:\nP1 ở địa chỉ 0xFFFF000C\nP2 ở địa chỉ 0xFFFF0010\nP3 ở địa chỉ 0xFFFF0014\nP4 ở địa chỉ 0xFFFF0018\nHãy cho biết đoạn chương trình hợp ngữ\nRISC-V dưới đây làm gì ?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. Nhận dữ liệu từ cổng P1 đưa ra cổng P2, nhận dữ liệu từ P3 đưa ra cổng P4",
+        "B. Nhận dữ liệu từ cổng P1 đưa ra cổng P3, nhận dữ liệu từ P2 đưa ra cổng P4",
+        "C. Nhận dữ liệu từ cổng P1 đưa ra cổng P4, nhận dữ liệu từ P2 đưa ra cổng P3",
+        "D. Nhận dữ liệu từ cổng P4 đưa ra cổng P1, nhận dữ liệu từ P3 đưa ra cổng P2"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_38",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_39",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Số dấu phẩy động chuẩn IEEE 754",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Số dấu phẩy động chuẩn IEEE 754",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả thiết X là biến số dấu phẩy động theo chuẩn IEEE 754 32-bit, cho nội dung X =\n0x40A00000. Hãy xác định giá trị của X dưới dạng thập phân\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_40",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả thiết các số đều được viết dưới dạng số nguyên 8 bit có dấu. Giá trị của 65 + 65 là?\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_41",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Tác dụng của bộ nhớ cache?",
+      "options": [
+        "A. Giảm chi phí cho hệ thống máy tính",
+        "B. Tăng dung lượng bộ nhớ chính",
+        "C. Tăng tốc độ truy cập đến bộ nhớ chính",
+        "D. Tăng tốc độ truy cập đến ổ đĩa cứng"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_42",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "(Những) câu lệnh nào sau đây bị lỗi biên dịch trong RARS?",
+      "options": [
+        "A. lui x1, 0x1 addi x1, x0, -2048",
+        "B. lui x1, 0x1 addi x1, x0, 0x800",
+        "C. lui x1, 0x1 addi x1, x0, 0xFFFF800",
+        "D. addi x1, x0, 0x801",
+        "E. li x1, 0x800",
+        "F. lui x1, 0x1 addi x1, x0, 2048",
+        "G. lui x1, 0x1 addi x1, x0, 0xFFFFF800"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_43",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Kết quả in ra sau khi thực hiện chương trình là?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. 20",
+        "B. 7",
+        "C. 15",
+        "D. 27",
+        "E. 5",
+        "F. 10"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_43",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_44",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho đoạn chương trình hợp ngữ RISC-V sau:\nGiá trị của t2, t3, t4 là gì sau khi thực hiện\nđoạn chương trình này?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. t2 = 4, t3 = 14, t4 = 10",
+        "B. t2 = 4, t3 = 14, t4 = 5",
+        "C. t2 = 14, t3 = 4, t4 = 10",
+        "D. t2 = 14, t3 = 4, t4 = 5"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_44",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_45",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Biểu diễn số nguyên và mã bù hai",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Biểu diễn số nguyên và mã bù hai",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả thiết i là biến số nguyên có dấu 32 bit, cho nội dung i = 0xFFFFFFF4. Hãy cho biết giá\ntrị của i theo số thập phân",
+      "options": [
+        "A. -11",
+        "B. -12",
+        "C. 4",
+        "D. 12"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_46",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Số dấu phẩy động chuẩn IEEE 754",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Số dấu phẩy động chuẩn IEEE 754",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Có bao nhiêu cách biểu diễn NaN (Not a Number) khi dùng số thực dấu phẩy động 32\nbit theo chuẩn IEEE 754?",
+      "options": [
+        "A. [KHÔNG ĐỌC RÕ]",
+        "B. 128 − 1",
+        "C. 223 − 2 224",
+        "D. 2"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_47",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho chương trình RISC-V như dưới, biết câu\nlệnh đầu tiên có địa chỉ là 0x0040000.\nHãy cho biết giá trị thập phân của trường\n12-bit imm của lệnh beq t0, zero, else\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. 8",
+        "B. 12",
+        "C. 3",
+        "D. 6"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_47",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_48",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giá trị thập phân của toán hạng immediate trong lệnh dưới đây là bao nhiêu?\naddi t0, s0, 0x1FF",
+      "options": [
+        "A. -511",
+        "B. 2047",
+        "C. -2047",
+        "D. 511"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_49",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Địa chỉ của toán hạng đích trong lệnh sw bên dưới là gì (ở dạng thập lục phân)?\n(Bắt buộc có 0x ở đầu)\nNhập câu trả lời của bạn\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_49",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_50",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "(Những) lệnh nào lưu địa chỉ của PC+4 vào một thanh ghi trước khi thực hiện rẽ nhánh\ntrong RISC-V?",
+      "options": [
+        "A. jal",
+        "B. beq",
+        "C. j",
+        "D. jr",
+        "E. jalr"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_51",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Mạch dưới đây có biểu thức đại số là? (Ở\ncâu này ta tạm kí hiệu A' là NOT A)\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. F = (A + B + C') (A + B' + C) (A' + B + C)",
+        "B. F = A' B' C' + A' B C + A B' C",
+        "C. F = A B C' + A' B C + A B' C",
+        "D. F = A' B C + A' B C' + A B C'"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_51",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_52",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho nội dung thanh ghi t0 = 0x8192A8B4, hãy viết theo số Hexa nội dung thanh ghi t1\nsau khi chạy đoạn lệnh hợp ngữ RISC-V dưới đây:\nNội dung thanh ghi t1: (Bắt buộc có 0x ở đầu)\nsrli t1, t0, 4\nslli t1, t1, 24\nsrai t1, t1, 8\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_53",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Số dấu phẩy động chuẩn IEEE 754",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Số dấu phẩy động chuẩn IEEE 754",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả thiết X là biến số dấu phẩy động theo chuẩn IEEE 754 32-bit, cho biết nội dung X =\n0x40400000. Hãy xác định giá trị của X dưới dạng thập phân",
+      "options": [
+        "A. -2",
+        "B. 2",
+        "C. -3",
+        "D. 3"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_54",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho biết thanh ghi s1 viết theo số hexa sau khi thực hiện đoạn chương trình hợp ngữ\nRISC-V dưới đây:\n(Cách ghi kết quả, ví dụ: 0x01234567)\nNhập câu trả lời của bạn\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_54",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_55",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 1. Giới thiệu chung",
+      "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 1. Giới thiệu chung",
+          "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho một bộ xử lý 2 GHz thực thi tập lệnh gồm năm lớp lệnh A, B, C, D, E với CPI lần lượt\nlà 2, 3, 4, 6 và 10. Máy tính đang thực hiện một chương trình trong đó các lớp lệnh A, B,\nC, D, E chiếm lần lượt 30%, 30%, 15%, 15% và 10% tổng số lệnh.\nNếu thời gian thực thi của chương trình này là 20 giây, hãy tìm tổng số lệnh. Đáp án nên\nđược viết không chứa dấu phân tách chữ số.\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_56",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 2. Hệ thống máy tính",
+      "topic": "Hoạt động cơ bản và chu trình lệnh",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 2. Hệ thống máy tính",
+          "topic": "Hoạt động cơ bản và chu trình lệnh",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Trong chu trình thực hiện lệnh cơ bản (Instruction Cycle), giai đoạn nào diễn ra ngay sau\nkhi CPU lấy lệnh (Fetch) từ bộ nhớ?",
+      "options": [
+        "A. Giai đoạn Ghi lại kết quả (Write Back), nơi kết quả được lưu vào thanh ghi hoặc bộ nhớ.",
+        "B. Giai đoạn Thực thi (Execute), nơi lệnh được xử lý bởi ALU.",
+        "C. Giai đoạn Giải mã (Decode), nơi CPU xác định loại lệnh và các toán hạng.",
+        "D. Giai đoạn Điều khiển ngắt (Interrupt Check), để xử lý các yêu cầu I/O."
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_57",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả sử PC hiện tại (địa chỉ của lệnh beq) là 0x2000. Nếu thanh ghi x1 bằng x2, địa chỉ\nlệnh tiếp theo (Target PC) sẽ là bao nhiêu?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. 0x1FE8",
+        "B. 0x1FF8",
+        "C. 0x1FF4",
+        "D. 0x200C"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_57",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_58",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giá trị của s0 sau khi thực hiện đoạn code\ndưới là gì?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. 0xffe8",
+        "B. 0xe8",
+        "C. 0xffffffe8",
+        "D. 0x000000e8"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_58",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_59",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Số dấu phẩy động chuẩn IEEE 754",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Số dấu phẩy động chuẩn IEEE 754",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Cho số thực dấu phẩy động 32 bit theo chuẩn IEEE 754 viết theo hệ hexa có 3 thành\nphần có ý nghĩa lớn nhất là 7F8, còn lại chưa được biết. Khẳng định nào dưới đây có khả\nnăng đúng?",
+      "options": [
+        "A. Số thực này bằng 0",
+        "B. Số thực này biểu diễn NaN (Not a Number)",
+        "C. Số thực này biểu diễn giá trị dương xác định",
+        "D. Số thực này biểu diễn vô cùng"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_60",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho một lệnh rẽ nhánh beq với mã máy 0x01ee8463. Các thanh ghi nguồn của lệnh này\nlà gì?",
+      "options": [
+        "A. x5, x6",
+        "B. x30, x31",
+        "C. x29, x30",
+        "D. x29, x29",
+        "E. x29, x28"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_61",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả sử thanh ghi x5 chứa giá trị 0x0000000A (thập phân) và x6 chứa 0x0000000A. Sau\nkhi thực thi đoạn mã sau, giá trị cuối cùng của thanh ghi x7 là bao nhiêu?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. 101",
+        "B. 150",
+        "C. 100",
+        "D. 151"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_61",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_62",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả thiết lệnh bge s0, s1, L1 của RISC-V có mã máy là 0x02945063, được đặt tại word\nnhớ có địa chỉ 0x00404014. Hãy chỉ ra địa chỉ đích của lệnh đó? (nếu điều kiện đích thỏa\nmãn)",
+      "options": [
+        "A. 0x00404030",
+        "B. 0x00404034",
+        "C. 0x0040401F",
+        "D. 0x00404018"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_63",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho đoạn chương trình hợp ngữ RISC-V sau:\nGiá trị của t1 bằng bao nhiêu sau đoạn lệnh trên?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. 0x000091A0",
+        "B. 0x00000001",
+        "C. 0x00000246",
+        "D. 0x01234000"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_63",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_64",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giá trị của thanh ghi s4 ở dạng số thập phân\nsau khi thực thi các lệnh dưới đây là bao\nnhiêu?\nNhập câu trả lời của bạn\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_64",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_65",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Lệnh sub t0, t2, t1 trong hợp ngữ RISC-V dịch ra mã máy sẽ thành? (Viết đáp án theo số\nHexa)\n(Bắt buộc có 0x ở đầu)\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_66",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Biểu diễn số nguyên và mã bù hai",
+      "question_type": "Đọc hình / bảng",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Biểu diễn số nguyên và mã bù hai",
+          "question_type": "Đọc hình / bảng"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Trong ngôn ngữ lập trình C, biến kiểu char là biến dữ liệu số nguyên có dấu 8-bit. Cho\nchương trình viết bằng C dưới đây, hãy cho biết kết quả của biến sum hiển thị trên màn\nhình khi chạy chương trình đó?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. -98",
+        "B. 158",
+        "C. -158",
+        "D. 98"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_66",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_67",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Hãy chỉ ra đâu là cấu hình phù hợp cho máy tính PC?",
+      "options": [
+        "A. RAM: 4GB, Cache L1: 64KB, Cache L2: 256KB, Cache L3: 8MB, SSD: 512GB",
+        "B. RAM: 2TB, Cache L1: 64KB, Cache L2: 256KB, Cache L3: 16GB, SSD: 1TB",
+        "C. RAM: 8GB, Cache L1: 64KB, Cache L2: 256GB, Cache L3: 8MB, SSD: 512GB",
+        "D. RAM: 8GB, Cache L1: 16MB, Cache L2: 256KB, Cache L3: 16MB, SSD: 1TB"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_68",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Đoạn lệnh hợp ngữ RISC-V dưới đây tương\nứng với câu lệnh C nào? (biết rằng các thanh\nghi s0, s1, s2, s3 được sử dụng tương ứng\nvới các biến f, g, h, i)\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. i = f - h + 4*g + 5",
+        "B. i = f - h - 4*g + 5",
+        "C. i = f + h - 4*g - 5",
+        "D. i = f + h + 4*g - 5"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_68",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_69",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Biểu diễn số nguyên và mã bù hai",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Biểu diễn số nguyên và mã bù hai",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả thiết k là biến số nguyên có dấu 16 bit, cho k = -68. Hãy cho biết nội dung k biểu\ndiễn theo số Hexa (nhớ viết 0x ở đầu)\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_70",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 1. Giới thiệu chung",
+      "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 1. Giới thiệu chung",
+          "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho một bộ xử lý 2 GHz thực thi tập lệnh gồm năm lớp lệnh A, B, C, D, E với CPI lần lượt\nlà 2, 3, 4, 6 và 10. Máy tính đang thực hiện một chương trình trong đó các lớp lệnh A, B,\nC, D, E chiếm lần lượt 30%, 30%, 15%, 15% và 10% tổng số lệnh.\nTìm CPI trung bình của bộ xử lý này\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_71",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 1. Giới thiệu chung",
+      "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 1. Giới thiệu chung",
+          "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Bộ xử lý có tốc độ xung nhịp 2.5 GHz và CPI trung bình là 2. Hãy cho biết số triệu lệnh\nđược thực hiện trên 1 giây",
+      "options": [
+        "A. 5 MIPS",
+        "B. 1250 MIPS",
+        "C. 500 MIPS",
+        "D. 1.25 MIPS"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_72",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho một mảng số nguyên 32-bit A[] được cấp phát trong bộ nhớ tại địa chỉ cơ sở\n0x20230200. Giá trị của phần tử nào trong A sẽ được giữ trong t0 sau khi đoạn mã dưới\nđây được thực thi?\nlui s0, 0x20230\naddi s0, s0, 0x20C\nlw t0, 4(s0)",
+      "options": [
+        "A. A[1]",
+        "B. A[5]",
+        "C. A[3]",
+        "D. A[0]",
+        "E. A[4]",
+        "F. A[2]"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_73",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Biểu diễn số nguyên và mã bù hai",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Biểu diễn số nguyên và mã bù hai",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả thiết i là biến số nguyên có dấu 32-bit, cho nội dung i = 0xFFFFFFF3. Hãy cho biết giá\ntrị của i theo số thập phân.\nNhập câu trả lời của bạn",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_74",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho biết hình dưới đây biểu diễn phép toán logic nào?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [
+        "A. XOR",
+        "B. AND",
+        "C. NOR",
+        "D. NAND"
+      ],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "img_ktmt_p1_74",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_75",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Lệnh nào sau đây có thể được sử dụng để xóa nội dung của s0?",
+      "options": [
+        "A. XOR s0, s0, s0",
+        "B. XOR s0, s0, zero",
+        "C. AND s0, s0, zero",
+        "D. AND s0, s0, s0"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_76",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Thanh ghi nào trong CPU luôn giữ địa chỉ của lệnh tiếp theo sẽ được lấy từ bộ nhớ?",
+      "options": [
+        "A. Thanh ghi Bộ đếm Chương trình (Program Counter - PC)",
+        "B. Thanh ghi Lệnh (Instruction Register - IR)",
+        "C. Thanh ghi Địa chỉ Bộ nhớ (Memory Address Register - MAR)",
+        "D. Thanh ghi Dữ liệu Bộ nhớ (Memory Buffer Register - MBR)"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_77",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho lệnh máy RISC-V được biểu diễn theo số Hexa 0x007302b3. Hỏi câu lệnh này có\ntoán hạng đích là gì?",
+      "options": [
+        "A. x6",
+        "B. x8",
+        "C. x7",
+        "D. x5"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_p1_78",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Điều khiển vào-ra bằng chương trình và ngắt (PIC)",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Điều khiển vào-ra bằng chương trình và ngắt (PIC)",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Lệnh lh t5, -14(s1) trong hợp ngữ RISC-V dịch ra mã máy sẽ thành? (Viết đáp án theo số\nHexa)\n(Bắt buộc có 0x ở đầu)\nNhập câu trả lời của bạn\nNội dung này được tạo bởi chủ sở hữu của biểu mẫu. Dữ liệu bạn gửi sẽ được gửi đến chủ sở hữu biểu mẫu. Microsoft không chịu trách\nnhiệm về quyền riêng tư hoặc thực tiễn bảo mật của khách hàng, bao gồm cả các biện pháp bảo mật của chủ sở hữu biểu mẫu này. Không\nbao giờ đưa ra mật khẩu của bạn.\nMicrosoft Forms | Các cuộc khảo sát, câu đố và cuộc thăm dò do AI cung cấp Tạo biểu mẫu riêng của tôi\nQuyền riêng tư và cookie | Điều khoản sử dụng",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_p1",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    }
+  ]
+}

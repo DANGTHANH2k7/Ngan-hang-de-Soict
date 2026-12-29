@@ -1,0 +1,2529 @@
+{
+  "exam": {
+    "id": "ktmt_on_tap_20251",
+    "subjectId": "ktmt",
+    "name": "Kiến trúc máy tính - ôn tập cuối kì 20251",
+    "minutes": 90,
+    "timeLimitNote": "90 phút là thời lượng luyện mặc định."
+  },
+  "questions": [
+    {
+      "id": "ktmt_on_tap_20251_01",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho đoạn mã RISC-V chạy trên CPU được pipeline 5 tầng:\nông sô chu kỳ xung nhịp (clock cycles) cân thiết đề đoạn mã trên hoàn thành là bao nhiêu\nbao gồm cả thời gian nạp đầy pipeline (pipeline fill up time)\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "img_ktmt_on_tap_20251_01",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_02",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho chương trình assembly RISC-V dưới đây đã được nạp vào bộ nhớ chính.\nGiả sử rằng lệnh đầu tiên của chương trình này nằm tại địa chỉ 0x00400000.\nCâu hỏi: Giá trị hệ thập lục phân (hexa) của thanh ghi PC sau khi thực hiện lệnh beq là bao\nnhiêu?\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": true,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "img_ktmt_on_tap_20251_02",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_03",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Lệnh nào sau đây trong RISC-V yêu cầu trường opcode? [,",
+      "options": [
+        "A. SW",
+        "B. ori",
+        "C. bge",
+        "D. [KHÔNG ĐỌC RÕ]"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_04",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Cho mã máy của một lệnh trong RISC-V dưới đây. Toán hạng đích (destination operand) của\nnó là gì?\n0000000 00111 00000 000 11111 0110011",
+      "options": [
+        "A. Đáp án khác",
+        "B. Thanh ghi t6",
+        "C. Thanh ghi zero",
+        "D. Thanh ghi PC"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_05",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Ký tự nào sẽ được in ra trình mô phỏng Display MMIO nếu người dùng nhấn phím 'A' trong\ntrình mô phỏng Keyboard MMIO? (Chỉ viết ký tự, không viết dấu ngoặc kép, ví dụ: viết A nếu ý\nbạn là 'A').",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_06",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Cho đoạn mã C bên dưới:\nint i, sum = 0;\nint A[100];\nfor (i = 0; i < 100; i++)\nsum + = A[I;",
+      "options": [
+        "A. Truy cập vào tất cả các biến thể hiện tính cục bộ tạm thời (temporal locality).",
+        "B. tial locality).",
+        "C. Truy cập vào tất cả các biến thế hiện tính cục bộ không gian.",
+        "D. Truy cập vào i và sum thể hiện tính cục bộ không gian. Truy cập vào Ali] thể hiện tính cục bộ tạm thời."
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_07",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Cho 4 loại lệnh Iw, sw, beq, R-type. Hỏi khi thực hiện loại lệnh nào (giả sử dùng bộ xử lí đơn\nchu kì) cần sử dụng tới thành phần bộ nhớ lệnh? C",
+      "options": [
+        "A. Iw",
+        "B. [KHÔNG ĐỌC RÕ]",
+        "C. beq",
+        "D. R-type"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_08",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho đoạn mã C bên dưới:\nint i, sum = 0;\nint A[128];\nfor (i = 0; i < 128; i++)\nsum + = AD;\nĐoạn mã chạy trên một CPU RISC-V với bộ nhớ đệm ánh xạ trực tiếp (direct-mapped cache).\nKích thước bộ nhớ đệm là 1 KiB và kích thước khôi (block size) là 64 byte. Tỷ lệ bỏ lỡ (miss\nrate) là bao nhiêu khi CPU truy cập mảng A trong quá trình thực thi đoạn mã trên? Giả sử rằng\nkhông có xung đột với các chương trình khác trong thời gian này. Lưu ý: Tỷ lệ bỏ lỡ phải ở\ndạng phần trăm. Cung cấp câu trả lời là 10.5 nếu ý bạn là 10.5%.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_09",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Máy tính có bộ nhớ Cache 8 MiB được tổ chức theo ánh xạ tập hợp 16 Line với kích thước môi\nLine là 64 byte; bộ nhớ chính được đánh địa chỉ cho từng byte bằng 36 bit địa chỉ. Biểu thức P\n= số bit trường Set + 2 * số bit trường Tag là: Cm",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_10",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Trong đoạn chương trình dưới đây, CPU đang cố gắng đọc một byte từ thiết bị I/O. Phương\npháp lập trình 1/0 nào đang được sử dụng? D",
+      "options": [
+        "A. Overlapping I/O (I/O chồng lấn)",
+        "B. Interrupt (Ngắt)",
+        "C. DMA (truy cập bộ nhớ trực tiếp)",
+        "D. Polling (thăm dò)"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_11",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho đoạn mã RISC-V dưới đây:\nGiả sử rằng CPU RISC-V có hỗ trợ đầy đủ cho việc phát hiện nguy cơ dữ liệu (data hazard) và\ncác đường dẫn chuyển tiếp (forwarding paths). Nó cũng sử dụng dự đoán rẽ nhánh theo\nhướng luôn được rẽ nhánh (branch-taken branch prediction) đế giải quyết nguy cơ điêu khiến\n(control hazard). Tổng số chu kỳ xung nhịp (clock cycles) cần thiết để đoạn mã trên hoàn\nthành là bao nhiêu, bao gôm cả thời gian nạp đây pipeline (pipeline fill-up time)? C,",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_12",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Truy cập bộ nhớ trực tiếp (DMA)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Truy cập bộ nhớ trực tiếp (DMA)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Tại sao phương pháp DMA (Direct Memory Access) lại hiệu quả hơn khi truyền các khối dữ",
+      "options": [
+        "A. Vì nó cho phép CPU thực hiện lệnh truyền dữ liệu nhanh hơn.",
+        "B. Vì DMA sử dụng phần mềm thay vì phần cứng.",
+        "C. Vì dữ liệu được truyền trực tiếp giữa thiết bị và bộ nhớ mà không đi qua CPU.",
+        "D. Vì nó không cần sử dụng bộ nhớ chính (RAM)."
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_13",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Tùy chọn 1",
+      "options": [
+        "A. Tùy chọn 2",
+        "B. Tùy chọn 3"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_14",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Xét bộ xử lý đơn chu kỳ như hình vẽ. Khi thực hiện lệnh Ib t5, 8(s8) cho biết tín hiệu điều khiển\nBranch/MemRead/MemtoReg/ALUOp/MemWrite/ALUSrc/RegWrite nhận giá trị nào? (Viết đáp\nán với định dạng như 1/0/1/00/1/0/1)(",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_15",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Phép toán cộng, trừ, nhân, chia số nguyên",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Phép toán cộng, trừ, nhân, chia số nguyên",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Đoạn lệnh nào sau đây có xảy ra hiện tượng tràn số học (OVERFLOW)? M",
+      "options": [
+        "A. li x8, OxFFFFFFFF li x9, OxFFFFFFFF add x10, x8, x9",
+        "B. li x8, OxFFFFFFFF li x9, 0x80000000 add ×10, x8, x9",
+        "C. li x8, OxFFFFFFFF li x9, 0x80000000 sub x10, x8, x9",
+        "D. li x8, OxFFFFFFFF li x9, OxFFFFFFFF sub x10, x8, x9"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_16",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho đoạn mã C dưới đây:Mã này chạy trên một CPU có bộ nhớ đệm (cache) liên kết đầy đủ\n(fully associative). Kích thước cache là 16 KiB và kích thước khôi (block size) là 64 bytes.\nCâu hỏi: Tỷ lệ bỏ lỡ (miss rate) trung bình tổng thể khi CPU truy cập mảng A và B trong quá\ntrình thực thi đoạn mã trên là bao nhiêu? Gia sứ không có xung đột với các chương trình khác\ntrong thời gian này.\nLưu ý: Tỷ lệ bỏ lỡ tính theo đơn vị phần trăm. Ví dụ: nhập 10.5 nếu kết quả là 10.5%.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_17",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Đê bài: Cho một CPU có không gian địa chỉ bộ nhớ 32-bit và bộ nhớ đệm (cache) ánh xạ trực\ntiếp (direct-mapped) dung lượng 16 KiB với kích thước khối (block size) là 64 bytes.\nCâu hỏi: Tổng kích thước (tính bằng bit) của toàn bộ bộ nhớ đệm, bao gồm các trường: bit\nhợp lệ (valid bit), thẻ (tag) và dữ liệu (data) là bao nhiêu? D",
+      "options": [
+        "A. 256 x (1 + 19 + 32 × 16)",
+        "B. 256 × (1 + 18 + 32 × 8)",
+        "C. 256 × (1 + 20 + 32 × 16)",
+        "D. 256 X (1 + 18 + 32 x 16)"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_18",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Thứ tự nào sau đây phản ánh đúng sự phát triển về hiệu suất (từ thấp đến cao) đối với việc sử\ndụng CPU trong 1/O? (",
+      "options": [
+        "A. DMA -> Interrupt-driven -> Programmed I/O.",
+        "B. Interrupt-driven - > Programmed I/O -> DMA.",
+        "C. Programmed I/0 -> DMA - > Interrupt-driven.",
+        "D. Programmed I/O -> Interrupt-driven -> DMA."
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_19",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ ngoài (HDD, SSD, RAID)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ ngoài (HDD, SSD, RAID)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Trong thực tế hiện nay, những nhận định nào sau đây là đúng vê việc sử dụng HDD và SSD\ntrên các thiết bị? Da)",
+      "options": [
+        "A. Nes may to some the he mail hu ps, no series i dung so de gam nt glan chirai man chor. (loading screen).",
+        "B. Camera giám sát (CCTV) ghi hình 24/7 thường ưu tiên dùng SSD vì SSD có tuổi thọ ghi xóa dữ liệu cao hơn HDD khi hoạt động liên tục.",
+        "C. [KHÔNG ĐỌC RÕ]",
+        "D. VIDD văn được sử dụng phố biến trong các hệ thống Server lu tiừ (NAS) hoặc trung tâm dứ liệu nh u thế về dung lượng lớn và giá thành rẻ.",
+        "E. Các thiết bị di động nhỏ gọn như Smartphone và Tablet sử dụng chip nhớ có nguyên lý tương tự HDD"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_20",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Chỉ ra phương pháp ánh xạ mà mỗi Block của bộ nhớ chính được phép nạp vào duy nhất 1\nLine của bộ nhớ Cache? M,",
+      "options": [
+        "A. Ánh xạ trực tiếp",
+        "B. Ánh xạ liên tiếp toàn phần",
+        "C. Ánh xạ liên tiếp tập hợp",
+        "D. Cả ba phương pháp trên"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_21",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Trong phương pháp vào/ra bằng chương trình (Programmed I/O), CPU dành phần lớn thời\ngian để làm gì khi đợi thiết bị ngoại vi sẵn sàng? C",
+      "options": [
+        "A. Tự động chuyển sang chế độ nghỉ (Sleep mode).",
+        "B. Kiểm tra trạng thái thiết bị trong một vòng lặp (Polling).",
+        "C. Thực hiện các tiến trình khác của người dùng.",
+        "D. Giải phóng Bus hệ thống cho các thiết bị khác."
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_22",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Chỉ ra phương pháp ánh xạ mà mỗi Block của bộ nhớ chính được phép nạp vào Line bất kỳ\ncủa bộ nhớ Cache? D,",
+      "options": [
+        "A. Ánh xạ trực tiếp",
+        "B. Ánh xạ liên tiếp toàn phần",
+        "C. Ánh xạ liên tiếp tập hợp",
+        "D. Cả ba phương pháp trên"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_23",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 2. Hệ thống máy tính",
+      "topic": "Liên kết hệ thống và cấu trúc bus",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 2. Hệ thống máy tính",
+          "topic": "Liên kết hệ thống và cấu trúc bus",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Cho biết không gian địa chỉ bộ nhớ là 2GiB, hãy cho biết độ rộng bus địa chỉ tương ứng của\nmáy tính là bao nhiêu bit? C",
+      "options": [
+        "A. 31 bit",
+        "B. 30 bit",
+        "C. O 2 bit",
+        "D. 21 bit"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_24",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "[KHÔNG ĐỌC RÕ]",
+      "options": [
+        "A. O A",
+        "B. [KHÔNG ĐỌC RÕ]",
+        "C. [KHÔNG ĐỌC RÕ]",
+        "D. [KHÔNG ĐỌC RÕ]"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_25",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Trên máy tính dùng bộ xử lý có bus địa chỉ 32bit, bus dữ liệu 64bit, các thanh ghi bên trong\ncó độ dài 32bit. Giả sử có một mảng dữ liệu hai chiều B có kích thước 5 * 7 của các phần tử\n32bit. Mảng B được lưu trữ theo hàng trong bộ nhớ chính, cấp phát ban đâu từ địa chỉ\n0x000A5020. Đế trỏ vào phân tử B[i,jl của mảng (i=0, 1, ..., 4, j=0, 1, .., 6), yêu câu kết hợp sử\ndụng thanh ghi R1 để trỏ vào hàng thứ i của mảng B, thanh ghi R2 để trỏ tương đối vào\nphân tử thứ j trong hàng i tính từ đầu hàng. Cho biết địa chi của phần tử B[1, 4]? C)",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_26",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "add x1, x2, x3\nadd x2, x1, x4\nadd x1, x1, x2\nGiả sử một CPU RISC-V có đường ống (pipeline) 5 giai đoạn, có đơn vị phát hiện xung đột\n(hazard detection) nhưng không có đơn vị chuyển tiếp dữ liệu (forwarding unit). Trong trường\nhợp xảy ra xung đột dữ liệu (data hazard), đường ống sẽ bị tạm dừng (stalled). Chu kỳ xung\nnhịp của CPU là 250ps và thời gian thực thi của mỗi giai đoạn pipeline là một chu kỳ xung\nnhịp.\nCâu hỏi: Thời gian CPU tối thiểu để hoàn thành đoạn mã trên là bao nhiêu?\nL4)",
+      "options": [
+        "A. 7 × 250 ps",
+        "B. 10 × 250 ps",
+        "C. 9 × 250 ps",
+        "D. 8 × 250 ps",
+        "E. 11 × 250 ps"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_27",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Cho đoạn hợp ngữ RISC-V như dưới đây, biết rằng các biến a, b, c được gán tương ứng trong\ncác thanh ghi x18, x19, x20.\nslt x5, x20, x19\nbne\nX5, X0, L1\nadd\nx18,x18,x19\nj\nL2\nL1:\nadd x18, x18, x20\nL2:",
+      "options": [
+        "A. if (b > c) a = a + b; else a = a + c;",
+        "B. [KHÔNG ĐỌC RÕ]",
+        "C. if (b < c) a = a + b; else a = a + c;"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_28",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Cho một CPU với địa chỉ bộ nhớ 32-bit A[31..0] và bộ nhớ đệm (cache) ánh xạ trực tiếp (direct-\nmapped) dung lượng 16 KiB với kích thước khối (block size) là 32 bytes.\nKhi truy cập một từ (word) trong bộ nhớ, những bit địa chỉ nào sẽ được sử dụng để xác định\nkhối cache tương ứng (locate the corresponding cache block)? M,",
+      "options": [
+        "A. A[13.6]",
+        "B. A[14..6]",
+        "C. A[13..5]",
+        "D. A[14.5]"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_29",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "add x1, x2, x3\nadd x2, x1, x4\nadd x1, x1, x2\nĐoạn mã này được thực thi trên một CPU phân luồng (pipelined) 5 giai đoạn. CPU có bộ phát\nhiện xung đột (hazard detection) và chỉ hỗ trợ chuyển tiếp dữ liệu từ ALU sang ALU (ALU to\nALU forwarding). Chu kỳ xung nhịp là 250 ps. Thời gian CPU để hoàn thành đoạn mã trên là\nbao nhiêu?",
+      "options": [
+        "A. (3 + 4) × 250 ps",
+        "B. (3 + 4+2+2) × 250 ps",
+        "C. (3 + 4+2+1) × 250 ps",
+        "D. (3 + 4 + 1) × 250 ps"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_30",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho biết I-cache miss rate = 2%,\nD-cache miss rate = 4%,\nMiss penalty = 100 cycles,\nBase CPI(ideal cache) = 2,\nLoad and stores are 36% of instructions.\nActual CPI / Base CPI = ? M)\n2.72",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_31",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Hãy chỉ ra tên của thành phần máy tính thực hiện chức năng: \"Chứa các lệnh và dữ liệu của",
+      "options": [
+        "A. tập thanh ghi",
+        "B. bộ nhớ đệm nhanh cache",
+        "C. bộ nhớ chính",
+        "D. bộ nhớ ngoài"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_32",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho một CPU RISC-V có CPI cơ bản (base CPI) bằng 1. Bộ nhớ đệm của nó có thời gian phạt\nkhi bỏ lỡ (miss penalty) là 100 chu kỳ. Khi thực thi một chương trình, tỷ lệ bỏ lỡ lệnh\n(instruction miss rate) và tỷ lệ bỏ lỡ dữ liệu (data miss rate) lần lượt là 1% và 10%. Các lệnh\ntruy cập bộ nhớ chiếm 5% tổng số lệnh trong chương trình này. CPI hiệu dụng khi thực thi\nchương trình này là bao nhiêu?\" [.)",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_33",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho một CPU RISC-V với không gian địa chỉ bộ nhớ là 32 bit, và bộ nhớ đệm (cache) ánh xạ\ntrực tiếp (direct-mapped) có dung lượng 16 KiB với kích thước khối (block size) là 64 byte. Kich\nthước (tính bằng bit) của trường thẻ (tag field) trong mỗi khối cache là bao nhiêu? M",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_34",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả sử máy tính đánh địa chỉ cho từng byte. Không gian địa chỉ bộ nhớ chính = 4 GiB, dung\nlượng bộ nhớ Cache là 256KiB. Kích thước Line (Block) = 32 byte.\nXác định P = số bit trường Tag nếu dùng ánh xạ trực tiếp + số bit trường tag nếu dùng ánh xạ\nliên kết toàn phần + số bit trường tag nếu dùng ánh xạ liên kết tập hợp 4 đường C,",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_35",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Xét bộ xử lý đơn chu kỳ như hình vẽ. Khi thực hiện lệnh add s2, s4, s3 cho biết tín hiệu điều\nkhiển MemtoReg/Branch nhận giá trị nào? C",
+      "options": [
+        "A. 0/0",
+        "B. 0/1",
+        "C. 1/0",
+        "D. 1/1"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_36",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Cho 4 loại lệnh Iw, sw, beq, R-type. Hói khi thực hiện loại lệnh nào (giả sử dùng bộ xử lí đơn\nchu kì) không cần sử dụng tới thành phần bộ nhớ dữ liệu? C",
+      "options": [
+        "A. W",
+        "B. SW",
+        "C. beq",
+        "D. R-type"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_37",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Máy tính có bộ nhớ Cache 8 Mib được tổ chức theo ánh xạ tập hợp 16 Line với kích thước mỗi\nLine là 128 byte; bộ nhớ chính được đánh địa chỉ cho từng byte bằng 36 bit địa chỉ. Biểu thức\nP = số bit trường Set + 2 * số bit trường Tag là: D,",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_38",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho đoạn lệnh RISC-V sau (bên trái là địa chỉ của lệnh):\nHãy cho biết Nội dung thanh ghi PC và x1 ngay sau khi thực hiện lệnh jal X1, XYZ, Nội dung\nthanh ghi PC sau khi thực hiện lệnh jalr x0, O(x1). (ngăn cách bởi dấu / C",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_39",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "DMAC gồm những thành phần nào dưới đây? C,",
+      "options": [
+        "A. Logic điều khiển",
+        "B. Thanh ghi dữ liệu",
+        "C. Thanh ghi con trỏ lệnh",
+        "D. Thanh ghi địa chỉ",
+        "E. Bộ đếm dữ liệu"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_40",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Truy cập bộ nhớ trực tiếp (DMA)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Truy cập bộ nhớ trực tiếp (DMA)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Cách thực hiện DMA nào dưới đây là tối ưu và khó thực hiện hơn cả? C",
+      "options": [
+        "A. DMA truyền theo khối",
+        "B. DMA lấy chu kỳ",
+        "C. Ba phương pháp tương tự nhau",
+        "D. DMA trong suốt"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_41",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Bộ xử lý RISC-V có 5 công đoạn, hãy liệt kê lần lượt? (Chỉ dùng dấu / để phân cách) [",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_42",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Xét bộ xử lý đơn chu kỳ như hình vẽ. Khi thực hiện lệnh add s2, s4, s3 cho biết tín hiệu điều\nkhiển ALUSrc/RegWrite nhận giá trị nào? Chi",
+      "options": [
+        "A. 0/0",
+        "B. 0/1",
+        "C. 1/0",
+        "D. 1/1"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_43",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Bộ xử lý RISC-V thực hiện chương trình theo đường ống lệnh (pipeline) với 5 công đoạn. Giả\nthiết thời gian thực hiện 1 công đoạn là 0.2 ns. Cho đoạn chương trình gồm 20 lệnh và giả\nthiết không có hazard. Hãy cho biết thời gian bộ xử lý thực hiện đoạn chương trình đó? C",
+      "options": [
+        "A. 20 ns",
+        "B. 4.8 ns",
+        "C. 2.4 ns",
+        "D. 4 ns"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_44",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Kiến trúc nào dưới đây chưa tồn tại máy tính thực tế? C",
+      "options": [
+        "A. SISD",
+        "B. MISD",
+        "C. MIMD",
+        "D. SIMD"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_45",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ ngoài (HDD, SSD, RAID)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ ngoài (HDD, SSD, RAID)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Những đặc điểm nào sau đây là ưu điểm của SSD so với HDD? C*",
+      "options": [
+        "A. V Tốc độ truy xuất dữ liệu nhanh hơn và độ trế thấp hơn.",
+        "B. Giá thành trên mỗi đơn vị lưu trữ (GB) rẻ hơn.",
+        "C. ~ Không gây iếng n khi hoạt động.",
+        "D. V Khả năng chống sốc vật lý tốt hơn"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_46",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Cho một CPU với địa chỉ bộ nhớ 32 bit A[31..0]. Nó có bộ nhớ đệm (cache) thiết kế theo kiểu\ntập liên kết 4 đường (4-way set associative) với tổng kích thước dữ liệu cache là 16 KiB và kích\nthước khối (block size) là 64 bytes. Kích thước (tính bằng bit) của bộ nhớ đệm này là bao\nnhiêu? [",
+      "options": [
+        "A. 64 × 2 × (1+20+32×16)",
+        "B. 64 × 2× (1+20+32×8)",
+        "C. 64 × 4х x × x16)",
+        "D. 64 × 4 X (1 + 20 + 32 x 16)"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_47",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho đoạn code sau:\nori x4, zero, 4\naddi x5, zero, 5\nnop\nadd x6, x4, x5\nori x7, zero, O\nori x7, zero, O\nGiả sử bộ xử lý RISC-V theo kiểu đa xử lý 5-stage processor without forwarding or hazard\ndetection, sau khi kết thúc chương trình giá trị x6 là? (VD: 18) C,",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_48",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho nội dung các thanh ghi: t0 = 0x5A6B7C8D, t1 = 0x000FFF00. Hãy viết theo số Hexa nội\ndung các thanh ghi t2, t3 sau khi thực hiện đoạn lệnh hợp ngữ RISC-V dưới đây: (Dùng dấu /\nđể ngăn cách)\nхог х7, x5, хб\nxor ×28, х7, х6 (1)",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_49",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 1. Giới thiệu chung",
+      "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 1. Giới thiệu chung",
+          "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Bộ xử lý có tốc độ xung nhịp là 7.9 GHz. Cho biết chu kì xung nhịp tương ứng là bao nhiêu?",
+      "options": [
+        "A. 7.9 ns",
+        "B. 0.13 ps",
+        "C. 0.13 ms",
+        "D. 0.13 ns"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_50",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả thiết rằng máy tính có địa chỉ bộ nhớ chính là 32-bit và đánh địa chỉ cho từng byte\nnhớ. Bộ nhớ cache 128KiB tổ chức theo kiểu ánh xạ liên kết tập hợp 4-line. Cache có tất",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_51",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Xét bộ xử lý đơn chu kỳ như hình vẽ. Khi thực hiện lệnh beq s0, t5, L1 (biết L1 = 16, s0 = 0x1,\nt5 = 0x10) cho biết giá trị bit Zero (ở ALU) là bao nhiêu?",
+      "options": [
+        "A. [KHÔNG ĐỌC RÕ]",
+        "B. 1",
+        "C. Không thể xác định"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_52",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Xét bộ xử lý đơn chu kỳ như hình vẽ. Khi thực hiện lệnh add s2, s4, s3 cho biết thanh ghi đọc 1\nnhận giá trị nào?",
+      "options": [
+        "A. 10011",
+        "B. 10010",
+        "C. 01100",
+        "D. 10100"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_53",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Xét bộ xử lý đơn chu kỳ như hình vẽ. Khi thực hiện lệnh sw 50, - 8(s6) cho biết tín hiệu điều\nkhiển Branch/MemRead/MemtoReg/ALUOp/MemWrite/ALUSrc/RegWrite nhận giá trị nào?\n(Viết đáp án với định dạng như 1/0/1/00/1/0/1)",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_54",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "What is the value of s0 after executing the follow code\nxi.byte 27\nla to, x\nIbu so, O(to)",
+      "options": [
+        "A. 0x0000ffe5",
+        "B. Oxfffffffe5",
+        "C. 0x000000e5",
+        "D. 0x0000001b"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_55",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Phương pháp thay thế block trong cache nào là tối ưu nhất? C",
+      "options": [
+        "A. LRU",
+        "B. O LEU",
+        "C. Random",
+        "D. FIFO"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_56",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đơn chu kỳ (Datapath và Control Unit)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Xét bộ xử lý đơn chu kỳ như hình vẽ. Khi thực hiện lệnh Iw t5, 8(s8) cho biết giá trị đưa vào CU\n(Control Unit) là gi? C",
+      "options": [
+        "A. 00O",
+        "B. 010",
+        "C. 0000011",
+        "D. Iw"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_57",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Cho một máy tính có bus địa chỉ 32-bit và bus dữ liệu 32-bit. Bộ nhớ chính được đánh địa chỉ\ntheo byte và được thiết kế theo kiểu băng nhớ đan xen. Hãy cho biết byte nhớ có địa chi\n0x10011647 nằm trên băng nhớ nào? C,",
+      "options": [
+        "A. Băng 1",
+        "B. Băng 3",
+        "C. Báng 0",
+        "D. Băng 2"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_58",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho một CPU RISC-V có pipeline 5 tầng (5-stage pipelined CPU) KHÔNG có các đường dẫn\nchuyển tiếp (without forwarding paths). Do đó, các chu kỳ bong bóng (lệnh NOP) phải được\nCPU tự động thêm vào đế tránh nguy cơ dữ liệu (data hazard).\nĐoạn chương trình dưới đây thực thi trên CPU đó:\nTổng số chu kỳ xung nhịp (clock cycles) cần thiết để chương trình hoàn thành sau khi các chu\nkỳ bong bóng được thêm vào là bao nhiêu?",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_59",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 8. Các kiến trúc song song",
+      "topic": "Đa xử lý bộ nhớ dùng chung và bộ nhớ phân tán",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 8. Các kiến trúc song song",
+          "topic": "Đa xử lý bộ nhớ dùng chung và bộ nhớ phân tán",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Máy tính với 1 bộ xử lý đa lõi thuộc kiến trúc nào? Ch)",
+      "options": [
+        "A. SISD",
+        "B. SIMD",
+        "C. MIMD với bộ nhớ dùng chung",
+        "D. MIMD với bộ nhớ phân tán"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_60",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Phương pháp định địa chỉ nào được sử dụng mã hóa cho toán hạng hằng số của lệnh hợp\nngữ RISC-V sau:\naddi x18, x19, -5",
+      "options": [
+        "A. Định địa chỉ cơ sở",
+        "B. Định địa chỉ tương đối với PC",
+        "C. Định địa chỉ tức thì",
+        "D. Định địa chỉ thanh ghi"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_61",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho một vùng nhớ dữ liệu được tổ chức theo thứ tự Little Endian như bảng sau. Giả thiết nội\ndung thanh ghi cơ sở a6 chứa giá trị 0x10012000.\nHãy cho biết nội dung các thanh ghi t0 và t1 dưới dạng số Hexa (8 chữ số) sau khi thực hiện\nđoạn mã RISC-V sau: (Dùng dấu / để ngăn cách)\nIW x5, 8(×16)\n1b x6, 14(x16) (",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_62",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho đoạn mã RISC-V dưới đây:\nGiả sử rằng CPU RISC-V có hỗ trợ đầy đủ cho việc phát hiện nguy cơ dữ liệu (data hazard) và\ncác đường dân chuyến tiếp (forwarding paths). Nó cũng sử dụng dự đoán rẽ nhánh theo\nhướng luôn được rẽ nhánh (branch-taken branch prediction) để giải quyết nguy cơ điều\nkhiển (control hazard).Tổng số chu kỳ xung nhịp (clock cycles) cần thiết để đoạn mã trên\nhoàn thành là bao nhiêu, bao gồm cả thời gian nạp đầy pipeline (pipeline fill-up time)?",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_63",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lập trình mảng và chương trình con",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lập trình mảng và chương trình con",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Cho thân chương trình con hợp ngữ RISC-V gồm có 3 đoạn lệnh như dưới đây:\nHãy chỉ ra đoạn lệnh phù hợp để khôi phục lại nội dung x18 (s2), x19 (s3) và sp?\n44))\nTùy chọn 2",
+      "options": [
+        "A. Tùy chọn 1",
+        "B. Tùy chọn 3"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_64",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Bộ xử lý RISC-V thực hiện chương trình theo đường ống lệnh (pipeline) với 5 công đoạn. Giả\nthiết thời gian thực hiện 1 công đoạn là 0.2 ns. Cho đoạn chương trình gồm 15 lệnh và giả\nthiết không có hazard. Hãy cho biết thời gian bộ xử lý thực hiện đoạn chương trình đó? Ch",
+      "options": [
+        "A. 3 ns",
+        "B. 3.6 ns",
+        "C. 15ns",
+        "D. 3.8 ns"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_65",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho máy tính với bộ nhớ chính có dung lượng 4GB và bộ nhớ chính đánh địa chỉ theo từng\nbyte. Bộ nhớ cache có dung lượng 512KB được tổ chức theo kiểu ánh xạ liên kết tập hợp 8\nline/set. Cache có tất cả là 1024 Set từ SO đến S1023. Xác định byte nhớ có địa chỉ 0x10250A03\nđược ánh xạ vào Set nào của cache ? D",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_66",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho đoạn code sau:\nori x4, zero, 4\naddi x5, zero, 5\nadd x6, x4, x5\nori x7, zero, 0\nori x7, zero, O\nGiả sử bộ xử lý RISC-V theo kiểu đa xử lý 5-stage processor without forwarding or hazard\ndetection, sau khi kết thúc chương trình giá trị x6 là? (VD: 18) [,)",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_67",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Không gian địa chỉ bộ nhớ dùng chung dùng để đánh địa chỉ cho các đối tượng nào? [",
+      "options": [
+        "A. Các ngăn nhớ và các thiết bị ngoại vi",
+        "B. Các ngăn nhớ",
+        "C. Các ngăn nhớ và cổng vào-ra",
+        "D. Tất cả đáp án trên",
+        "E. các ngăn nhớ và mô-đun vào ra"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_68",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 1. Giới thiệu chung",
+      "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 1. Giới thiệu chung",
+          "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho đoạn code gồm 20 lệnh nop, giả sử bộ xử lý RISC-V theo kiểu đa xử lý 5-stage processor.\nSau khi chạy toàn bộ chương trình 1 lần, CPI bằng bao nhiêu ? (VD: 3.5) [,)",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_69",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Trên máy tính dùng bộ xử lý có bus địa chỉ 32bit, bus dữ liệu 64bit, các thanh ghi bên trong\ncó độ dài 32bit. Giả sử có một mảng dữ liệu hai chiều B có kích thước 5 * 7 của các phần\ntử 32bit. Mảng B được lưu trữ theo hàng trong bộ nhớ chính, cấp phát ban đầu từ địa\nchỉ 0x000A5020. Đế trỏ vào phần tử B[i,j] của mảng (i=0, 1, 2, 3, 4, j=0, 1, 2, 3, 4, 5, 6), yêu\ncầu kết hợp sử dụng thanh ghi R1 để trỏ vào hàng thứ i của mảng B, thanh ghi R2 để trỏ\ntương đối vào phần tử thứ j trong hàng i tính từ đầu hàng. Hỏi phần tử B[1, 5] năm trên các\nbăng nhớ nào của bộ nhớ vật lý? M",
+      "options": [
+        "A. 0, 1, 2, 3",
+        "B. 4, 5, 6, 7",
+        "C. 3, 4, 5, 6",
+        "D. 1, 2, 3, 4"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_70",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "",
+      "topic": "",
+      "question_type": "",
+      "classifications": [],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Hãy chỉ ra tên của thành phần trong máy tính thực hiện chức năng chứa địa chỉ của ngăn nhó\nđỉnh ngăn xếp? CI",
+      "options": [
+        "A. Programm Counter",
+        "B. Instruction Registic",
+        "C. Base Register",
+        "D. Stack Pointer"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_71",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Một hệ thống máy tính gồm có 4 MiB bộ nhớ cache, 8GiB bộ nhớ chính, 1TiB bộ nhớ thể rắn\nSSD. Hỏi bus địa chỉ của hệ thống này cần có độ rộng bus địa chỉ tối thiểu là bao nhiêu bit?",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_72",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "Phát biểu nào sau đây là đúng về các thanh ghi tạm thời (t0 - t6) và các thanh ghi lưu trữ (s0 -\ns11) trong RISC-V? D",
+      "options": [
+        "A. Giá trị của các thanh ghi lưu trữ luôn phải được lưu bởi bên được gọi (callee).",
+        "B. Giá trị của các thanh ghi tạm thời (temporary) luôn phải được lưu bởi bên gọi (caller)",
+        "C. Vrong mot só qu lot goi him, tharh ghi tam thai la cale-save\", on than ghi lud titla calle-saved.",
+        "D. Trong một số quy ước gọi hàm, thanh ghi tạm thời là \"callee-saved\", còn thanh ghi lưu trữ là \"caller-saved\"."
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_73",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "CPU with 1ns clock, hit time = 1 cycle, miss penalty = 20 cycles, I-cache miss rate = 5%\nAverage memory access time (AMAT) = ? ns (",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_74",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả thiết rằng máy tính có địa chỉ bộ nhớ chính là 32-bit và đánh địa chỉ cho từng byte\nnhớ. Bộ nhớ cache 128KiB tổ chức theo kiểu ánh xạ liên kết tập hợp 4-line. Cache có tất\ncả là 1024 Set từ SO đến S1023.\nXác định byte nhớ có địa chi 0x003D02AF được ánh xạ vào Set nào của cache ? (Ví dụ:",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_75",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Điều khiển vào-ra bằng chương trình và ngắt (PIC)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Điều khiển vào-ra bằng chương trình và ngắt (PIC)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "multiple",
+      "shared_context": "",
+      "content": "(Những) khăng định nào dưới đây đúng về PIC? CT,",
+      "options": [
+        "A. V Các đường vào yêu cầu ngắt của PIC có quy định mức ưu tiên",
+        "B. V PIC là viết tắt của Programmable Interrupt Controller",
+        "C. [KHÔNG ĐỌC RÕ]",
+        "D. Đây là 1 phương pháp nối ghép ngắt (cụ thể là hỏi vòng bằng phần cứng)"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_on_tap_20251_76",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Bộ xử lý RISC-V hoạt động theo kiểu đường ống (pipeline) với 5 công đoạn, có sử dụng kỹ\nthuật forwarding. Giả thiết thời gian thực hiện 1 công đoạn là 0.2 ns. Tổng thời gian thực\nhiện đoạn chương trình hợp ngữ sau đây là: ... ns (viết đáp án là 1 số thực, ví dụ: 2.0)\nThis content is created by the owner of the form. The data you submit will be sent to the form owner. Microsoft is not responsible for the\nprivacy or security practices of its customers, including those of this form owner. Never give out your password.\nMicrosoft Forms | Al-Powered surveys, quizzes and polls Create my own form\nPrivacy and cookies | Terms of use",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": true,
+      "subjectId": "ktmt",
+      "examId": "ktmt_on_tap_20251",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "",
+      "source_ref": "",
+      "confidence": "not_found_in_source",
+      "status": "pending"
+    }
+  ]
+}
