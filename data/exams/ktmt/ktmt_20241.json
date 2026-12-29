@@ -33,9 +33,9 @@
       "examId": "ktmt_20241",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- `lui s0, 0x11223`: nạp 20 bit cao `0x11223`, 12 bit thấp bằng 0 ⇒ `s0 = 0x11223000`.\n- `ori s0, s0, 0x4A8`: hằng số 12-bit `0x4A8` (bit 11 = 0) mở rộng dấu thành `0x000004A8`, thực hiện OR ⇒ `s0 = 0x11223000 | 0x000004A8 = 0x112234A8`.\n- `ori s1, s0, 0xFF`: hằng số 12-bit `0x0FF` mở rộng dấu thành `0x000000FF`; xét 12 bit thấp: `0x4A8 (0100 1010 1000₂) | 0x0FF (0000 1111 1111₂) = 0100 1111 1111₂ = 0x4FF`.\n- Chốt kết quả: `s1 = 0x112234FF`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 44, 46, 128)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -69,9 +69,9 @@
       "examId": "ktmt_20241",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Chuyển `0x012B2423` sang nhị phân 32-bit: `0000 0001 0010 1011 0010 0100 0010 0011₂`.\n- Tách trường theo kiểu S: `op[6:0] = 0100011₂` (35, nhóm Store), `funct3[14:12] = 010₂` (2 ⇒ lệnh `sw`), `rs1[19:15] = 10110₂` (22 ⇒ `s6`), `rs2[24:20] = 10010₂` (18 ⇒ `s2`), `imm = {imm[11:5], imm[4:0]} = {0000000₂, 01000₂} = 8`.\n- Lệnh hợp ngữ giải mã được là `sw s2, 8(s6)` (hay `sw x18, 8(x22)`).\n- Chưa thể chọn chữ cái đáp án vì A (`add t0, s4, s5`) và B (`lw t2, 4(s6)`) đều sai, còn phương án C và D bị `[KHÔNG ĐỌC RÕ]`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 111)",
+      "confidence": "low",
       "status": "pending"
     },
     {
@@ -104,10 +104,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- `i = 0xFFFFFFF4` là số nguyên có dấu 32-bit dạng mã bù hai (bit dấu bằng 1 nên là số âm).\n- Lấy bù một (đảo bit): `0x0000000B = 11₁₀`.\n- Lấy bù hai (cộng 1): `11 + 1 = 12₁₀`.\n- Vậy giá trị thập phân là `-12` (chọn D).",
+      "source_ref": "CA.RISCV.2025-CH4.pdf (slide 53, 54, 59)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -140,10 +140,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- `t0 = 6 = 0110₂`, `t1 = 12 = 1100₂`.\n- `and t2, t0, t1`: `0110₂ & 1100₂ = 0100₂ = 4`.\n- `or t3, t0, t1`: `0110₂ | 1100₂ = 1110₂ = 14`.\n- `xor t4, t0, t1`: `0110₂ ^ 1100₂ = 1010₂ = 10`.\n- Vậy `t2 = 4, t3 = 14, t4 = 10` (chọn A).",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 42, 46, 47)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -176,10 +176,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Trên RISC-V, vào-ra theo bản đồ bộ nhớ (MMIO) dùng `lw` để nhận dữ liệu từ cổng và `sw` để đưa dữ liệu ra cổng.\n- Đoạn mã trong đề bị lỗi OCR ở các mã lệnh (`lui`, `lw`, `sw`), nhưng vẫn đọc được các cặp thanh ghi và offset: `t0` gắn với `0x0C` (cổng P1 = `0xFFFF0000 + 0x0C`) rồi `0x18` (cổng P4 = `0xFFFF0000 + 0x18`); `t1` gắn với `0x10` (cổng P2) rồi `0x14` (cổng P3).\n- Để truyền dữ liệu qua thanh ghi trung gian `t0`, `t1`, lệnh đọc (`lw`) phải đứng trước lệnh ghi (`sw`): nhận từ P1 đưa ra P4 (`lw t0, 0x0C(s0)` → `sw t0, 0x18(s0)`), nhận từ P2 đưa ra P3 (`lw t1, 0x10(s0)` → `sw t1, 0x14(s0)`). Chọn B (độ tin cậy thấp do mã lệnh bị mờ/lỗi OCR).",
+      "source_ref": "CA.RISCV.2025-CH7.pdf (slide 15, 17)",
+      "confidence": "low",
       "status": "pending"
     },
     {
@@ -212,10 +212,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Bus dữ liệu rộng `m = 32-bit` (4 byte) và bộ nhớ đánh địa chỉ theo byte ⇒ tổ chức thành 4 băng nhớ đan xen (băng 0, 1, 2, 3), trong đó byte địa chỉ `A` nằm ở băng `A mod 4`.\n- Địa chỉ `0x10011647` có chữ số Hexa cuối là `7` (`0111₂`), suy ra `7 mod 4 = 3` (2 bit thấp là `11₂`).\n- Vậy byte nhớ này nằm trên băng 3 (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 24, 27)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -248,10 +248,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Sau lệnh `addi t0, x0, 0x1234` (theo quy ước đề bài nạp `0x00001234` vào `t0`; lưu ý chuẩn RV32I `addi` chỉ nhận hằng 12-bit có dấu), ta có `t0 = 0x00001234 = 0001 0010 0011 0100₂`.\n- Lệnh `srli t1, t0, 3` dịch phải logic `t0` đi 3 bit (chèn 0 vào bên trái):\n  `0001 0010 0011 0100₂ >> 3 = 0000 0010 0100 0110₂ = 0x00000246`.\n- Chọn D.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 30, 52, 53)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -274,7 +274,7 @@
       "examId": "ktmt_20241",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do đề bài bị thiếu dữ kiện thật: nội dung câu hỏi chỉ có câu dẫn \"Cho đoạn lệnh RISC- V như dưới đây, bên trái là địa chỉ của lệnh tương ứng:\", bị thiếu hoàn toàn đoạn mã hợp ngữ RISC-V, các địa chỉ lệnh tương ứng và yêu cầu cần tính/trả lời.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -309,10 +309,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Với `s0 = f`, `s1 = g`, `s2 = h`, `s3 = i`:\n- `slli t0, s1, 2` ⇒ `t0 = g << 2 = 4*g`.\n- `sub s3, s0, s2` ⇒ `i = f - h`.\n- `add s3, s3, t0` ⇒ `i = f - h + 4*g`.\n- `addi s3, s3, 5` ⇒ `i = f - h + 4*g + 5`.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 29, 30, 52, 53)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -338,7 +338,7 @@
       "examId": "ktmt_20241",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: nội dung câu hỏi bị [KHÔNG ĐỌC RÕ], phương án A bị lỗi OCR/cắt cụt ở phần địa chỉ và thiếu đoạn mã/yêu cầu cụ thể, phương án B bị [KHÔNG ĐỌC RÕ] và thiếu các phương án còn lại (C, D).",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -373,10 +373,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Theo nguyên lý phân cấp bộ nhớ, từ gần CPU ra ngoài (L1 → L2 → L3 → RAM → SSD), dung lượng phải tăng dần và tốc độ giảm dần.\n- Loại A (L3 16GB > RAM 2TB > SSD 1TB: vô lý), loại B (L2 256GB > L3 8MB và RAM 8GB: vô lý), loại C (L1 16MB > L2 256KB: vô lý).\n- Phương án D (Cache L1: 64KB, Cache L2: 256KB, Cache L3: 8MB, RAM: 8GB, SSD: 512GB) đúng thứ tự phân cấp và khớp với thông số máy tính PC trong bài giảng (chọn D).",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 9, 12)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -409,10 +409,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- `and s0, s1, s2`: ALU thực hiện phép AND.\n- `lw s1, 12(s2)`: ALU thực hiện phép cộng (`add`) để tính địa chỉ `s2 + 12`.\n- `slli t1, t2, 8`: thực hiện dịch trái logic.\n- `beq s1, s2, Label1`: ALU thực hiện phép trừ (`subtract`, `ALUOp = 01`, `ALU control = 0110`) hai toán hạng `s1` và `s2` để kiểm tra đầu ra `Zero` xem chúng có bằng nhau không (chọn D).",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 31, 36, 37)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -445,10 +445,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Đổi mã máy `0x02945063` sang nhị phân 32-bit: `0000 0010 1001 0100 0101 0000 0110 0011₂`.\n- Tách trường kiểu B:\n  + `bits[31:25]` (`imm[12,10:5]`): `0000001` ⇒ `imm[1] = 0`, `imm[10:5] = 000001`.\n  + `bits[11:7]` (`imm[4:1,11]`): `00000` ⇒ `imm[4:1] = 0000`, `imm[2] = 0`.\n- Ghép `{imm[12:1], 1'b0}`: `0 0 000001 0000 0₂ = 0x00000020` (bit dấu = 0 nên mở rộng dấu giữ nguyên `0x00000020`).\n- `BTA = PC + SignExt({imm12:1, 1'b0}) = 0x00404014 + 0x00000020 = 0x00404034` (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 113, 130, 131)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -477,9 +477,9 @@
       "examId": "ktmt_20241",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Ban đầu: `t0 = 0x8192A3B4`.\n- `srli t1, t0, 4`: dịch phải logic 4 bit (1 chữ số Hexa), chèn 0 vào bên trái ⇒ `t1 = 0x08192A3B`.\n- `slli t1, t1, 24`: dịch trái logic 24 bit (6 chữ số Hexa), chèn 0 vào bên phải ⇒ `t1 = 0x3B000000`.\n- `srli t1, t1, 8`: dịch phải logic 8 bit (2 chữ số Hexa), chèn 0 vào bên trái ⇒ `t1 = 0x003B0000`.\n- Chốt kết quả: `0x003B0000`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 46, 52, 53)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -708,10 +708,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Ánh xạ trực tiếp: mỗi Block chỉ được nạp vào 1 Line xác định (`L_{j mod m}`).\n- Ánh xạ liên kết tập hợp: mỗi Block được nạp vào một Line bất kỳ thuộc một Set xác định.\n- Ánh xạ liên kết toàn phần: mỗi Block của bộ nhớ chính có thể nạp vào bất kỳ Line nào của bộ nhớ cache (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 35, 39)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -744,10 +744,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Áp dụng công thức thời gian thực hiện của CPU: `t_CPU = (IC × CPI) / f₀`.\n- Với `IC = 6 × 10⁶` lệnh, `CPI = 2`, `f₀ = 5 GHz = 5 × 10⁹ Hz`:\n  `t_CPU = (6 × 10⁶ × 2) / (5 × 10⁹) = 12 × 10⁶ / (5 × 10⁹) = 2,4 × 10⁻³ s = 2,4 ms`.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH1.pdf (slide 28, 33)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -779,7 +779,7 @@
       "examId": "ktmt_20241",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài bị thiếu câu lệnh ngôn ngữ C cần chuyển đổi, phương án A bị lỗi OCR không đọc được mã RISC-V, phương án B bị [KHÔNG ĐỌC RÕ] và thiếu các phương án C, D.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -814,10 +814,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20241",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Chuyển `X = 0x40A00000` sang nhị phân 32-bit: `0 10000001 01000000000000000000000₂`.\n- Tách các trường theo chuẩn IEEE 754 32-bit:\n  + Bit dấu `S = 0` (số dương).\n  + Phần mũ dịch chuyển `e = 10000001₂ = 129₁₀` ⇒ `E = e - 127 = 129 - 127 = 2`.\n  + Phần lẻ định trị `m = 010...0₂` ⇒ `1.m = 1.01₂ = 1 + 2⁻² = 1,25`.\n- Giá trị thập phân: `X = (-1)⁰ × 1,25 × 2² = 5` (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH4.pdf (slide 95, 101)",
+      "confidence": "high",
       "status": "pending"
     }
   ]

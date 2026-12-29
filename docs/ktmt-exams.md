@@ -43,3 +43,17 @@
 78 câu, 1 câu còn cờ.
 
 `ktmt_p1_06` (tr. 3)
+
+## Tiến độ lời giải NotebookLM
+
+Lời giải do NotebookLM đề xuất để người duyệt đối chiếu. Tự luận giữ `answer: null` để người học tự chấm. Một số phản hồi chỉ ra dữ kiện còn thiếu, kể cả câu cần đối chiếu hình gốc.
+
+| Bộ đề | Câu đã có phản hồi | Tổng số | Trắc nghiệm còn thiếu đáp án |
+| --- | ---: | ---: | ---: |
+| `ktmt_20241` | 18 | 24 | 5 |
+| `ktmt_20242` | 22 | 38 | 14 |
+| `ktmt_20251` | 16 | 32 | 10 |
+| `ktmt_on_tap_20251` | 23 | 76 | 35 |
+| `ktmt_on_tap_20252` | 33 | 154 | 76 |
+| `ktmt_p1` | 34 | 78 | 42 |
+| `ktmt_p2` | 24 | 76 | 31 |

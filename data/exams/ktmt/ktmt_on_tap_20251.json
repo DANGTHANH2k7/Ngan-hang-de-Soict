@@ -33,7 +33,7 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "img_ktmt_on_tap_20251_01",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu tính tổng số chu kỳ xung nhịp dựa trên đoạn mã RISC-V đính kèm (\"[Xem đoạn mã đính kèm.]\"), nhưng hình ảnh/đoạn mã này không được cung cấp nên không xác định được số lượng lệnh, loại lệnh và các xung đột pipeline (hazards).",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -64,7 +64,7 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "img_ktmt_on_tap_20251_02",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu xác định giá trị PC sau khi thực hiện lệnh beq dựa trên chương trình assembly RISC-V đính kèm (\"[Xem đoạn mã đính kèm.]\"), nhưng hình ảnh/đoạn mã này không được cung cấp nên không biết vị trí lệnh beq, điều kiện rẽ nhánh cũng như địa chỉ nhãn đích.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -99,10 +99,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A,B,C,D",
+      "explanation": "- Trong kiến trúc tập lệnh RISC-V 32-bit, mọi định dạng lệnh mã máy (kiểu R, I, S, B, U, J) đều bắt buộc có trường opcode (`op`, 7 bit tại vị trí `[6:0]`) để CPU nhận biết kiểu lệnh và thao tác.\n- Cụ thể: `sw` thuộc kiểu S (`op = 0100011₂`), `ori` thuộc kiểu I (`op = 0010011₂`), `bge` thuộc kiểu B (`op = 1100011₂`), còn `j` là giả lệnh của `jal x0, label` thuộc kiểu J (`op = 1101111₂`) nên khi dịch sang mã máy vẫn yêu cầu trường opcode.\n- Chọn cả 4 phương án A, B, C, D.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 100, 111, 112); RISC-V Instruction Set Summary.pdf (Figure B.1, Table B.1)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -135,10 +135,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Tách các trường của lệnh 32-bit `0000000 00111 00000 000 11111 0110011`:\n  + `op[6:0] = 0110011₂` (51) ⇒ lệnh kiểu R (`add` với `funct3 = 000`, `funct7 = 0000000`).\n  + `rd[11:7] = 11111₂` (31) ⇒ thanh ghi `x31`, theo quy ước tên thanh ghi RISC-V là `t6`.\n  + `rs1[19:15] = 00000₂` (`x0`/`zero`), `rs2[24:20] = 00111₂` (`x7`/`t2`).\n- Lệnh tương ứng là `add t6, zero, t2`, nên toán hạng đích là thanh ghi `t6` (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 27, 100); CA.RISCV.2025-CH5.pdf (slide 18); RISC-V Instruction Set Summary.pdf (Table B.4)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -161,9 +161,9 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "- Trong trình mô phỏng Keyboard & Display MMIO (như trên RARS), việc nhấn phím `'A'` chỉ đưa mã ASCII `0x41` vào thanh ghi dữ liệu thu (Receiver Data) và bật bit sẵn sàng; bản thân phần cứng Display MMIO không tự động hiển thị nếu không có chương trình đọc từ Keyboard MMIO rồi ghi ra Transmitter Data của Display MMIO.\n- Nếu bài tập đang chạy chương trình echo (đọc phím nào in ra phím đó), ký tự được in ra là `A`. Tuy nhiên, đề bài không đính kèm đoạn mã chương trình nên không loại trừ trường hợp chương trình có biến đổi ký tự (ví dụ đổi chữ hoa sang thường hoặc dịch mã ASCII).",
       "source_ref": "",
-      "confidence": "not_found_in_source",
+      "confidence": "low",
       "status": "pending"
     },
     {
@@ -325,7 +325,7 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu xác định phương pháp lập trình I/O dựa trên \"đoạn chương trình dưới đây\", nhưng nội dung đoạn chương trình không được cung cấp (chỉ có ký tự thừa 'D' do lỗi OCR), nên không thể phân biệt giữa Polling, Interrupt hay DMA.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -356,7 +356,7 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu tính tổng số chu kỳ xung nhịp dựa trên \"đoạn mã RISC-V dưới đây\", nhưng đoạn mã RISC-V không được cung cấp nên không xác định được số lượng lệnh, các phụ thuộc dữ liệu (data hazard) và lệnh rẽ nhánh.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -391,10 +391,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Trong phương pháp DMA, bộ điều khiển DMAC thực hiện trao đổi dữ liệu trực tiếp giữa mô-đun vào-ra (thiết bị) và bộ nhớ chính hoàn toàn bằng phần cứng mà không đi qua CPU, giúp giảm tải cho CPU và đạt tốc độ cao khi truyền các khối dữ liệu lớn.\n- Loại A (CPU không trực tiếp thực hiện lệnh truyền từng từ dữ liệu trong DMA), loại B (DMA điều khiển bằng phần cứng DMAC, không phải phần mềm), loại D (DMA vẫn truyền dữ liệu vào/ra bộ nhớ chính RAM).\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH7.pdf (slide 44)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -420,7 +420,7 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: nội dung câu hỏi chỉ ghi \"Tùy chọn 1\" và các đáp án chỉ ghi \"Tùy chọn 2\", \"Tùy chọn 3\" (lỗi trích xuất/thiếu nội dung đề và các phương án thực tế).",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -451,9 +451,9 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Lệnh `lb t5, 8(s8)` (bị OCR thành `Ib t5, 8(s8)`) thuộc nhóm lệnh nạp từ bộ nhớ (Load, cùng cơ chế điều khiển với `lw` trên bộ xử lý đơn chu kỳ RISC-V).\n- Giá trị từng tín hiệu điều khiển theo đúng thứ tự yêu cầu:\n  + `Branch = 0` (không phải lệnh rẽ nhánh, cập nhật `PC = PC + 4`).\n  + `MemRead = 1` (đọc dữ liệu từ bộ nhớ dữ liệu).\n  + `MemtoReg = 1` (chọn dữ liệu đọc từ bộ nhớ đưa về ghi vào thanh ghi đích).\n  + `ALUOp = 00` (ALU thực hiện phép cộng tính địa chỉ `s8 + 8`).\n  + `MemWrite = 0` (không ghi ra bộ nhớ dữ liệu).\n  + `ALUSrc = 1` (toán hạng thứ hai của ALU lấy từ hằng số `imm` đã mở rộng dấu).\n  + `RegWrite = 1` (cho phép ghi kết quả vào thanh ghi đích `t5`).\n- Chốt kết quả: `0/1/1/00/0/1/1`.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 28, 37, 41, 43)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -626,10 +626,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A,C,D",
+      "explanation": "- A đúng: SSD dùng bộ nhớ bán dẫn flash có tốc độ truy nhập rất nhanh (vài chục µs so với 5–20 ms của HDD), giúp máy chơi game thế hệ mới tải màn chơi nhanh hơn.\n- B sai: SSD có giới hạn số chu kỳ ghi/xóa (P/E) và giá thành trên mỗi GiB đắt hơn nhiều so với HDD, nên hệ thống CCTV ghi hình 24/7 thường ưu tiên HDD chuyên dụng.\n- C đúng: SSD tốc độ nhanh, ít bị lỗi cơ học nên được ưu tiên làm ổ cài hệ điều hành trên Laptop và PC.\n- D đúng: HDD có ưu thế dung lượng lớn và giá thành rẻ nên vẫn dùng phổ biến cho lưu trữ dung lượng lớn trên Server/NAS.\n- E sai: Smartphone và Tablet sử dụng bộ nhớ Flash (tương tự SSD), không phải đĩa từ như HDD.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 10, 13, 18, 53, 55, 56)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -662,10 +662,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Trong ánh xạ trực tiếp (Direct mapping), mỗi Block B_j của bộ nhớ chính chỉ được phép nạp vào duy nhất một Line xác định của Cache là L_{j mod m} (với m là số Line của Cache).\n- Ánh xạ liên kết toàn phần (trong đề ghi nhầm là \"liên tiếp toàn phần\") cho phép nạp vào Line bất kỳ; ánh xạ liên kết tập hợp cho phép nạp vào Line bất kỳ trong một Set xác định.\n- Chọn A.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 35)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -698,10 +698,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Trong phương pháp vào-ra bằng chương trình (Programmed I/O), sau khi phát lệnh vào/ra, CPU liên tục đọc và kiểm tra thanh ghi trạng thái của mô-đun vào-ra trong một vòng lặp (cơ chế thăm dò - Polling) cho đến khi thiết bị sẵn sàng.\n- Trong thời gian chờ này, CPU không chuyển sang tiến trình khác hay chế độ nghỉ như phương pháp ngắt.\n- Chọn B.",
+      "source_ref": "CA.RISCV.2025-CH7.pdf (slide 20)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -734,10 +734,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Trong ánh xạ liên kết toàn phần (trong đề ghi nhầm là \"liên tiếp toàn phần\"), mỗi Block của bộ nhớ chính có thể được nạp vào bất kỳ Line nào của Cache.\n- Ánh xạ trực tiếp chỉ nạp vào 1 Line cố định; ánh xạ liên kết tập hợp chỉ nạp vào các Line thuộc 1 Set cố định.\n- Chọn B.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 39)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -770,10 +770,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Với bộ nhớ đánh địa chỉ theo byte, bus địa chỉ rộng `N` bit đánh địa chỉ tối đa `2^N` byte.\n- Không gian địa chỉ bộ nhớ là `2 GiB = 2 × 2^30 bytes = 2^31 bytes`.\n- Suy ra độ rộng bus địa chỉ tương ứng là `N = 31` bit (chọn A).",
+      "source_ref": "CA.RISCV.2025-CH2.pdf (slide 33)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -801,7 +801,7 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: nội dung câu hỏi bị [KHÔNG ĐỌC RÕ], các phương án B, C, D bị [KHÔNG ĐỌC RÕ] và phương án A chỉ còn mảnh ký tự lỗi OCR (\"O A\").",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -832,9 +832,9 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Mảng 2 chiều `B` kích thước `5 × 7` (5 hàng, 7 cột) gồm các phần tử 32-bit (4 byte/phần tử), lưu trữ theo hàng từ địa chỉ cơ sở `0x000A5020`.\n- Kích thước mỗi hàng: `7 × 4 = 28` byte (`0x1C`).\n- Với phần tử `B[1, 2]` (`i = 1`, `j = 4`):\n  + Địa chỉ đầu hàng `i = 1` (thanh ghi `R1`): `0x000A5020 + 1 × 28 = 0x000A5020 + 0x1C = 0x000A503C`.\n  + Độ dời của phần tử `j = 4` trong hàng (thanh ghi `R2`): `4 × 4 = 16` byte (`0x10`).\n  + Địa chỉ của `B[1, 2]`: `0x000A503C + 0x10 = 0x000A504C` (tương đương `0x000A5020 + 11 × 4 = 0x000A504C`).\n- Chốt kết quả: `0x000A504C`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 31, 33)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -868,10 +868,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "E",
+      "explanation": "- Trên pipeline 5 tầng không có forwarding (ghi thanh ghi ở nửa đầu chu kỳ WB, đọc ở nửa sau chu kỳ ID), mỗi phụ thuộc dữ liệu kề nhau cần chèn 2 chu kỳ stall:\n  + Lệnh 1 (`add x1, x2, x3`): IF(1) → ID(2) → EX(3) → MEM(4) → WB(5).\n  + Lệnh 2 (`add x2, x1, x4`): phụ thuộc `x1` của Lệnh 1, phải đợi đến chu kỳ 5 mới vào ID ⇒ IF(2) → stall(3,4) → ID(5) → EX(6) → MEM(7) → WB(8).\n  + Lệnh 3 (`add x1, x1, x2`): phụ thuộc `x2` của Lệnh 2, phải đợi đến chu kỳ 8 mới vào ID ⇒ ID(8) → EX(9) → MEM(10) → WB(11).\n- Tổng số chu kỳ tối thiểu là `11`, thời gian CPU = `11 × 250 ps` (chọn E).",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 56, 59, 60)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1042,10 +1042,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Bộ nhớ chính (Main Memory) có chức năng chứa các lệnh của chương trình đang thực hiện và các dữ liệu đang được sử dụng.\n- Tập thanh ghi chỉ lưu tạm các toán hạng/địa chỉ trong CPU; Cache là bộ nhớ đệm tốc độ cao; bộ nhớ ngoài lưu trữ lâu dài.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH2.pdf (slide 5); CA.RISCV.2025-CH6.pdf (slide 23)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1074,9 +1074,9 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "- CPI cơ bản: `CPI_base = 1`.\n- Số chu kỳ phạt trung bình do bỏ lỡ lệnh (mọi lệnh đều phải nạp lệnh): `1% × 100 = 0.01 × 100 = 1` chu kỳ/lệnh.\n- Số chu kỳ phạt trung bình do bỏ lỡ dữ liệu (chỉ 5% lệnh truy cập bộ nhớ dữ liệu): `5% × 10% × 100 = 0.05 × 0.10 × 100 = 0.5` chu kỳ/lệnh.\n- CPI hiệu dụng: `CPI_eff = 1 + 1 + 0.5 = 2.5`.\n- Chốt kết quả: `2.5`.",
       "source_ref": "",
-      "confidence": "not_found_in_source",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1105,9 +1105,9 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Không gian địa chỉ bộ nhớ: `N = 32` bit.\n- Kích thước khối (block size): `64 byte = 2⁶ byte` ⇒ số bit trường Word: `W = 6` bit.\n- Dung lượng cache: `16 KiB = 2¹⁴ byte` ⇒ số Line trong cache: `2¹⁴ / 2⁶ = 2⁸` Line ⇒ số bit trường Line: `L = 8` bit.\n- Kích thước trường thẻ (Tag): `T = N - (L + W) = 32 - (8 + 6) = 18` bit.\n- Chốt kết quả: `18` bit.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 37)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1136,9 +1136,9 @@
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Không gian địa chỉ bộ nhớ chính = `4 GiB = 2³² byte` ⇒ `N = 32` bit.\n- Kích thước Line (Block) = `32 byte = 2⁵ byte` ⇒ số bit trường Word: `W = 5` bit.\n- Dung lượng Cache = `256 KiB = 2¹⁸ byte` ⇒ tổng số Line trong cache: `2¹⁸ / 2⁵ = 2¹³` Line.\n  + Ánh xạ trực tiếp: `L = 13` bit ⇒ `T_direct = 32 - (13 + 5) = 14` bit.\n  + Ánh xạ liên kết toàn phần: `T_fully = N - W = 32 - 5 = 27` bit.\n  + Ánh xạ liên kết tập hợp 4 đường (`4 = 2²` Line/Set): số Set = `2¹³ / 2² = 2¹¹` Set ⇒ `S = 11` bit ⇒ `T_4way = 32 - (11 + 5) = 16` bit.\n- Tổng `P = 14 + 27 + 16 = 57`.\n- Chốt kết quả: `57`.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 37, 39, 49)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1171,10 +1171,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20251",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Lệnh `add s2, s4, s3` là lệnh số học kiểu R (`op = 0110011`) trên bộ xử lý đơn chu kỳ RISC-V.\n- Kết quả tính từ ALU được ghi trực tiếp về thanh ghi đích (`MemtoReg = 0`), không phải lệnh rẽ nhánh (`Branch = 0`).\n- Vậy `MemtoReg/Branch = 0/0` (chọn A).",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 41, 42)",
+      "confidence": "high",
       "status": "pending"
     },
     {

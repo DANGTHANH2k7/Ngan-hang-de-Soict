@@ -242,10 +242,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Thanh ghi 32-bit chứa số nguyên có dấu biểu diễn trong dải `[-2³¹, 2³¹ - 1]` = `[0x80000000, 0x7FFFFFFF]`.\n- Với `s0 = 1024 = 0x00000400 > 0`, phép cộng `add s2, s0, s1` chỉ bị tràn (tràn dương) khi `s1 > 0` và `s0 + s1 > 0x7FFFFFFF`.\n- Suy ra `s1 > 0x7FFFFFFF - 0x00000400 = 0x7FFFFBFF`, tức `0x7FFFFC00 ≤ s1 ≤ 0x7FFFFFFF` (nếu `s1 < 0`, tức `0x80000000` đến `0xFFFFFFFF`, thì hai số trái dấu cộng nhau không bao giờ tràn).\n- Chọn B.",
+      "source_ref": "CA.RISCV.2025-CH4.pdf (slide 59, 74)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -279,10 +279,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Chuyển `0x012B2423` sang nhị phân 32-bit: `0000 0001 0010 1011 0010 0100 0010 0011₂`.\n- Tách trường theo định dạng kiểu S: `op[6:0] = 0100011₂` (35, nhóm Store) và `funct3[14:12] = 010₂` (2 ⇒ lệnh `sw`).\n- Lệnh đầy đủ là `sw s2, 8(s6)`, tương ứng với lệnh `sw` (chọn A).",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 111)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -315,10 +315,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Trong vào-ra theo bản đồ bộ nhớ (Memory-Mapped I/O - MMIO), các cổng vào-ra được gán địa chỉ chung trong không gian địa chỉ bộ nhớ; CPU coi cổng vào-ra như ngăn nhớ và trao đổi dữ liệu bằng các lệnh truy cập bộ nhớ (`load`/`store`).\n- Loại A (mô tả PMIO dùng lệnh IN/OUT), loại B (sai bản chất chung không gian/bus), loại D (mô tả DMA).\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH7.pdf (slide 14, 15)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -351,10 +351,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Tính CPI trung bình: `CPI_TB = 0.40 × 1 + 0.35 × 3 + 0.25 × 5 = 0.40 + 1.05 + 1.25 = 2.70`.\n- Tổng số lệnh `IC = 2 × 10⁹`, tần số xung nhịp `f₀ = 4 GHz = 4 × 10⁹ Hz`.\n- Thời gian thực thi: `t_CPU = (IC × CPI_TB) / f₀ = (2 × 10⁹ × 2.70) / (4 × 10⁹) = 5.4 / 4 = 1.35` giây.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH1.pdf (slide 28, 32, 33)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -414,9 +414,9 @@
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Áp dụng công thức `t_CPU = (IC × CPI) / f₀`:\n  + Thời gian thực thi trên P1: `t₁ = (5.0 × 10⁹ × 0.9) / (4 × 10⁹) = 4.5 / 4 = 1.125 s`.\n  + Thời gian thực thi trên P2: `t₂ = (1.0 × 10⁹ × 0.75) / (3 × 10⁹) = 0.75 / 3 = 0.25 s`.\n- Tỉ lệ hiệu năng: `t₁ / t₂ = 1.125 / 0.25 = 4.5`.\n- Chốt kết quả: P2 nhanh hơn P1 `4.5` lần.",
+      "source_ref": "CA.RISCV.2025-CH1.pdf (slide 28, 33)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -449,10 +449,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Theo chức năng các bus hệ thống, Bus dữ liệu (Data Bus) chịu trách nhiệm vận chuyển lệnh từ bộ nhớ đến CPU và vận chuyển dữ liệu giữa các thành phần của máy tính với nhau.\n- Chọn B.",
+      "source_ref": "CA.RISCV.2025-CH2.pdf (slide 34)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -516,10 +516,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Trong phương pháp vào-ra bằng chương trình (Programmed I/O), CPU trực tiếp thực hiện các lệnh trong chương trình để kiểm tra trạng thái mô-đun vào-ra và điều khiển việc truyền dữ liệu (không dùng ngắt hay bộ điều khiển DMAC).\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH7.pdf (slide 19, 20)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -588,10 +588,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Bộ cộng bán phần 1-bit (Half-adder) cộng 2 bit đầu vào A, B để tạo ra bit tổng S và bit nhớ ra Cout.\n- Biểu thức logic: S = A ⊕ B (phép XOR) và Cout = A · B (phép AND).\n- Chọn A.",
+      "source_ref": "CA.RISCV.2025-CH4.pdf (slide 36, 37)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -624,10 +624,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Theo thứ tự lưu trữ byte trong bộ nhớ chính:\n  + Intel x86 và RISC-V dùng little-endian (loại A, D).\n  + SunSPARC và Motorola 680x0 dùng big-endian (loại B).\n  + ARM hỗ trợ little-endian hoặc big-endian tùy phiên bản.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 16)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -725,10 +725,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Áp dụng công thức tính MIPS: `MIPS = f₀ / (CPI × 10⁶)`.\n- Với `f₀ = 3 GHz = 3 × 10⁹ Hz` và `CPI = 1.5`:\n  `MIPS = (3 × 10⁹) / (1.5 × 10⁶) = 2000 MIPS`.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH1.pdf (slide 34, 35)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -757,9 +757,9 @@
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Lệnh `sw s11, -16(s4)` thuộc kiểu S (`imm[11:5] | rs2 | rs1 | funct3 | imm[4:0] | op`):\n  + `op = 0100011₂` (35), `funct3 = 010₂` (2).\n  + `rs2 = s11 = x27 = 11011₂`, `rs1 = s4 = x20 = 10100₂`.\n  + `imm = -16` biểu diễn mã bù hai 12-bit: `16 = 0000 0001 0000₂` ⇒ `-16 = 1111 1111 0000₂` ⇒ `imm[11:5] = 1111111`, `imm[4:0] = 10000`.\n- Ghép 32 bit: `1111 1111 1011 1010 0010 1000 0010 0011₂`.\n- Chốt kết quả: `0xFFBA2823`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 27, 111)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -895,10 +895,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Bus địa chỉ (Address Bus) có chức năng vận chuyển địa chỉ từ CPU (hoặc bộ điều khiển DMA khi được nhượng quyền bus) đến các mô-đun nhớ hoặc cổng vào-ra để xác định vị trí cần truy cập, nên là bus một chiều (unidirectional).\n- Chọn A.",
+      "source_ref": "CA.RISCV.2025-CH2.pdf (slide 32, 33, 38)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -931,10 +931,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- `lw s1, 12(s2)`: ALU thực hiện phép cộng (`add`) để tính địa chỉ `s2 + 12`.\n- `slli t1, t2, 8`: thực hiện dịch trái logic.\n- `and s0, s1, s2`: ALU thực hiện phép AND.\n- `beq s1, s2, Label1`: ALU thực hiện phép trừ (`subtract`, `ALUOp = 01`, `ALU control = 0110`) giữa `s1` và `s2` để kiểm tra cờ `Zero` xem hai thanh ghi có bằng nhau không.\n- Chọn D.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 31, 36, 37)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1236,10 +1236,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Lệnh `beq rs1, rs2, offset` (branch if equal) kiểm tra điều kiện `rs1 == rs2`; nếu đúng thì cập nhật `PC` đến địa chỉ đích rẽ nhánh, nếu sai thì thực hiện tuần tự `PC + 4`.\n- Đây là lệnh rẽ nhánh có điều kiện, đại diện cho hoạt động điều khiển luồng thực thi (Control Flow Operation) của máy tính (chọn A).",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 8, 57, 58); CA.RISCV.2025-CH5.pdf (slide 29)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1272,10 +1272,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Theo đặc tả hoạt động của con trỏ ngăn xếp SP (Stack Pointer):\n  + A sai: khi cất thêm thông tin vào ngăn xếp, nội dung của SP được **giảm** (không phải tăng).\n  + B sai: SP là thanh ghi chứa địa chỉ của ngăn nhớ **đỉnh** ngăn xếp (không phải đáy ngăn xếp; chỉ khi ngăn xếp rỗng thì SP mới trỏ vào đáy).\n  + C sai: SP là một thanh ghi trong CPU, không nằm ở bộ nhớ chính.\n- Do cả A, B, C đều sai nên chọn D.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 15)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -2733,10 +2733,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Tần số xung nhịp f₀ = 7.9 GHz = 7.9 × 10⁹ Hz.\n- Chu kỳ xung nhịp T₀ = 1 / f₀ = 1 / (7.9 × 10⁹) ≈ 0.1266 × 10⁻⁹ s ≈ 0.13 ns.\n- Chọn B.",
+      "source_ref": "CA.RISCV.2025-CH1.pdf (slide 25, 28)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -2799,10 +2799,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Theo định nghĩa các phương pháp ánh xạ Cache: ánh xạ trực tiếp (Direct mapping) quy định mỗi Block của bộ nhớ chính chỉ được nạp vào duy nhất một Line xác định của Cache (L_{j mod m}).\n- Ánh xạ liên kết toàn phần cho phép nạp vào bất kỳ Line nào; ánh xạ liên kết tập hợp cho phép nạp vào bất kỳ Line nào trong một Set.\n- Chọn A.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 35)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3035,10 +3035,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Với DMA (Direct Memory Access), bộ điều khiển DMAC thực hiện trao đổi dữ liệu trực tiếp giữa mô-đun vào-ra và bộ nhớ chính hoàn toàn bằng phần cứng mà không cần đi qua CPU.\n- Nhờ CPU không phải tham gia vận chuyển từng từ dữ liệu, tốc độ truyền nhanh và phù hợp với các khối dữ liệu kích thước lớn.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH7.pdf (slide 44); CA.RISCV.2025-CH2.pdf (slide 26)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3071,10 +3071,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Theo quy ước đánh địa chỉ theo byte, bus địa chỉ rộng N bit quản lý tối đa 2^N byte nhớ.\n- Không gian địa chỉ 2 GiB = 2 × 2^30 bytes = 2^31 bytes.\n- Suy ra độ rộng bus địa chỉ N = 31 bit (chọn A).",
+      "source_ref": "CA.RISCV.2025-CH2.pdf (slide 33)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3138,10 +3138,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Theo phân loại của Michael Flynn (1966), kiến trúc MISD (Multiple Instruction Stream, Single Data Stream - nhiều luồng lệnh cùng xử lý trên một luồng dữ liệu) hiện chưa tồn tại máy tính thực tế.\n- Các kiến trúc SISD, SIMD và MIMD đều đã được hiện thực hóa rộng rãi.\n- Chọn D.",
+      "source_ref": "CA.RISCV.2025-CH8.pdf (slide 5, 9)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3170,9 +3170,9 @@
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Theo dõi các lệnh trên pipeline 5 tầng (IF - ID - EX - MEM - WB) không có forwarding và không có hazard detection (không tự động chèn stall):\n  + Lệnh 1 (`ori x4, zero, 4`): IF(1) → ID(2) → EX(3) → MEM(4) → WB(5) (ghi `x4 = 4` ở chu kỳ 5).\n  + Lệnh 2 (`addi x5, zero, 5`): IF(2) → ID(3) → EX(4) → MEM(5) → WB(6) (ghi `x5 = 5` ở chu kỳ 6).\n  + Lệnh 3 (`add x6, x4, x5`): IF(3) → ID(4) → EX(5) → MEM(6) → WB(7).\n- Tại chu kỳ 4, lệnh 3 ở tầng ID đọc `x4` và `x5` trước khi lệnh 1 (WB ở chu kỳ 5) và lệnh 2 (WB ở chu kỳ 6) kịp ghi kết quả, nên lệnh 3 đọc giá trị cũ trước đó của `x4` và `x5`.\n- Chốt kết quả: Với giả thiết chuẩn các thanh ghi được khởi tạo bằng 0 trước khi chạy, `x6 = 0 + 0 = 0` (nếu đề quy ước giá trị ban đầu khác 0 thì `x6 = x4_ban_đầu + x5_ban_đầu`).",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 59, 60)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3201,9 +3201,9 @@
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Trên pipeline 5 tầng (IF - ID - EX - MEM - WB) không có forwarding và không có hazard detection, theo quy ước ghi thanh ghi ở nửa đầu chu kỳ WB và đọc ở nửa sau chu kỳ ID:\n  + `ori x4, zero, 4`: IF(1) → ID(2) → EX(3) → MEM(4) → WB(5) (ghi `x4 = 4` ở chu kỳ 5).\n  + `addi x5, zero, 5`: IF(2) → ID(3) → EX(4) → MEM(5) → WB(6) (ghi `x5 = 5` ở chu kỳ 6).\n  + `nop`: IF(3) → ID(4) → EX(5) → MEM(6) → WB(7).\n  + `add x6, x4, x5`: IF(4) → ID(5) → EX(6) → MEM(7) → WB(8).\n- Tại chu kỳ 5, lệnh `add` ở tầng ID đọc được `x4 = 4` (do `ori` ghi ở nửa đầu chu kỳ 5), nhưng `addi` mới đang ở tầng MEM nên `add` đọc giá trị cũ của `x5` (mặc định `0` nếu các thanh ghi khởi tạo bằng 0).\n- Chốt kết quả: `4` (nếu `x5` có giá trị khởi tạo khác 0 trước chương trình thì `x6 = 4 + x5_ban_đầu`).",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 59, 60)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3236,10 +3236,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Tách trường lệnh kiểu R `0000000 00111 00000 000 11111 0110011`:\n  + `op[6:0] = 0110011₂` (kiểu R), `rd[11:7] = 11111₂ = 31₁₀`.\n- Thanh ghi `x31` trong quy ước đặt tên RISC-V là thanh ghi `t6`.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 18); RISC-V Instruction Set Summary.pdf (Table B.4)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3273,10 +3273,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Không có forwarding, tập thanh ghi ghi ở nửa đầu chu kỳ WB và đọc ở nửa sau chu kỳ ID nên mỗi phụ thuộc dữ liệu kề nhau cần chèn 2 chu kỳ stall:\n  + Lệnh 1 (`add x1, x2, x3`): IF(1) → ID(2) → EX(3) → MEM(4) → WB(5).\n  + Lệnh 2 (`add x2, x1, x4`): phụ thuộc `x1`, phải đợi đến chu kỳ 5 mới vào ID ⇒ IF(2) → stall(3,4) → ID(5) → EX(6) → MEM(7) → WB(8).\n  + Lệnh 3 (`add x1, x1, x2`): phụ thuộc `x2` của Lệnh 2, phải đợi đến chu kỳ 8 mới vào ID ⇒ ID(8) → EX(9) → MEM(10) → WB(11).\n- Tổng số chu kỳ tối thiểu là `11`, thời gian CPU = `11 × 250 ps` (chọn C).",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 56, 59, 60)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3309,10 +3309,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C,D",
+      "explanation": "- `lw` đọc bộ nhớ dữ liệu (`MemRead = 1`), `sw` ghi bộ nhớ dữ liệu (`MemWrite = 1`).\n- `beq` chỉ dùng ALU (trừ để so sánh) và bộ cộng tính địa chỉ rẽ nhánh; lệnh kiểu `R-type` chỉ dùng tập thanh ghi và ALU. Cả hai đều có `MemRead = 0`, `MemWrite = 0` nên không sử dụng bộ nhớ dữ liệu.\n- Chọn C,D.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 10, 42)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3341,9 +3341,9 @@
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Độ dài địa chỉ bộ nhớ chính: `N = 36` bit.\n- Kích thước mỗi Line = `64 byte = 2⁶ byte` ⇒ số bit trường Word: `W = 6` bit.\n- Dung lượng Cache = `8 MiB = 2²³ byte` ⇒ tổng số Line = `2²³ / 2⁶ = 2¹⁷` Line.\n- Ánh xạ tập hợp 16 Line (`16 = 2⁴` Line/Set) ⇒ số Set = `2¹⁷ / 2⁴ = 2¹³` Set ⇒ số bit trường Set: `S = 13` bit.\n- Số bit trường Tag: `T = N - (S + W) = 36 - (13 + 6) = 17` bit.\n- Biểu thức `P = S + 2 × T = 13 + 2 × 17 = 47`.\n- Chốt kết quả: `47`.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 49)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3376,10 +3376,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Programmed I/O: CPU phải trực tiếp thực hiện lệnh và liên tục kiểm tra trạng thái (polling) nên hiệu suất sử dụng CPU thấp nhất.\n- Interrupt-driven I/O: CPU làm việc khác trong lúc chờ và chỉ phục vụ khi có ngắt, nhưng vẫn phải trực tiếp chuyển từng từ dữ liệu.\n- DMA: DMAC truyền trực tiếp khối dữ liệu giữa thiết bị vào-ra và bộ nhớ chính không qua CPU, giải phóng CPU tối đa.\n- Thứ tự hiệu suất sử dụng CPU từ thấp đến cao: `Programmed I/O -> Interrupt-driven -> DMA` (chọn D).",
+      "source_ref": "CA.RISCV.2025-CH7.pdf (slide 19, 20, 44)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3408,9 +3408,9 @@
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Bus địa chỉ rộng N bit đánh địa chỉ trực tiếp cho tối đa `2^N` byte của bộ nhớ chính (Cache ánh xạ từ bộ nhớ chính, còn SSD là bộ nhớ ngoài truy cập qua hệ thống I/O nên không quyết định độ rộng bus địa chỉ).\n- Dung lượng bộ nhớ chính: `8 GiB = 8 × 2³⁰ bytes = 2³ × 2³⁰ bytes = 2³³ bytes`.\n- Suy ra độ rộng bus địa chỉ tối thiểu là `N = 33` bit.\n- Chốt kết quả: `33 bit`.",
+      "source_ref": "CA.RISCV.2025-CH2.pdf (slide 33)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3443,10 +3443,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Không gian địa chỉ bộ nhớ `N = 32` bit.\n- Kích thước khối (block size) = `64 bytes = 2⁶ bytes` ⇒ trường Word `W = 6` bit; mỗi khối chứa `64 × 8 = 512` bit dữ liệu (`32 × 16` bit).\n- Số Line trong cache = `16 KiB / 64 B = 16384 / 64 = 256` Line (`2⁸` Line) ⇒ trường Line `L = 8` bit.\n- Số bit trường Tag: `T = N - (L + W) = 32 - (8 + 6) = 18` bit.\n- Mỗi Line gồm `1` bit hợp lệ + `18` bit Tag + `32 × 16` bit dữ liệu ⇒ tổng kích thước là `256 × (1 + 18 + 32 × 16)` bit (chọn A).",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 37)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3479,10 +3479,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Bus dữ liệu `m = 64 bit` (8 byte) ⇒ bộ nhớ chính tổ chức thành 8 băng nhớ đan xen (băng 0 đến băng 7), byte địa chỉ `A` nằm ở băng `A mod 8`.\n- Mảng `B` (5 × 7 phần tử 32-bit = 4 byte/phần tử) lưu theo hàng bắt đầu từ `0x000A5020`.\n- Số phần tử trước `B[1, 2]`: `1 × 7 + 5 = 12` phần tử ⇒ độ dời `12 × 4 = 48` byte = `0x30`.\n- Địa chỉ của `B[1, 2]`: `0x000A5020 + 0x30 = 0x000A5050`. Bốn byte của phần tử này là `0x000A5050..0x000A5053`; chia dư cho 8 được `0, 1, 2, 3`.\n- Chọn A.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 28)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3511,9 +3511,9 @@
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Bộ nhớ chính `4 GB = 2³² byte` ⇒ địa chỉ `N = 32` bit.\n- Cache `512 KB = 2¹⁹ byte`, gồm `1024 Set` (`2¹⁰ Set`, từ `S0` đến `S1023`), mỗi Set có `8 Line` ⇒ tổng số Line = `1024 × 8 = 8192` Line (`2¹³` Line).\n- Kích thước mỗi Line = `512 KB / 8192 = 64 byte = 2⁶ byte` ⇒ trường `Word` có `W = 6` bit (`bits[5:0]`).\n- Trường `Set` có `S = 10` bit (`bits[15:6]`).\n- Với địa chỉ `0x10250A03`, 16 bit thấp là `0x0A03 = 0000 1010 0000 0011₂`. Lấy 10 bit `[15:6]` (bỏ 6 bit thấp `000011₂`): `00 0010 1000₂ = 40₁₀`.\n- Chốt kết quả: `S40` (hay Set `40`).",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 44, 49)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3583,10 +3583,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A,C,D,E",
+      "explanation": "- Bộ điều khiển DMA (DMAC) gồm 4 thành phần cơ bản: Logic điều khiển (Control Logic), Thanh ghi dữ liệu (Data Register), Thanh ghi địa chỉ (Address Register) và Bộ đếm dữ liệu (Data Counter).\n- Thanh ghi con trỏ lệnh (PC/IP) là thành phần của CPU, không thuộc DMAC.\n- Chọn A,C,D,E.",
+      "source_ref": "CA.RISCV.2025-CH7.pdf (slide 38, 39)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -3619,10 +3619,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_on_tap_20252",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A,B,D",
+      "explanation": "- A đúng: SSD sử dụng chip nhớ bán dẫn flash, không có bộ phận chuyển động cơ học như đĩa quay của HDD nên không gây tiếng ồn.\n- B đúng: Không dùng đầu đọc/đĩa quay cơ học giúp SSD ít bị lỗi cơ học và chống sốc vật lý tốt hơn HDD.\n- C sai: Giá thành trên mỗi GiB của bộ nhớ Flash (SSD) đắt hơn HDD.\n- D đúng: SSD có thời gian truy xuất nhanh hơn rất nhiều (tính bằng µs/ns) và độ trễ thấp hơn so với HDD (5–20 ms).\n- Chọn A,B,D.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 10, 55, 56)",
+      "confidence": "high",
       "status": "pending"
     },
     {
