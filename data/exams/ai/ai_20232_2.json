@@ -30,7 +30,8 @@
       "explanation": "Cấu trúc **\"All A are B\"** trong logic vị từ (FOL) dùng lượng từ $\\forall$ đi với phép kéo theo $\\to$: $\\forall x : boy(x) \\to cool(x)$.\n- **A đúng:** đúng cả ngữ nghĩa lẫn cú pháp vị từ `cool(x)`.\n- **B sai:** dùng tương đương $\\leftrightarrow$ (tự động kéo ngược \"ai cool cũng là boy\").\n- **C sai:** sai cú pháp FOL — viết `(cool, x)` là cặp/bộ, không phải lời gọi vị từ `cool(x)`.\n- **D sai:** dùng phép hội $\\land$ (sẽ thành \"mọi đối tượng $x$ vừa là boy vừa cool\").",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 1 (trùng tr. 6).",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_02",
@@ -55,7 +56,8 @@
       "explanation": "Bất cứ khi nào tiền đề $(P \\land Q) \\land \\neg R$ đúng thì $Q$ bắt buộc đúng, do đó phép kéo theo luôn nhận giá trị `True` trong mọi diễn dịch (tautology/valid).",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 1 (trùng tr. 6).",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_03",
@@ -64,19 +66,20 @@
       "chapter": "",
       "topic": "Tìm kiếm DLS",
       "question_type": "",
-      "format": "mcq",
+      "format": "essay",
       "shared_context": "",
-      "content": "Xét cây tìm kiếm sau, với tập đích gồm 2 nút `G1` và `G2`. Giá trị trên mỗi cạnh là chi phí di chuyển giữa cạnh đó *(mô tả cấu trúc cây nhìn được từ ảnh tr. 2)*:\n\n* Gốc `A` (độ sâu 0) nối tới:\n* `B` (chi phí 1, độ sâu 1) $\\to$ `D` (8, độ sâu 2) và `E` (2, độ sâu 2) $\\to$ `H` (5, độ sâu 3)\n* `C` (chi phí 6, độ sâu 1) $\\to$ `F` (2, độ sâu 2) $\\to$ `G1` (2, độ sâu 3), và `G2` (1, độ sâu 2)\n\n\n\nHãy cho biết thứ tự duyệt các nút đến khi gặp nút đích (`G1` hoặc `G2`) khi sử dụng tìm kiếm độ sâu giới hạn với ngưỡng sâu $l = 2$ (nút gốc có độ sâu = 0):\n\n* `[KHÔNG ĐỌC RÕ]` *(Ảnh tr. 2 bị cắt mất phần các phương án trắc nghiệm, chỉ còn dòng đầu `A, B, D, E, H, C, F, G1, G2`)*",
+      "content": "Xét cây tìm kiếm trong hình, gốc A ở độ sâu 0; hai đích là G1 và G2. Các cạnh có chi phí: A→B:1, A→C:6, B→D:8, B→E:2, E→H:5, C→F:2, C→G2:1, F→G1:2. Hãy cho biết thứ tự duyệt đến khi gặp đích khi tìm kiếm độ sâu giới hạn l=2, duyệt các con từ trái sang phải.",
       "options": [],
       "exam_freq": null,
       "has_figure": true,
-      "imageKey": "",
-      "needs_review": true,
+      "imageKey": "img_ai_ai_20232_2_03",
+      "needs_review": false,
       "answer": null,
-      "explanation": "DLS với giới hạn độ sâu $l = 2$ duyệt DFS từ trái sang phải và dừng mở rộng tại các nút có độ sâu 2: duyệt `A` (0) $\\to$ `B` (1) $\\to$ `D` (2, dừng) $\\to$ `E` (2, dừng — không xuống `H` vì độ sâu 3) $\\to$ `C` (1) $\\to$ `F` (2, dừng — không xuống `G1` vì độ sâu 3) $\\to$ `G2` (2, đích $\\implies$ dừng).",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
-      "status": "pending"
+      "explanation": "DLS duyệt theo chiều sâu nhưng không mở rộng nút ở độ sâu 2. Thứ tự xét là A → B → D → E → C → F → G2, rồi dừng ở G2. H và G1 ở độ sâu 3 nên không được xét. Chi phí cạnh không ảnh hưởng DLS. Đường từ gốc đến đích là A → C → G2.",
+      "source_ref": "AI - cuối kì 20232.pdf, trang 2; ảnh gốc cắt mất các phương án còn lại.",
+      "confidence": "high",
+      "status": "pending",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_04",
@@ -102,7 +105,8 @@
       "explanation": "Minimax duyệt đệ quy sâu xuống từng nhánh tới lá rồi mới truyền giá trị ngược lên gốc — hoàn toàn tương tự cơ chế của **Tìm kiếm theo chiều sâu (DFS)**.",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 3.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_05",
@@ -128,7 +132,8 @@
       "explanation": "Theo định nghĩa Degree Heuristic (*biến ràng buộc nhiều nhất*) trong `Ôn Tập Bài Giảng CSP`, đây là biến tham gia nhiều ràng buộc nhất với các biến **chưa được gán giá trị** khác. (Phương án A là định nghĩa MRV.)",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 3; `Ôn Tập Bài Giảng CSP`.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_06",
@@ -154,7 +159,8 @@
       "explanation": "Tác tử phản xạ đơn giản không lưu lịch sử hay trạng thái ẩn, chỉ ánh xạ trực tiếp từ nhận thức hiện tại qua các quy tắc điều kiện – hành động.",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 4; đối chiếu `Ôn tập Trí tuệ Nhân tạo`.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_07",
@@ -180,7 +186,8 @@
       "explanation": "Dạng chuẩn của \"Mọi sinh viên học ít nhất một ngành\" là với mọi $x$, nếu $x$ là sinh viên thì tồn tại $y$ vừa là ngành học vừa được $x$ theo học: $\\forall x : Student(x) \\to (\\exists y : Branch(y) \\land Study\\_Branch(x, y))$.",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 4.",
       "confidence": "low",
-      "status": "pending"
+      "status": "pending",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_08",
@@ -205,7 +212,8 @@
       "explanation": "Theo `NMTTNT_Tai Lieu Doc.pdf`, thủ tục suy diễn $i$ là hoàn chỉnh (*complete*) nếu với mọi $\\alpha$, hễ $KB \\models \\alpha$ thì $KB \\vdash_i \\alpha$.",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 5; `NMTTNT_Tai Lieu Doc.pdf`.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_09",
@@ -231,7 +239,8 @@
       "explanation": "Theo `Giải thích hàm Minimax trong Terminal`, cặp $[\\alpha, \\beta]$ được truyền từ cha xuống con và cập nhật liên tục dọc theo đường đi tìm kiếm (MAX cập nhật $\\alpha$, MIN cập nhật $\\beta$).",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 5.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_10",
@@ -253,11 +262,12 @@
       "has_figure": false,
       "imageKey": "",
       "needs_review": false,
-      "answer": "A",
-      "explanation": "Theo bảng tổng hợp bài giảng (`Ôn tập Trí tuệ Nhân tạo` và `NMTTNT_Tai Lieu Doc.pdf`, mục 3.3.6), BFS hoàn chỉnh và tối ưu khi chi phí mỗi bước bằng nhau. C không đúng tổng quát ($O(b^{d+1})$ so với $O(b^m)$), D sai vì bộ nhớ BFS là hàm mũ $O(b^{d+1}) \\gg O(bm)$ của DFS.",
-      "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 7.",
+      "answer": "A,B",
+      "explanation": "BFS hoàn chỉnh với hệ số phân nhánh hữu hạn và tối ưu khi chi phí mỗi bước bằng nhau. Không thể khẳng định BFS luôn có độ phức tạp thời gian lớn hơn DFS; BFS thường cần bộ nhớ lớn hơn DFS. Chọn A,B.",
+      "source_ref": "AI - cuối kì 20232.pdf, trang 7; các ô chọn là checkbox.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "multiple"
     },
     {
       "id": "ai_ai_20232_2_11",
@@ -283,7 +293,8 @@
       "explanation": "Suy diễn tiến (*forward chaining*) xuất phát từ sự kiện/dữ liệu đã biết để sinh ra kết luận mới (hướng dữ liệu); suy diễn lùi (*backward chaining*) xuất phát từ kết luận cần chứng minh rồi truy ngược về giả thiết (hướng đích).",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 7.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_12",
@@ -309,7 +320,8 @@
       "explanation": "UCS dùng hàm đánh giá $f(n) = g(n)$, tức chi phí tích lũy thực tế từ node gốc đến node hiện tại (theo `NMTTNT_Tai Lieu Doc.pdf` và `Tính chất của ước lượng kiên định`).",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 8.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_13",
@@ -331,11 +343,12 @@
       "has_figure": false,
       "imageKey": "",
       "needs_review": false,
-      "answer": "A",
-      "explanation": "A là luật phản đảo (luôn đúng), B là tính giao hoán của phép tuyển (luôn đúng). C rút gọn thành $B$ (sai khi $B = 0$), D sai khi $A = 0, B = 1$.",
-      "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 9.",
+      "answer": "A,B",
+      "explanation": "A là luật phản đảo: (A → B) tương đương (¬B → ¬A). B đúng do phép tuyển có tính giao hoán. C tương đương B nên không hằng đúng; D sai khi A và B khác giá trị. Chọn A,B.",
+      "source_ref": "AI - cuối kì 20232.pdf, trang 9; các ô chọn là checkbox.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "multiple"
     },
     {
       "id": "ai_ai_20232_2_14",
@@ -346,22 +359,23 @@
       "question_type": "",
       "format": "mcq",
       "shared_context": "",
-      "content": "Câu nào sau đây là dạng logic vị từ của câu `\"Every information technology student needs to know English\"`:",
+      "content": "Câu nào sau đây là dạng logic vị từ của câu \"Every information technology student needs to know English\"? Chọn tất cả các cách biểu diễn đúng.",
       "options": [
-        "A. $\\forall x : Student(x, IT) \\; [\\text{KHÔNG ĐỌC RÕ}] \\; Need2know(x, English)$",
-        "B. $\\forall x : Student(x, IT) \\; [\\text{KHÔNG ĐỌC RÕ}] \\; Need2know(x, English)$",
-        "C. $\\forall x : Student(x) \\; [\\text{KHÔNG ĐỌC RÕ}] \\; Learn(x, IT) \\; [\\text{KHÔNG ĐỌC RÕ}] \\; Need2know(x, English)$",
-        "D. $[\\text{KHÔNG ĐỌC RÕ}]\\, x : Student(x) \\; [\\text{KHÔNG ĐỌC RÕ}] \\; Learn(x, IT) \\; [\\text{KHÔNG ĐỌC RÕ}] \\; Need2know(x, English)$"
+        "A. $\\forall x : Student(x,IT) \\to Need2know(x,English)$",
+        "B. $\\forall x : Student(x,IT) \\land Need2know(x,English)$",
+        "C. $\\forall x : Student(x) \\land Learn(x,IT) \\land Need2know(x,English)$",
+        "D. $\\forall x : (Student(x) \\land Learn(x,IT)) \\to Need2know(x,English)$"
       ],
       "exam_freq": null,
       "has_figure": false,
       "imageKey": "",
-      "needs_review": true,
-      "answer": null,
-      "explanation": "Biểu thức FOL đúng phải có dạng $\\forall x : Student(x, IT) \\to Need2know(x, English)$ **hoặc** $\\forall x : (Student(x) \\land Learn(x, IT)) \\to Need2know(x, English)$. Do OCR mất sạch các ký hiệu $\\to, \\land$, không thể phân biệt chính xác phương án nào đúng giữa A/B/C mà không nhìn ảnh gốc.",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
-      "status": "pending"
+      "needs_review": false,
+      "answer": "A,D",
+      "explanation": "A dùng Student(x,IT) để biểu diễn x là sinh viên công nghệ thông tin. D tách cùng điều kiện thành Student(x) ∧ Learn(x,IT). Cả hai đều kéo theo việc x cần biết tiếng Anh. B và C dùng phép hội nên khẳng định mọi đối tượng trong miền đều là sinh viên IT và cần biết tiếng Anh, mạnh hơn câu gốc. Ảnh đề dùng nút chọn một dù A,D cùng biểu diễn đúng theo nghĩa các vị từ; bản luyện chấp nhận cả hai.",
+      "source_ref": "AI - cuối kì 20232.pdf, trang 9, câu #5; crop trực tiếp các phương án.",
+      "confidence": "high",
+      "status": "pending",
+      "selection_mode": "multiple"
     },
     {
       "id": "ai_ai_20232_2_15",
@@ -387,7 +401,8 @@
       "explanation": "Khớp nguyên văn định nghĩa trong `NMTTNT_Tai Lieu Doc.pdf` (mục 2.3.4) và `L2-Tac-tu_Hnew.pdf` (tr. 19).",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 10 (trùng tr. 11).",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_16",
@@ -413,7 +428,8 @@
       "explanation": "Best-First Search duy trì tập biên (`frontier`) bằng hàng đợi ưu tiên (*Priority Queue*) theo hàm đánh giá $f(n)$ (đối chiếu `Phân tích các thuật toán tìm kiếm`).",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 10 (trùng tr. 11).",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_17",
@@ -426,20 +442,20 @@
       "shared_context": "",
       "content": "Phát biểu nào sau đây là **không chính xác** về Naive Bayes?",
       "options": [
-        "A. `[KHÔNG ĐỌC RÕ]` *(dòng bị trống trên bản trích xuất)*",
-        "B. Các thuộc tính có vai trò ngang nhau",
-        "C. Các thuộc tính phụ thuộc khi biết thông tin lớp của dữ liệu",
-        "D. Thuộc tính có miền giá trị rời rạc"
+        "A. Các thuộc tính có vai trò ngang nhau",
+        "B. Các thuộc tính phụ thuộc khi biết thông tin lớp của dữ liệu",
+        "C. Thuộc tính có miền giá trị rời rạc"
       ],
       "exam_freq": null,
       "has_figure": false,
       "imageKey": "",
-      "needs_review": true,
-      "answer": "C",
-      "explanation": "Theo `NMTTNT_Tai Lieu Doc.pdf`, giả định cốt lõi của Naive Bayes là các thuộc tính **độc lập có điều kiện** khi đã biết nhãn lớp dữ liệu (không phải phụ thuộc).",
-      "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 12.",
-      "confidence": "low",
-      "status": "pending"
+      "needs_review": false,
+      "answer": "B",
+      "explanation": "Naive Bayes giả định các thuộc tính độc lập có điều kiện khi biết lớp. Do đó phát biểu các thuộc tính phụ thuộc khi biết thông tin lớp là sai: chọn B. A phù hợp với mô hình Naive Bayes cơ bản trong học phần; C mô tả trường hợp các thuộc tính rời rạc, không khẳng định mọi biến thể Naive Bayes chỉ hỗ trợ dữ liệu rời rạc.",
+      "source_ref": "AI - cuối kì 20232.pdf, trang 12; ảnh gốc chỉ có 3 lựa chọn.",
+      "confidence": "high",
+      "status": "pending",
+      "selection_mode": "multiple"
     },
     {
       "id": "ai_ai_20232_2_18",
@@ -465,7 +481,8 @@
       "explanation": "Hàm tác tử ánh xạ $f : P^* \\to A$ từ lịch sử nhận thức tới hành động (`NMTTNT_Tai Lieu Doc.pdf`).",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 12.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_19",
@@ -476,7 +493,7 @@
       "question_type": "",
       "format": "mcq",
       "shared_context": "",
-      "content": "Sáu bang nước Úc được biểu diễn trên đồ thị, với hai bang có chung biên giới là hai đỉnh được nối với nhau như hình vẽ `[KHÔNG ĐỌC RÕ: ảnh mất đồ thị, chỉ còn nhãn NT]`. Bài toán đặt ra là tô màu bản đồ các bang, mỗi bang được tô một trong ba màu (đỏ, xanh lá cây, xanh da trời) với ràng buộc hai bang có chung đường biên giới thì được tô bằng hai màu khác nhau. Xác định số các lời giải (cách tô màu) thỏa mãn ràng buộc của bài toán:",
+      "content": "Sáu bang nước Úc được biểu diễn trên đồ thị trong hình; hai bang chung biên giới được nối bằng một cạnh. Mỗi bang được tô một trong ba màu, hai bang kề nhau phải khác màu. Có bao nhiêu cách tô thỏa mãn?",
       "options": [
         "A. 30",
         "B. 6",
@@ -485,13 +502,14 @@
       ],
       "exam_freq": null,
       "has_figure": true,
-      "imageKey": "",
-      "needs_review": true,
+      "imageKey": "img_ai_ai_20232_2_19",
+      "needs_review": false,
       "answer": "B",
       "explanation": "6 bang lục địa Úc (`WA, NT, SA, Q, NSW, V`, không tính đảo Tasmania `T`): `SA` giáp cả 5 bang còn lại nên chọn 1 trong 3 màu cho `SA` (3 cách); 5 bang còn lại tạo thành đường đi `WA — NT — Q — NSW — V` và chỉ còn 2 màu để tô xen kẽ (2 cách). Tổng cộng: $3 \\times 2 = 6$ lời giải.",
-      "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 13; đối chiếu ví dụ tô màu bản đồ Úc trong `NMTTNT_Tai Lieu Doc.pdf`.",
-      "confidence": "low",
-      "status": "pending"
+      "source_ref": "AI - cuối kì 20232.pdf, trang 13; đã đối chiếu các cạnh trong hình.",
+      "confidence": "high",
+      "status": "pending",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_20",
@@ -516,7 +534,8 @@
       "explanation": "Theo `NMTTNT_Tai Lieu Doc.pdf`, hàm khoảng cách Hamming đếm số thuộc tính khác nhau (`1` nếu $a \\ne b$, `0` nếu $a = b$), phù hợp cho dữ liệu kiểu mục (categorical).",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 14.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_21",
@@ -541,7 +560,8 @@
       "explanation": "$$B \\leftrightarrow (\\neg P \\lor Q) \\equiv (\\neg B \\lor \\neg P \\lor Q) \\land ((P \\land \\neg Q) \\lor B) \\equiv (\\neg B \\lor \\neg P \\lor Q) \\land (P \\lor B) \\land (\\neg Q \\lor B)$$",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 14.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_22",
@@ -567,7 +587,8 @@
       "explanation": "Theo `NMTTNT_Tai Lieu Doc.pdf` và `Trắc nghiệm tuần 8`, xung đột xảy ra khi có nhiều hơn một luật phù hợp để áp dụng; chiến lược giải quyết xung đột (CRS) quyết định luật nào được ưu tiên chọn.",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 15.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_23",
@@ -593,7 +614,8 @@
       "explanation": "Theo `NMTTNT_Tai Lieu Doc.pdf` (mục 4.1.4), mạng ngữ nghĩa biểu diễn tri thức bằng đồ thị gồm các nút (khái niệm/đối tượng) và cung gán nhãn thể hiện mối quan hệ ngữ nghĩa giữa chúng.",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 15.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_24",
@@ -604,12 +626,12 @@
       "question_type": "",
       "format": "mcq",
       "shared_context": "",
-      "content": "Xét biểu thức: $Car(z) \\land Flat(RightTyre(z))$. Phát biểu nào sau đây đúng?",
+      "content": "Xét biểu thức $\\exists x : Car(x) \\land Flat(RightTyre(x))$. Phát biểu nào sau đây đúng? (Có thể chọn nhiều đáp án.)",
       "options": [
-        "A. $z$ là hằng số",
-        "B. $z$ là biến",
-        "C. `RightTyre(z)` là phần tử (term)",
-        "D. `RightTyre(z)` là vị từ (predicate)",
+        "A. $x$ là hằng số",
+        "B. $x$ là biến",
+        "C. `RightTyre(x)` là phần tử (term)",
+        "D. `RightTyre(x)` là vị từ (predicate)",
         "E. `RightTyre` là ký hiệu hàm bậc 1",
         "F. `RightTyre` là ký hiệu quan hệ bậc 1"
       ],
@@ -617,11 +639,12 @@
       "has_figure": false,
       "imageKey": "",
       "needs_review": false,
-      "answer": "B",
-      "explanation": "Theo `L11_Logic vi tu.pdf` và `NMTTNT_Tai Lieu Doc.pdf`, `z` là biến; `RightTyre` nhận 1 đối số trả về đối tượng (bánh xe phải) nên là ký hiệu hàm bậc 1, và `RightTyre(z)` là một phần tử (*term*) làm đối số cho vị từ `Flat`.",
-      "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 16.",
+      "answer": "B,C,E",
+      "explanation": "x là biến được ràng buộc bởi ∃x. RightTyre là ký hiệu hàm một đối số, trả về một đối tượng; RightTyre(x) là một hạng thức (term), làm đối số cho vị từ Flat. Vì vậy B,C,E đúng; RightTyre(x) không phải vị từ và RightTyre không phải ký hiệu quan hệ.",
+      "source_ref": "AI - cuối kì 20232.pdf, trang 16; đã đọc lại lượng từ và checkbox.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "multiple"
     },
     {
       "id": "ai_ai_20232_2_25",
@@ -630,22 +653,20 @@
       "chapter": "",
       "topic": "Hàm đánh giá $A^*$",
       "question_type": "",
-      "format": "mcq",
+      "format": "essay",
       "shared_context": "",
       "content": "Hàm đánh giá trong giải thuật tìm kiếm $A^*$ là gì?",
-      "options": [
-        "A. Chi phí đường đi từ nút bắt đầu đến nút hiện tại + Chi phí ước lượng đến mục tiêu",
-        "B. Chi phí đường đi trung bình từ nút bắt đầu đến nút hiện tại và chi phí ước lượng đến mục tiêu"
-      ],
+      "options": [],
       "exam_freq": null,
       "has_figure": false,
       "imageKey": "",
-      "needs_review": true,
-      "answer": "A",
-      "explanation": "Công thức chuẩn của $A^*$ là $f(n) = g(n) + h(n)$ (đối chiếu `Ôn tập Trí tuệ Nhân tạo` và `Tính chất của ước lượng kiên định`).",
-      "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 16.",
-      "confidence": "low",
-      "status": "pending"
+      "needs_review": false,
+      "answer": null,
+      "explanation": "Hàm đánh giá của A* là f(n)=g(n)+h(n). Trong đó g(n) là chi phí đường đi đã biết từ gốc đến n, h(n) là chi phí ước lượng từ n đến đích. A* lấy nút có f nhỏ nhất trong frontier để xét tiếp.",
+      "source_ref": "AI - cuối kì 20232.pdf, trang 16; câu #b773.",
+      "confidence": "high",
+      "status": "pending",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_26",
@@ -668,11 +689,12 @@
       "has_figure": false,
       "imageKey": "",
       "needs_review": false,
-      "answer": "B",
-      "explanation": "Trong phạm vi môn học, Học máy (*Machine Learning*) và Học sâu (*Deep Learning*) là các lĩnh vực con trực tiếp của AI; Khoa học dữ liệu và Cách mạng công nghiệp 4.0 không phải.",
-      "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 17.",
+      "answer": "B,D",
+      "explanation": "Học máy và học sâu là các lĩnh vực con của AI; học sâu là một nhánh của học máy. Khoa học dữ liệu và lý thuyết trò chơi giao thoa hoặc cung cấp nền tảng cho AI, còn Cách mạng công nghiệp 4.0 là một khái niệm rộng hơn, không phải lĩnh vực con của AI. Chọn B,D.",
+      "source_ref": "AI - cuối kì 20232.pdf, trang 17; có 5 ô checkbox.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "multiple"
     },
     {
       "id": "ai_ai_20232_2_27",
@@ -698,7 +720,8 @@
       "explanation": "Trùng nội dung Câu 19 đề `20241_2.pdf`: phân cụm khách hàng không có nhãn trước là Học không giám sát.",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 17.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_28",
@@ -724,7 +747,8 @@
       "explanation": "Trong mô hình hóa bài toán ô chữ theo CSP, mỗi ô/từ cần điền là một **biến** (`var`), còn chữ cái/từ điền vào là **giá trị** (`value`). `SELECT-UNASSIGNED-VARIABLE` chọn biến (ô chữ) tiếp theo để gán.",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 18; đối chiếu `Ôn Tập Bài Giảng CSP`.",
       "confidence": "high",
-      "status": "approved"
+      "status": "approved",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_29",
@@ -750,7 +774,8 @@
       "explanation": "Học (*Learning*) là năng lực/thành phần cốt lõi của tác tử/trí tuệ nhân tạo (khác với các tác vụ cụ thể như giải đố hay thiết kế).",
       "source_ref": "`AI - cuối kì 20232_2.pdf`, tr. 19.",
       "confidence": "low",
-      "status": "pending"
+      "status": "pending",
+      "selection_mode": "single"
     },
     {
       "id": "ai_ai_20232_2_30",
@@ -761,22 +786,23 @@
       "question_type": "",
       "format": "mcq",
       "shared_context": "",
-      "content": "Cho tập các biểu thức logic mệnh đề sau:\n\n\n$$\\{A,\\; (A \\land B) \\to C,\\; (A \\lor B) \\to (\\neg U \\lor D)\\}$$\n\n\nCâu nào sau đây **không thể** suy bằng cách áp dụng luật loại bỏ dấu suy ra (implication elimination rule) và luật suy diễn hợp giải (resolution rule)?",
+      "content": "Cho KB = {A, (A ∧ B) → C, (A ∨ B) → (¬C ∨ D)}. Câu nào sau đây không thể suy ra bằng cách áp dụng luật loại bỏ dấu suy ra và luật suy diễn hợp giải?",
       "options": [
-        "A. $\\neg A \\lor \\neg B \\lor D$",
-        "B. $\\neg B \\lor C \\lor D$",
-        "C. $A \\lor \\neg B \\lor D$",
-        "D. `[KHÔNG ĐỌC RÕ]`"
+        "A. ¬A ∨ ¬B ∨ D",
+        "B. ¬B ∨ C ∨ D",
+        "C. A ∨ ¬B ∨ D",
+        "D. ¬B ∨ D"
       ],
       "exam_freq": null,
       "has_figure": false,
       "imageKey": "",
       "needs_review": true,
       "answer": null,
-      "explanation": "Với đề OCR (`¬U`), không có mệnh đề nào chứa $U$ dương nên không thể khử $\\neg U$ để ra A, B hay C. Nếu thay giả định `¬U` thành `¬C` thì các mệnh đề CNF là $\\{A,\\; \\neg A \\lor \\neg B \\lor C,\\; \\neg A \\lor \\neg C \\lor D,\\; \\neg B \\lor \\neg C \\lor D\\}$: ta hợp giải được $\\neg A \\lor \\neg B \\lor D$ (khớp A) và $\\neg B \\lor D$. Do phương án D bị mờ (`nn/n`) và ký hiệu đề bài `¬U` có khả năng đọc sai từ `¬C`, cần kiểm tra trực tiếp ảnh gốc để chốt đáp án.",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
-      "status": "pending"
+      "explanation": "Sau khi loại bỏ →, các clause là A; ¬A∨¬B∨C; ¬A∨¬C∨D; ¬B∨¬C∨D. Hợp giải ¬A∨¬B∨C với ¬A∨¬C∨D cho ¬A∨¬B∨D (phương án A); hợp giải tiếp với A cho ¬B∨D (phương án D). Nếu chỉ cho phép hai luật nêu trong đề, không thêm luật làm yếu mệnh đề, cả B và C đều không có trong bao đóng hợp giải nên đề chọn một không có đáp án duy nhất. Nếu hiểu “suy ra” theo bao hàm ngữ nghĩa thì cả bốn đều là hệ quả của KB: KB ⊨ ¬B∨D, còn phương án C đã chứa A. Vì thế để người duyệt xác nhận ý định của đề, không tự đặt đáp án đơn.",
+      "source_ref": "AI - cuối kì 20232.pdf, trang 19; ảnh câu #831473.",
+      "confidence": "low",
+      "status": "pending",
+      "selection_mode": "single"
     }
   ]
 }
