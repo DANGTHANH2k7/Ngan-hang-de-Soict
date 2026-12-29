@@ -68,7 +68,7 @@
       "examId": "ktmt_p2",
       "imageKey": "img_ktmt_p2_02",
       "answer": null,
-      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu xem sơ đồ LED 7 đoạn và các đoạn mã đính kèm nhưng thiếu hoàn toàn hình sơ đồ chân LED (ánh xạ bit cho các đoạn a–g, mức tích cực 0 hay 1) và nội dung 4 đoạn mã tương ứng với Tùy chọn 1, Tùy chọn 2, Tùy chọn 3, Tùy chọn 4.",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: phần chữ đọc từ ảnh chỉ có 2 đoạn mã (giá trị `0x3F` và `1`), thiếu 2 đoạn mã còn lại trong 4 tùy chọn, thiếu nhãn phân biệt Tùy chọn 1/2/3/4 tương ứng với từng đoạn mã và thiếu sơ đồ ánh xạ các bit vào từng thanh của LED 7 đoạn.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -205,10 +205,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Trên pipeline 5 giai đoạn (`IF, ID, EX, MEM, WB`) chỉ hỗ trợ chuyển tiếp ALU-to-ALU (`EX/MEM → EX`, không có `MEM/WB → EX`):\n  + Lệnh 1 (`add x1, x2, x3`): `IF(1)-ID(2)-EX(3)-MEM(4)-WB(5)`.\n  + Lệnh 2 (`add x2, x1, x4`): `IF(2)-ID(3)-EX(4)-MEM(5)-WB(6)` (nhận `x1` qua chuyển tiếp `EX/MEM → EX` ở chu kỳ 4, không stall).\n  + Lệnh 3 (`add x1, x1, x2`): `IF(3)-ID(4)`, cần `x1` (từ lệnh 1, đang ở `MEM(4)`/`WB(5)`) và `x2` (từ lệnh 2, nhận qua `EX/MEM → EX`). Do không có chuyển tiếp `MEM/WB → EX`, lệnh 3 phải chờ 1 chu kỳ ở `ID(5)` để đọc `x1` sau khi lệnh 1 ghi vào nửa đầu `WB(5)` ⇒ hoàn thành ở chu kỳ `8` (`3 + 4 + 1`).\n- Thời gian CPU: `(3 + 4 + 1) × 250 ps` (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 59, 60)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -241,10 +241,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Địa chỉ bộ nhớ 32-bit `A[31..0]`.\n- Kích thước khối = `32 bytes = 2⁵ bytes` ⇒ `W = 5` bit thấp `A[4..0]` xác định byte trong khối.\n- Dung lượng cache = `16 KiB = 2¹⁴ bytes` ⇒ số khối (line) trong cache = `2¹⁴ / 2⁵ = 2⁹ = 512` ⇒ trường Line gồm `L = 9` bit.\n- Các bit dùng để xác định khối cache tương ứng là `A[13..5]` (chọn D).",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 37)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -273,7 +273,7 @@
       "examId": "ktmt_p2",
       "imageKey": "img_ktmt_p2_08",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu tính tổng thời gian thực hiện đoạn chương trình hợp ngữ RISC-V đính kèm trên pipeline 5 công đoạn có forwarding (\"[Xem hình, bảng hoặc đoạn mã đính kèm.]\"), nhưng đoạn mã hợp ngữ không được cung cấp.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -304,9 +304,9 @@
       "examId": "ktmt_p2",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Chương trình gồm `n = 20` lệnh `nop` (không có hazard) chạy trên pipeline `k = 5` công đoạn.\n- Tổng số chu kỳ xung nhịp để hoàn thành: `k + n - 1 = 5 + 20 - 1 = 24` chu kỳ.\n- Chỉ số `CPI = 24 / 20 = 1.2`.\n- Chốt kết quả: `1.2`.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 55, 56)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -986,7 +986,7 @@
       "examId": "ktmt_p2",
       "imageKey": "img_ktmt_p2_29",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu xác định ký tự in ra Display MMIO khi nhấn phím `'A'` dựa trên đoạn chương trình đính kèm (\"[Xem hình, bảng hoặc đoạn mã đính kèm.]\"), nhưng mã nguồn chương trình không được cung cấp.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -1017,9 +1017,9 @@
       "examId": "ktmt_p2",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "- Chu kỳ xung nhịp = `1 ns` ⇒ `Hit time = 1 cycle = 1 ns`, `Miss penalty = 20 cycles = 20 ns`, `Miss rate = 5% = 0.05`.\n- Thời gian truy cập bộ nhớ trung bình: `AMAT = Hit time + Miss rate × Miss penalty = 1 + 0.05 × 20 = 2 ns`.\n- Chốt kết quả: `2`.",
       "source_ref": "",
-      "confidence": "not_found_in_source",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1050,10 +1050,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "img_ktmt_p2_31",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Từ đoạn mã đọc được theo thứ tự trên ảnh:\n  + Tùy chọn 1 (khối đầu): nạp lại `x18`, `x19` từ `0(sp)`, `4(sp)` (`lw x18, 0(sp)`, `lw x19, 4(sp)`) trước rồi mới giải phóng ngăn xếp (`addi sp, sp, 8`) ⇒ đúng nguyên tắc khôi phục ngăn xếp.\n  + Tùy chọn 3 (khối cuối): tăng `sp` lên trước (`addi sp, sp, 8`) rồi mới `lw x19, 0(sp)` và `lw x18, 4(sp)` ⇒ sai vì giải phóng ngăn xếp trước khi đọc dữ liệu.\n- Chọn A.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 15, 96)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1087,10 +1087,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Trong kiến trúc bộ nhớ dùng chung (Memory-Mapped I/O), bộ xử lý sử dụng một không gian địa chỉ chung cho cả **các ngăn nhớ và các cổng vào-ra**.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH7.pdf (slide 12, 15)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1123,10 +1123,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Thanh ghi con trỏ ngăn xếp (**Stack Pointer - SP**) chứa địa chỉ của ngăn nhớ nằm ở đỉnh ngăn xếp.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 27)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1159,10 +1159,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Trong lệnh `addi x18, x19, -5`, toán hạng hằng số `-5` được mã hóa trực tiếp trong trường `imm` của lệnh ⇒ sử dụng phương pháp **định địa chỉ tức thì** (Immediate Addressing).\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1366,7 +1366,7 @@
       "examId": "ktmt_p2",
       "imageKey": "img_ktmt_p2_40",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu tính tổng số chu kỳ xung nhịp để đoạn mã RISC-V đính kèm hoàn thành trên pipeline có forwarding và dự đoán branch-taken (\"[Xem hình, bảng hoặc đoạn mã đính kèm.]\"), nhưng đoạn mã RISC-V không được cung cấp.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -1401,10 +1401,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "img_ktmt_p2_41",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Lệnh `add s2, s4, s3` là lệnh số học kiểu R trên bộ xử lý đơn chu kỳ RISC-V.\n- `ALUSrc = 0` (toán hạng thứ hai của ALU lấy từ thanh ghi `rs2`), `RegWrite = 1` (ghi kết quả ALU vào thanh ghi đích `rd`).\n- Vậy `ALUSrc/RegWrite = 0/1` (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 40)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1437,10 +1437,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A,C",
+      "explanation": "- A đúng: PIC có nhiều đường vào yêu cầu ngắt được quy định mức ưu tiên.\n- B sai: PIC chọn yêu cầu ngắt **không bị cấm** có mức ưu tiên cao nhất gửi tới CPU (các đường ngắt đều có thể bị cấm/che, không phải không thể bị cấm).\n- C đúng: PIC viết tắt của Programmable Interrupt Controller.\n- D sai: Hỏi vòng bằng phần cứng (Daisy Chain) và dùng PIC là hai phương pháp nối ghép ngắt khác nhau.\n- Chọn A,C.",
+      "source_ref": "CA.RISCV.2025-CH7.pdf (slide 30, 34)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1469,9 +1469,9 @@
       "examId": "ktmt_p2",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- 5 công đoạn của bộ xử lý đường ống RISC-V lần lượt là:\n  1. `IF` (Instruction Fetch - tìm nạp lệnh)\n  2. `ID` (Instruction Decode - giải mã lệnh và đọc thanh ghi)\n  3. `EX` (Execute - thực thi/tính địa chỉ)\n  4. `MEM` (Memory Access - truy cập bộ nhớ dữ liệu)\n  5. `WB` (Write Back - ghi kết quả về thanh ghi)\n- Chốt kết quả: `IF/ID/EX/MEM/WB`.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 55, 67)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1500,9 +1500,9 @@
       "examId": "ktmt_p2",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Không gian địa chỉ bộ nhớ chính: `N = 32` bit.\n- Kích thước khối = `64 byte = 2⁶ byte` ⇒ trường Word: `W = 6` bit.\n- Dung lượng cache = `16 KiB = 2¹⁴ byte` ⇒ số Line = `2¹⁴ / 2⁶ = 2⁸` Line ⇒ trường Line: `L = 8` bit.\n- Kích thước trường Tag: `T = N - (L + W) = 32 - (8 + 6) = 18` bit.\n- Chốt kết quả: `18`.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 37)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -2004,10 +2004,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Trong số nguyên có dấu 32-bit bù hai: `0xFFFFFFFF = -1`, `0x80000000 = -2³¹` (số âm nhỏ nhất), dải biểu diễn `[-2³¹, 2³¹ - 1]`.\n- A: `(-1) - (-2³¹) = 2³¹ - 1 = 0x7FFFFFFF` (hợp lệ, không tràn).\n- B: `(-1) + (-1) = -2` (không tràn).\n- C: `(-1) - (-1) = 0` (không tràn).\n- D: `(-1) + (-2³¹) = -2³¹ - 1` (vượt ra ngoài dải biểu diễn; cộng hai số âm nhưng kết quả `0x7FFFFFFF` mang dấu dương) ⇒ xảy ra tràn số học (OVERFLOW).\n- Chọn D.",
+      "source_ref": "CA.RISCV.2025-CH4.pdf (slide 74)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -2036,7 +2036,7 @@
       "examId": "ktmt_p2",
       "imageKey": "img_ktmt_p2_60",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu tính tổng số chu kỳ xung nhịp để đoạn chương trình hoàn thành trên pipeline 5 tầng không có forwarding (\"[Xem hình, bảng hoặc đoạn mã đính kèm.]\"), nhưng nội dung đoạn chương trình RISC-V không được cung cấp nên không xác định được số lệnh và số chu kỳ bong bóng cần chèn.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -2067,9 +2067,9 @@
       "examId": "ktmt_p2",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Độ rộng địa chỉ bộ nhớ chính: `N = 32` bit.\n- Cache có `1024 = 2¹⁰` Set (`S0..S1023`) ⇒ số bit trường Set: `S = 10` bit.\n- Tổ chức 4-line/set ⇒ tổng số Line = `1024 × 4 = 4096 = 2¹²` Line.\n- Dung lượng Cache `128 KiB = 2¹⁷` byte ⇒ kích thước mỗi Line = `2¹⁷ / 2¹² = 2⁵ = 32` byte ⇒ số bit trường Word: `W = 5` bit (`A[4..0]`).\n- Trường Set gồm 10 bit `A[14..5]`.\n- Với địa chỉ `0x003D02AF`, 16 bit thấp `0x02AF = 0000 0010 1010 1111₂` ⇒ `A[14..5] = 0000010101₂ = 21₁₀`.\n- Chốt kết quả: `21`.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 49)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -2102,10 +2102,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "img_ktmt_p2_62",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Trên datapath đơn chu kỳ RISC-V, đầu vào của đơn vị điều khiển chính CU (Control Unit) là trường mã lệnh `Instruction[6:0]` (trường `op`, dài 7 bit).\n- Lệnh `lw` thuộc kiểu I có mã `op = 0000011₂`.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 112); CA.RISCV.2025-CH5.pdf (slide 44)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -2138,10 +2138,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Máy tính có bus dữ liệu 32-bit và đánh địa chỉ theo byte nên bộ nhớ chính gồm 4 băng nhớ đan xen (Băng 0..3), xác định theo `addr mod 4` (2 bit địa chỉ thấp `A[1..0]`).\n- Địa chỉ `0x10011647` có chữ số cuối là `7 = 0111₂`, hai bit thấp là `11₂ = 3` (`0x10011647 mod 4 = 3`).\n- Vậy byte nhớ nằm trên Băng 3 (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 27)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -2170,9 +2170,9 @@
       "examId": "ktmt_p2",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Theo quy ước thanh ghi RISC-V: `t0 = x5`, `t1 = x6`, `t2 = x7`, `t3 = x28`.\n- Với `x5 = 0x5A6B7C8D`, `x6 = 0x000FFF00`:\n  + `xor x7, x5, x6`: `0x5A6B7C8D ^ 0x000FFF00 = 0x5A64838D` ⇒ `t2 = 0x5A64838D`.\n  + `xor x28, x7, x6`: `0x5A64838D ^ 0x000FFF00 = 0x5A6B7C8D` ⇒ `t3 = 0x5A6B7C8D`.\n- Chốt kết quả: `0x5A64838D/0x5A6B7C8D`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 27, 46)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -2201,7 +2201,7 @@
       "examId": "ktmt_p2",
       "imageKey": "img_ktmt_p2_65",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu xác định giá trị thanh ghi `PC` và `x1` sau khi thực hiện lệnh `jal x1, XYZ` và `PC` sau lệnh `jalr x0, 0(x1)` dựa trên đoạn lệnh kèm địa chỉ bên trái (\"[Xem hình, bảng hoặc đoạn mã đính kèm.]\"), nhưng đoạn mã và địa chỉ của các lệnh không được cung cấp.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -2546,10 +2546,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "img_ktmt_p2_75",
-      "answer": null,
-      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu xác định phương pháp lập trình I/O đang được sử dụng trong đoạn chương trình đính kèm (\"[Xem hình, bảng hoặc đoạn mã đính kèm.]\"), nhưng nội dung đoạn chương trình không được cung cấp.",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Đoạn mã dùng vòng lặp `Check:` để đọc thanh ghi trạng thái tại `0xFFFF0000` (`lw x12, 0(x11)`), tách bit trạng thái (`andi x12, x12, 0x1`) và quay lại kiểm tra tiếp nếu thiết bị chưa sẵn sàng (`beq x12, x0, Check`), sau đó mới đọc dữ liệu từ `0xFFFF0004` (`lw x13, 0(x10)`).\n- Cơ chế CPU liên tục kiểm tra thanh ghi trạng thái trong vòng lặp là phương pháp **Polling (thăm dò)**.\n- Chọn A.",
+      "source_ref": "CA.RISCV.2025-CH7.pdf",
+      "confidence": "high",
       "status": "pending"
     },
     {

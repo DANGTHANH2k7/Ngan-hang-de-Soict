@@ -40,7 +40,7 @@
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_01",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu xác định giá trị cuối cùng của thanh ghi `x12` sau khi thực thi đoạn mã đính kèm (\"[Xem hình, bảng hoặc đoạn mã đính kèm.]\"), nhưng nội dung đoạn mã RISC-V không được cung cấp.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -75,10 +75,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A,C",
+      "explanation": "- A đúng: khi cộng hai số nguyên không dấu n-bit, `Cout = 1` nghĩa là có nhớ ra ngoài n-bit (vượt quá `2ⁿ - 1`) nên kết quả sai.\n- B sai: khi cộng hai số nguyên có dấu n-bit (bù hai), không xét `Cout` để kết luận tràn (ví dụ hai số âm cùng dấu cộng nhau luôn có `Cout = 1` nhưng kết quả vẫn đúng nếu không vượt dải).\n- C đúng: cộng hai số nguyên có dấu trái dấu nhau không bao giờ xảy ra tràn nên kết quả luôn đúng.\n- D sai: hai số có dấu cùng dấu cộng nhau mà bit dấu kết quả giống bit dấu ban đầu thì không tràn và kết luận được kết quả đúng.\n- Chọn A,C.",
+      "source_ref": "CA.RISCV.2025-CH4.pdf (slide 70, 74)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -112,7 +112,7 @@
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_03",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu xác định giá trị cuối cùng của thanh ghi `x13` sau khi thực thi đoạn mã đính kèm (\"[Xem hình, bảng hoặc đoạn mã đính kèm.]\"), nhưng nội dung đoạn mã RISC-V không được cung cấp.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -147,10 +147,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Tần số xung nhịp `f = 5 GHz = 5 × 10⁹ Hz`, `CPI = 2`, số lệnh `IC = 6 × 10⁶`.\n- Thời gian CPU hoàn thành chương trình:\n  `t_CPU = (IC × CPI) / f = (6 × 10⁶ × 2) / (5 × 10⁹) = 2.4 × 10⁻³ s = 2.4 ms`.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH1.pdf (slide 34)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -179,9 +179,9 @@
       "examId": "ktmt_p1",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Lệnh `jal x0, L1` thuộc kiểu J, đặt tại `PC = 0x004030AC`, nhãn đích `L1 = 0x00403074`.\n- Độ dời nhảy: `offset = 0x00403074 - 0x004030AC = -0x38 = -56`.\n- Biểu diễn `-56` dưới dạng bù hai 21-bit (`imm[20:0]`): `1 1111 1111 1111 1100 1000₂`, suy ra:\n  + `imm[1] = 1`, `imm[10:1] = 1111100100`, `imm[2] = 1`, `imm[19:12] = 11111111`.\n- Thanh ghi đích `rd = x0 = 00000₂`, `op = 1101111₂`.\n- Ghép chuỗi 32-bit theo định dạng J (`imm[1] | imm[10:1] | imm[2] | imm[19:12] | rd | op`):\n  `1 1111100100 1 11111111 00000 1101111₂` = `1111 1100 1001 1111 1111 0000 0110 1111₂` = `0xFC9FF06F`.\n- Chốt kết quả: `0xFC9FF06F`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 91, 112)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1064,7 +1064,7 @@
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_31",
       "answer": null,
-      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu chọn đoạn chương trình phù hợp để cấp phát và lưu một word vào ngăn xếp dựa trên hình/đoạn mã đính kèm, nhưng nội dung của \"Đoạn chương trình 2\" và \"Đoạn chương trình 3\" không được cung cấp.",
+      "explanation": "Chưa thể chốt đáp án do thiếu dữ kiện thật từ ảnh: nguyên tắc cấp phát và lưu 1 word vào ngăn xếp RISC-V là giảm `sp` trước rồi lưu (`addi sp, sp, -4` sau đó `sw s0, 0(sp)`), nhưng nội dung OCR bị mất nhãn phân biệt đâu là \"Đoạn chương trình 2\" và đâu là \"Đoạn chương trình 3\".",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -1098,7 +1098,7 @@
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_32",
       "answer": null,
-      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu chọn đoạn chương trình RISC-V tương ứng với `a = b + *c` dựa trên hình/đoạn mã đính kèm, nhưng nội dung của \"Đoạn chương trình 3\" và \"Đoạn chương trình 2\" không được cung cấp.",
+      "explanation": "Chưa thể chốt đáp án do thiếu dữ kiện thật từ ảnh: để thực hiện `a = b + *c` cần nạp từ địa chỉ `a3` (`lw t0, 0(a3)`) rồi cộng với `a2` (`add a1, a2, t0`), nhưng phần OCR bị lỗi ký tự (`la`/`sw`/`li` thay cho `lw`, `al` thay cho `a1`) và thiếu nhãn xác định đâu là \"Đoạn chương trình 2\" và \"Đoạn chương trình 3\".",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -1134,7 +1134,7 @@
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_33",
       "answer": null,
-      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu tìm giá trị cuối cùng của thanh ghi `x15` sau khi thực thi đoạn mã đính kèm (\"[Xem hình, bảng hoặc đoạn mã đính kèm.]\"), nhưng đoạn mã RISC-V không được cung cấp.",
+      "explanation": "Chưa thể chốt đáp án do thiếu dữ kiện thật từ ảnh: phần OCR bị mất các toán hạng hằng số của hai lệnh `addi x15, x15, ...` và `addi x14, x14, ...` cũng như nhãn đích của lệnh `bge x14, x0, ...`, nên không thể tính chính xác số lần lặp và giá trị cuối cùng của `x15`.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -1371,9 +1371,9 @@
       "examId": "ktmt_p1",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Số nguyên 8-bit có dấu (bù hai) có dải biểu diễn `[-128, +127]`.\n- `65₁₀ = 0100 0001₂` (`0x41`).\n- Phép cộng nhị phân 8-bit: `0100 0001₂ + 0100 0001₂ = 1000 0010₂` (`0x82`).\n- Do xảy ra tràn số học (cộng hai số dương ra bit dấu bằng `1`), biểu diễn bù hai `1000 0010₂` có giá trị thập phân là `-128 + 2 = -126`.\n- Chốt kết quả: `-126`.",
+      "source_ref": "CA.RISCV.2025-CH4.pdf (slide 61, 74)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1406,10 +1406,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Bộ nhớ cache là bộ nhớ bán dẫn tốc độ nhanh đặt đệm giữa CPU và bộ nhớ chính, giúp tăng tốc độ CPU truy cập đến bộ nhớ chính (nhưng không làm tăng dung lượng bộ nhớ chính và làm tăng chi phí hệ thống).\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH2.pdf (slide 10)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1445,10 +1445,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B,C,D,F",
+      "explanation": "- Lệnh `addi` trong RISC-V chỉ chấp nhận hằng số nguyên có dấu 12-bit nằm trong khoảng `[-2048, +2047]` (hoặc biểu diễn bù hai 32-bit tương ứng `0xFFFFF800`..`0x000007FF`); `lui` nhận hằng 20-bit và `li` là lệnh giả hỗ trợ mọi hằng 32-bit.\n- Kiểm tra từng phương án:\n  + A (`-2048`), E (`li x1, 0x800`), G (`0xFFFFF800` = `-2048`): hợp lệ.\n  + B (`0x800 = +2048 > 2047`): lỗi.\n  + C (`0xFFFF800 = 0x0FFFF800 > 2047`, thiếu một chữ số `F`): lỗi.\n  + D (`0x801 = +2049 > 2047`): lỗi.\n  + F (`2048 > 2047`): lỗi.\n- Chọn B,C,D,F.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 42)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1555,10 +1555,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "B",
+      "explanation": "- Biến `i` là số nguyên có dấu 32-bit (biểu diễn theo mã bù hai), có giá trị `0xFFFFFFF4` (bit dấu cao nhất bằng `1` nên là số âm).\n- Đổi dấu bằng cách lấy bù hai: đảo bit được `0x0000000B`, cộng `1` được `0x0000000C = 12₁₀`.\n- Vậy giá trị thập phân của `i` là `-12` (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH4.pdf (slide 58, 59, 73)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1591,10 +1591,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Số thực dấu phẩy động 32-bit theo chuẩn IEEE 754 gồm: `1` bit dấu `S`, `8` bit mũ `e` và `23` bit phần định trị `m`.\n- Giá trị `NaN` được biểu diễn khi tất cả các bit của `e` đều bằng `1` (`1111 1111₂`) và `m` có ít nhất một bit bằng `1` (`m ≠ 0`), tương ứng `2²³ - 1` tổ hợp cho phần định trị.\n- Kết hợp với `2` giá trị của bit dấu `S` (`0` và `1`), tổng số cách biểu diễn `NaN` là `2 × (2²³ - 1) = 2²⁴ - 2` (chọn C).",
+      "source_ref": "CA.RISCV.2025-CH4.pdf (slide 97, 100)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1834,10 +1834,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Chuyển `X = 0x40400000` sang nhị phân 32-bit: `0 10000000 10000000000000000000000₂`.\n- Tách các trường theo chuẩn IEEE 754 32-bit:\n  + Bit dấu `S = 0` (số dương).\n  + Phần mũ dịch chuyển `e = 10000000₂ = 128₁₀` ⇒ `E = 128 - 127 = 1`.\n  + Phần lẻ định trị `m = 100...0₂` ⇒ `1.m = 1.1₂ = 1 + 0.5 = 1.5`.\n- Giá trị thập phân: `X = (-1)⁰ × 1.5 × 2¹ = 1.5 × 2 = 3` (chọn D).",
+      "source_ref": "CA.RISCV.2025-CH4.pdf (slide 97, 98)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1866,7 +1866,7 @@
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_54",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu xác định giá trị thanh ghi `s1` theo hệ thập lục phân sau khi thực hiện đoạn chương trình hợp ngữ RISC-V đính kèm (\"[Xem hình, bảng hoặc đoạn mã đính kèm.]\"), nhưng nội dung đoạn chương trình không được cung cấp.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -1897,9 +1897,9 @@
       "examId": "ktmt_p1",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Tính CPI trung bình của chương trình:\n  `CPI_TB = 30% × 2 + 30% × 3 + 15% × 4 + 15% × 6 + 10% × 10 = 0.6 + 0.9 + 0.6 + 0.9 + 1.0 = 4.0`.\n- Áp dụng công thức thời gian thực hiện của CPU: `t_CPU = (IC × CPI_TB) / f0` với `f0 = 2 GHz = 2 × 10⁹ Hz`, `t_CPU = 20 s`:\n  `IC = (t_CPU × f0) / CPI_TB = (20 × 2 × 10⁹) / 4.0 = 10 × 10⁹ = 10000000000` lệnh.\n- Chốt kết quả (không dấu phân tách): `10000000000`.",
+      "source_ref": "CA.RISCV.2025-CH1.pdf (slide 28, 31)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1932,10 +1932,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "C",
+      "explanation": "- Trong chu trình thực hiện lệnh cơ bản, sau khi tìm nạp lệnh (Fetch) từ bộ nhớ chính vào thanh ghi lệnh `IR`, CPU chuyển sang giai đoạn **Giải mã (Decode)** để xác định loại lệnh, các toán hạng và phát các tín hiệu điều khiển tương ứng trước khi thực thi (Execute) và ghi lại kết quả.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH2.pdf (slide 16); CA.RISCV.2025-CH3.pdf (slide 8, 9)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1969,7 +1969,7 @@
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_57",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu xác định địa chỉ lệnh tiếp theo (`Target PC`) khi `x1 == x2` tại lệnh `beq` ở `0x2000`, nhưng hình ảnh hoặc đoạn mã chứa lệnh `beq` (để biết nhãn đích hoặc độ dời `imm`) không được cung cấp.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -2355,10 +2355,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_68",
-      "answer": null,
-      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài yêu cầu chọn câu lệnh C tương ứng với đoạn lệnh hợp ngữ RISC-V đính kèm (\"[Xem hình, bảng hoặc đoạn mã đính kèm.]\"), nhưng đoạn mã hợp ngữ không được cung cấp.",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Từ dữ kiện đọc từ ảnh, đoạn lệnh hợp ngữ RISC-V gồm:\n  + `slli t0, s1, 2` ⇒ `t0 = g << 2 = 4 * g`.\n  + `sub s3, s0, s2` ⇒ `s3 = f - h`.\n  + `add s3, s3, t0` ⇒ `s3 = (f - h) + 4 * g`.\n  + `addi s3, s3, 5` ⇒ `i = f - h + 4 * g + 5`.\n- Câu lệnh C tương ứng là `i = f - h + 4*g + 5` (chọn A).",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 29, 30, 46)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -2630,10 +2630,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Bộ đếm chương trình **PC** (`Program Counter`) là thanh ghi trong CPU giữ địa chỉ của lệnh tiếp theo sẽ được tìm nạp từ bộ nhớ.\n- `IR` giữ mã lệnh đang thực hiện; `MAR`/`MBR` là thanh ghi địa chỉ/đệm dữ liệu giao tiếp bộ nhớ.\n- Chọn A.",
+      "source_ref": "CA.RISCV.2025-CH2.pdf (slide 18); CA.RISCV.2025-CH3.pdf (slide 8)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -2666,10 +2666,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Chuyển mã máy `0x007302b3` sang nhị phân 32-bit: `0000 0000 0111 0011 0000 0010 1011 0011₂`.\n- Trường `op[6:0] = 0110011₂` là lệnh kiểu R (`add x5, x6, x7`).\n- Toán hạng đích `rd` nằm ở `bits[11:7]` = `00101₂ = 5₁₀`, tương ứng thanh ghi `x5`.\n- Chọn D.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 104, 123); CA.RISCV.2025-CH5.pdf (slide 18)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -2698,9 +2698,9 @@
       "examId": "ktmt_p1",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Lệnh `lh t5, -14(s1)` thuộc kiểu I (`lh x30, -14(x9)`):\n  + `op = 0000011₂` (3), `funct3 = 001₂` (1).\n  + `rd = t5 (x30) = 11110₂` (30), `rs1 = s1 (x9) = 01001₂` (9).\n  + `imm[11:0] = -14`: bù hai 12-bit của `14 = 0000 0000 1110₂` là `1111 1111 0010₂`.\n- Ghép chuỗi 32-bit theo thứ tự `imm | rs1 | funct3 | rd | op`:\n  `1111 1111 0010 0100 1001 1111 0000 0011₂` = `0xFF249F03`.\n- Chốt kết quả: `0xFF249F03`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 107, 108); RISC-V Instruction Set Summary.pdf",
+      "confidence": "high",
       "status": "pending"
     }
   ]

@@ -32,9 +32,9 @@
       "examId": "ktmt_20242",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Với `s6 = 0x10012000`:\n  + `lw t0, 8(s6)` đọc word 32-bit tại địa chỉ `0x10012000 + 8 = 0x10012008` ⇒ `t0 = 0x11223344`.\n  + `lb t1, 14(s6)` đọc 1 byte tại địa chỉ `0x10012000 + 14 = 0x1001200E`. Word tại `0x1001200C` có giá trị `0xAABBCCDD`; theo thứ tự little-endian, các byte lần lượt là `0xDD` (`0x1001200C`), `0xCC` (`0x1001200D`), `0xBB` (`0x1001200E`), `0xAA` (`0x1001200F`).\n  + Byte đọc được là `0xBB = 1011 1011₂` (bit dấu bằng `1`), lệnh `lb` mở rộng có dấu thành 32-bit ⇒ `t1 = 0xFFFFFFBB`.\n- Chốt kết quả: `t0 = 0x11223344`, `t1 = 0xFFFFFFBB`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 17)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -67,10 +67,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Máy tính với 1 bộ xử lý đa lõi (multi-core) có nhiều lõi thực thi các luồng lệnh độc lập trên các luồng dữ liệu khác nhau (MIMD) và cùng truy cập chung một không gian bộ nhớ chính.\n- Do đó thuộc kiến trúc MIMD với bộ nhớ dùng chung (chọn D).",
+      "source_ref": "CA.RISCV.2025-CH8.pdf",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -103,10 +103,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Theo phân cấp bộ nhớ trên máy tính PC, dung lượng phải tăng dần hợp lý theo thứ tự `Cache L1 < Cache L2 < Cache L3 < RAM < SSD`:\n  + A hợp lý: `64KB < 256KB < 8MB < 8GB < 512GB`.\n  + B vô lý vì `Cache L3: 16GB` và `RAM: 2TB > SSD: 1TB`.\n  + C vô lý vì `Cache L2: 256GB > RAM: 8GB`.\n  + D vô lý vì `Cache L1: 16MB > Cache L2: 256KB`.\n- Chọn A.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -135,9 +135,9 @@
       "examId": "ktmt_20242",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "explanation": "- Với `t0 = 0x5A6B7C8D` và `t1 = 0x000FFF00`:\n  + `xor t2, t0, t1`: `0x5A6B7C8D ^ 0x000FFF00 = 0x5A64838D` ⇒ `t2 = 0x5A64838D`.\n  + `xor t3, t2, t1`: `0x5A64838D ^ 0x000FFF00 = 0x5A6B7C8D` ⇒ `t3 = 0x5A6B7C8D`.\n- Chốt kết quả: `t2 = 0x5A64838D`, `t3 = 0x5A6B7C8D`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 48)",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -171,7 +171,7 @@
       "examId": "ktmt_20242",
       "imageKey": "",
       "answer": null,
-      "explanation": "",
+      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đoạn chương trình tính `t2 = s0 + s1 + 10` và `t3 = s0 - s1 - 5`, nhưng đề bài không cung cấp giá trị ban đầu của hai thanh ghi `s0` và `s1`.",
       "source_ref": "",
       "confidence": "not_found_in_source",
       "status": "pending"
@@ -1284,10 +1284,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "A",
+      "explanation": "- Đoạn lệnh cất dữ liệu đã giảm `sp` đi 8 byte (`addi sp, sp, -8`) rồi lưu `s3` tại `4(sp)` và `s2` tại `0(sp)`.\n- Để khôi phục đúng, phải nạp lại `s2` từ `0(sp)` và `s3` từ `4(sp)` trước, sau đó mới tăng `sp` lên 8 (`addi sp, sp, 8`) để giải phóng ngăn xếp (Đoạn 1).\n- Chọn A.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf",
+      "confidence": "high",
       "status": "pending"
     },
     {
@@ -1320,10 +1320,10 @@
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",
-      "answer": null,
-      "explanation": "",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
+      "answer": "D",
+      "explanation": "- Trên bộ xử lý RISC-V, lệnh `beq s1, s2, Label1` sử dụng `ALUOp = 01` để điều khiển ALU thực hiện phép trừ (`s1 - s2`) nhằm kiểm tra cờ `Zero` xem hai toán hạng có bằng nhau hay không.\n- Lệnh `lw` dùng phép cộng tính địa chỉ; `and` dùng phép AND; `slli` dùng phép dịch trái.\n- Chọn D.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 37)",
+      "confidence": "high",
       "status": "pending"
     }
   ]
