@@ -1,0 +1,706 @@
+{
+  "exam": {
+    "id": "ktmt_20241",
+    "subjectId": "ktmt",
+    "name": "Kiến trúc máy tính - cuối kì 20241",
+    "minutes": 90,
+    "timeLimitNote": "90 phút là thời lượng luyện mặc định."
+  },
+  "questions": [
+    {
+      "id": "ktmt_20241_01",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho biết nội dung thanh ghi s1 viết theo số Hexa sau khi thực hiện đoạn chương trình hợp ngữ RISC-V dưới đây:\n```\nlui s0, 0x11223\nori s0, s0, 0x4A8\nori s1, s0, 0xFF\n```\n(Cách ghi kết quả, ví dụ: 0x01234567)",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "- `lui s0, 0x11223`: nạp 20 bit cao `0x11223`, 12 bit thấp bằng 0 ⇒ `s0 = 0x11223000`.\n- `ori s0, s0, 0x4A8`: hằng số 12-bit `0x4A8` (bit 11 = 0) mở rộng dấu thành `0x000004A8`, thực hiện OR ⇒ `s0 = 0x11223000 | 0x000004A8 = 0x112234A8`.\n- `ori s1, s0, 0xFF`: hằng số 12-bit `0x0FF` mở rộng dấu thành `0x000000FF`; xét 12 bit thấp: `0x4A8 (0100 1010 1000₂) | 0x0FF (0000 1111 1111₂) = 0100 1111 1111₂ = 0x4FF`.\n- Chốt kết quả: `s1 = 0x112234FF`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 44, 46, 128)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_02",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho lệnh máy RISC-V được biểu diễn theo số Hexa: 0x012B2423. Hãy chỉ ra lệnh hợp ngữ tương ứng:",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "Chuyển 0x012B2423 sang nhị phân 32-bit: 0000000 10010 10110 010 01000 0100011. Opcode [6:0] = 0100011 (0x23) => kiểu S. funct3 [14:12] = 010 => lệnh sw. rs1 [19:15] = 10110 (22 = s6). rs2 [24:20] = 10010 (18 = s2). imm[11:5] = 0000000, imm[4:0] = 01000 => imm = 000000001000_2 = 8. Kết quả: sw s2, 8(s6) (hoặc sw x18, 8(x22)).",
+      "source_ref": "Gemini — notebook Kiến trúc máy tính; tự giải từ đề đã đối chiếu ảnh gốc",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_03",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Biểu diễn số nguyên và mã bù hai",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Biểu diễn số nguyên và mã bù hai",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả thiết i là biến số nguyên có dấu 32-bit, cho nội dung i = 0xFFFFFFF4. Hãy cho biết giá trị của i theo số thập phân.",
+      "options": [
+        "A. -11",
+        "B. 12",
+        "C. -4",
+        "D. -12"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "D",
+      "explanation": "- `i = 0xFFFFFFF4` là số nguyên có dấu 32-bit dạng mã bù hai (bit dấu bằng 1 nên là số âm).\n- Lấy bù một (đảo bit): `0x0000000B = 11₁₀`.\n- Lấy bù hai (cộng 1): `11 + 1 = 12₁₀`.\n- Vậy giá trị thập phân là `-12` (chọn D).",
+      "source_ref": "CA.RISCV.2025-CH4.pdf (slide 53, 54, 59)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_04",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho đoạn chương trình hợp ngữ RISC-V sau:\n```\naddi t0, zero, 6\naddi t1, zero, 12\nand t2, t0, t1\nor t3, t0, t1\nxor t4, t0, t1\n```\nGiá trị của t2, t3, t4 là gì sau khi thực hiện đoạn chương trình này?",
+      "options": [
+        "A. t2 = 4, t3 = 14, t4 = 10",
+        "B. t2 = 4, t3 = 14, t4 = 5",
+        "C. t2 = 14, t3 = 4, t4 = 10",
+        "D. t2 = 14, t3 = 4, t4 = 5"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "A",
+      "explanation": "- `t0 = 6 = 0110₂`, `t1 = 12 = 1100₂`.\n- `and t2, t0, t1`: `0110₂ & 1100₂ = 0100₂ = 4`.\n- `or t3, t0, t1`: `0110₂ | 1100₂ = 1110₂ = 14`.\n- `xor t4, t0, t1`: `0110₂ ^ 1100₂ = 1010₂ = 10`.\n- Vậy `t2 = 4, t3 = 14, t4 = 10` (chọn A).",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 42, 46, 47)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_05",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho máy tính dùng bộ xử lý theo kiến trúc RISC-V. Giá sử hệ thống có 04 cổng vào-ra 32-bit được gán các địa chỉ\ntương ứng là:\nP1 ở địa chỉ 0xFFFF000C\nP2 ở địa chỉ 0xFFFF0010\nP3 ở địa chỉ 0xFFFF0014\nP4 ở địa chỉ 0xFFFF0018\nHãy cho biết chức năng đoạn mã sau:\n```\nlui s0,0xFFFF0\nlw t0,0x0C(s0)\nsw t0,0x18(s0)\nlw t1,0x10(s0)\nsw t1,0x14(s0)\n```",
+      "options": [
+        "A. Nhận dữ liệu từ cống P1 đưa ra cống P2, nhận dữ liệu từ P3 dưa ra cống P4",
+        "B. Nhận dữ liệu tử cổng P1 đưa ra cống P4, nhận dứ liệu từ P2 đưa ra cổng P3",
+        "C. Nhận dữ liệu từ cống P1 đưa ra cổng P3, nhận dữ liệu từ P2 đưa ra cổng P4",
+        "D. Nhận dữ liệu từ cống P4 đưa ra cống P1, nhận dữ liệu từ P3 đưa ra cống P2"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "B",
+      "explanation": "lui s0, 0xFFFF0 => s0 = 0xFFFF0000. lw t0, 0x0C(s0) đọc từ 0xFFFF000C (P1) và sw t0, 0x18(s0) ghi ra 0xFFFF0018 (P4). lw t1, 0x10(s0) đọc từ 0xFFFF0010 (P2) và sw t1, 0x14(s0) ghi ra 0xFFFF0014 (P3).",
+      "source_ref": "Gemini — notebook Kiến trúc máy tính; tự giải từ đề đã đối chiếu ảnh gốc",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_06",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho một máy tính có bus địa chỉ 32-bit và bus dữ liệu 32-bit. Bộ nhớ chính được đánh địa chỉ theo byte và được thiết kế theo kiểu băng nhớ đan xen. Hãy cho biết byte nhớ có địa chỉ 0x10011647 nằm trên băng nhớ nào?",
+      "options": [
+        "A. băng 1",
+        "B. băng 3",
+        "C. băng 2",
+        "D. băng 0"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "B",
+      "explanation": "- Bus dữ liệu rộng `m = 32-bit` (4 byte) và bộ nhớ đánh địa chỉ theo byte ⇒ tổ chức thành 4 băng nhớ đan xen (băng 0, 1, 2, 3), trong đó byte địa chỉ `A` nằm ở băng `A mod 4`.\n- Địa chỉ `0x10011647` có chữ số Hexa cuối là `7` (`0111₂`), suy ra `7 mod 4 = 3` (2 bit thấp là `11₂`).\n- Vậy byte nhớ này nằm trên băng 3 (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 24, 27)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_07",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho đoạn chương trình hợp ngữ RISC-V sau:\n```\naddi t0, x0, 0x1234\nsrli t1, t0, 3\n```\nGiá trị của t1 bằng bao nhiêu sau khi thực hiện đoạn chương trình này?",
+      "options": [
+        "A. 0x000091A0",
+        "B. 0x01234000",
+        "C. 0x00000001",
+        "D. 0x00000246"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "D",
+      "explanation": "- Sau lệnh `addi t0, x0, 0x1234` (theo quy ước đề bài nạp `0x00001234` vào `t0`; lưu ý chuẩn RV32I `addi` chỉ nhận hằng 12-bit có dấu), ta có `t0 = 0x00001234 = 0001 0010 0011 0100₂`.\n- Lệnh `srli t1, t0, 3` dịch phải logic `t0` đi 3 bit (chèn 0 vào bên trái):\n  `0001 0010 0011 0100₂ >> 3 = 0000 0010 0100 0110₂ = 0x00000246`.\n- Chọn D.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 30, 52, 53)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_09",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Đoạn lệnh hợp ngữ RISC-V dưới đây tương ứng với câu lệnh C nào (biết rằng các thanh ghi s0, s1, s2, s3 được sử dụng tương ứng cho các biến f, g, h, i)?\n```\nslli t0, s1, 2\nsub s3, s0, s2\nadd s3, s3, t0\naddi s3, s3, 5\n```",
+      "options": [
+        "A. i = f + h - 4*g - 5",
+        "B. i = f - h + 4*g - 5",
+        "C. i = f - h + 4*g + 5",
+        "D. i = f + h + 4*g - 5"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "C",
+      "explanation": "- Với `s0 = f`, `s1 = g`, `s2 = h`, `s3 = i`:\n- `slli t0, s1, 2` ⇒ `t0 = g << 2 = 4*g`.\n- `sub s3, s0, s2` ⇒ `i = f - h`.\n- `add s3, s3, t0` ⇒ `i = f - h + 4*g`.\n- `addi s3, s3, 5` ⇒ `i = f - h + 4*g + 5`.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 29, 30, 52, 53)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_11",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Tổng quan phân cấp bộ nhớ và nguyên lý cục bộ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Tổng quan phân cấp bộ nhớ và nguyên lý cục bộ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Hãy chỉ ra đâu là cấu hình bộ nhớ phù hợp cho máy tính PC?",
+      "options": [
+        "A. Cache L1: 64KB, Cache L2: 256KB, Cache L3: 16GB, RAM: 2TB, SSD: 1TB",
+        "B. Cache L1: 64KB, Cache L2: 256GB, Cache L3: 8MB, RAM: 8GB, SSD: 512GB",
+        "C. Cache L1: 16MB, Cache L2: 256KB, Cache L3: 16MB, RAM: 8GB, SSD: 1TB",
+        "D. Cache L1: 64KB, Cache L2: 256KB, Cache L3: 8MB, RAM: 8GB, SSD: 512GB"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "D",
+      "explanation": "- Theo nguyên lý phân cấp bộ nhớ, từ gần CPU ra ngoài (L1 → L2 → L3 → RAM → SSD), dung lượng phải tăng dần và tốc độ giảm dần.\n- Loại A (L3 16GB > RAM 2TB > SSD 1TB: vô lý), loại B (L2 256GB > L3 8MB và RAM 8GB: vô lý), loại C (L1 16MB > L2 256KB: vô lý).\n- Phương án D (Cache L1: 64KB, Cache L2: 256KB, Cache L3: 8MB, RAM: 8GB, SSD: 512GB) đúng thứ tự phân cấp và khớp với thông số máy tính PC trong bài giảng (chọn D).",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 9, 12)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_12",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Lệnh RISC-V nào sau đây có yêu cầu thực hiện phép trừ?",
+      "options": [
+        "A. and s0, s1, s2",
+        "B. lw s1, 12(s2)",
+        "C. slli t1, t2, 8",
+        "D. beq s1, s2, Label1"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "D",
+      "explanation": "- `and s0, s1, s2`: ALU thực hiện phép AND.\n- `lw s1, 12(s2)`: ALU thực hiện phép cộng (`add`) để tính địa chỉ `s2 + 12`.\n- `slli t1, t2, 8`: thực hiện dịch trái logic.\n- `beq s1, s2, Label1`: ALU thực hiện phép trừ (`subtract`, `ALUOp = 01`, `ALU control = 0110`) hai toán hạng `s1` và `s2` để kiểm tra đầu ra `Zero` xem chúng có bằng nhau không (chọn D).",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 31, 36, 37)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_13",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả thiết lệnh bge s0, s1, L1 của RISC-V có mã máy là 0x02945063, được đặt tại word nhớ có địa chỉ 0x00404014. Hãy chỉ ra địa chỉ đích của lệnh đó (nếu điều kiện thỏa mãn). Biết địa chỉ đích được tính theo công thức: BTA = PC + SignExt({imm12:1, 1'b0}).",
+      "options": [
+        "A. 0x0040401F",
+        "B. 0x00404034",
+        "C. 0x00404030",
+        "D. 0x00404018"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "B",
+      "explanation": "- Đổi mã máy `0x02945063` sang nhị phân 32-bit: `0000 0010 1001 0100 0101 0000 0110 0011₂`.\n- Tách trường kiểu B:\n  + `bits[31:25]` (`imm[12,10:5]`): `0000001` ⇒ `imm[1] = 0`, `imm[10:5] = 000001`.\n  + `bits[11:7]` (`imm[4:1,11]`): `00000` ⇒ `imm[4:1] = 0000`, `imm[2] = 0`.\n- Ghép `{imm[12:1], 1'b0}`: `0 0 000001 0000 0₂ = 0x00000020` (bit dấu = 0 nên mở rộng dấu giữ nguyên `0x00000020`).\n- `BTA = PC + SignExt({imm12:1, 1'b0}) = 0x00404014 + 0x00000020 = 0x00404034` (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 113, 130, 131)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_14",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Cho nội dung thanh ghi t0 = 0x8192A3B4. Hãy viết theo số Hexa nội dung thanh ghi t1 sau khi chạy đoạn lệnh hợp ngữ RISC-V dưới đây:\n```\nsrli t1, t0, 4\nslli t1, t1, 24\nsrli t1, t1, 8\n```\nCách ghi kết quả, ví dụ: 0x01234567.",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "- Ban đầu: `t0 = 0x8192A3B4`.\n- `srli t1, t0, 4`: dịch phải logic 4 bit (1 chữ số Hexa), chèn 0 vào bên trái ⇒ `t1 = 0x08192A3B`.\n- `slli t1, t1, 24`: dịch trái logic 24 bit (6 chữ số Hexa), chèn 0 vào bên phải ⇒ `t1 = 0x3B000000`.\n- `srli t1, t1, 8`: dịch phải logic 8 bit (2 chữ số Hexa), chèn 0 vào bên trái ⇒ `t1 = 0x003B0000`.\n- Chốt kết quả: `0x003B0000`.",
+      "source_ref": "CA.RISCV.2025-CH3.pdf (slide 46, 52, 53)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_15",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Máy tính có bộ nhớ cache 8 MiB được tổ chức theo ánh xạ tập hợp 16 Line, với kích thước mỗi Line là 64 byte. Bộ nhớ chính được đánh địa chỉ cho từng byte bằng 36 bit địa chỉ. Cho biết số bit của trường Set và trường Tag (viết theo số thập phân, ví dụ: 25).",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "- Độ rộng địa chỉ bộ nhớ chính: `N = 36` bit.\n- Kích thước mỗi Line = `64 byte = 2⁶ byte` ⇒ số bit trường Word là `W = 6` bit.\n- Dung lượng Cache = `8 MiB = 2²³ byte` ⇒ tổng số Line = `2²³ / 2⁶ = 2¹⁷` Line.\n- Tổ chức ánh xạ tập hợp 16 Line (`16 = 2⁴` Line/Set) ⇒ số Set = `2¹⁷ / 2⁴ = 2¹³` Set ⇒ số bit trường Set là `S = 13` bit.\n- Số bit trường Tag: `T = N - (S + W) = 36 - (13 + 6) = 17` bit.\n- Chốt kết quả: Số bit trường Set: `13`, Số bit trường Tag: `17`.",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 49)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_17",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 1. Giới thiệu chung",
+      "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 1. Giới thiệu chung",
+          "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Bộ xử lý có tần số xung nhịp 3 GHz và CPI trung bình là 1.5. Hãy cho biết số triệu lệnh được thực hiện trên một giây?",
+      "options": [
+        "A. 4.5 MIPS",
+        "B. 500 MIPS",
+        "C. 2 MIPS",
+        "D. 2000 MIPS"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "D",
+      "explanation": "- Tần số xung nhịp `f₀ = 3 GHz = 3 × 10⁹ Hz`, `CPI = 1.5`.\n- Tốc độ thực hiện lệnh tính theo triệu lệnh trên giây: `MIPS = f₀ / (CPI × 10⁶) = (3 × 10⁹) / (1.5 × 10⁶) = 2000 MIPS`.\n- Chọn D.",
+      "source_ref": "CA.RISCV.2025-CH1.pdf",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_18",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Mã máy và phương thức định địa chỉ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Mã máy và phương thức định địa chỉ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "essay",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Phương pháp định địa chỉ nào được dùng cho các toán hạng của lệnh RISC-V: add t0,s0,s1?",
+      "options": [],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": null,
+      "explanation": "Lệnh add t0, s0, s1 thuộc định dạng R-type, cả 3 toán hạng (t0, s0, s1) đều nằm trong thanh ghi. Do đó phương pháp định địa chỉ được dùng là Định địa chỉ thanh ghi (Register Addressing). Kết quả: Định địa chỉ thanh ghi (Register Addressing).",
+      "source_ref": "Gemini — notebook Kiến trúc máy tính; tự giải từ đề đã đối chiếu ảnh gốc",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_19",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 5. Bộ xử lý",
+      "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 5. Bộ xử lý",
+          "topic": "Bộ xử lý đường ống (Pipeline) và xử lý xung đột",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Bộ xử lý RISC-V thực hiện chương trình theo đường ống lệnh (pipeline) với 5 công đoạn. Giả thiết thời gian thực hiện 1 công đoạn là 0,2 ns. Cho đoạn chương trình gồm 20 lệnh và giả thiết không có hazard. Hãy cho biết thời gian bộ xử lý thực hiện đoạn chương trình đó?",
+      "options": [
+        "A. 20 ns",
+        "B. 4.8 ns",
+        "C. 2.4 ns",
+        "D. 4 ns"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "B",
+      "explanation": "- Đường ống gồm `k = 5` công đoạn, thời gian mỗi công đoạn `T = 0.2 ns`, số lệnh `n = 20` (không có hazard).\n- Tổng thời gian thực hiện: `t = (k + n - 1) × T = (5 + 20 - 1) × 0.2 ns = 24 × 0.2 ns = 4.8 ns`.\n- Chọn B.",
+      "source_ref": "CA.RISCV.2025-CH5.pdf (slide 55, 56)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_21",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Bộ nhớ đệm (Cache) và các phương pháp ánh xạ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Chỉ ra phương pháp ánh xạ mà mỗi Block của bộ nhớ chính được phép nạp vào Line bất kỳ của bộ nhớ cache?",
+      "options": [
+        "A. Ánh xạ trực tiếp",
+        "B. Ánh xạ liên kết toàn phần",
+        "C. Ánh xạ liên kết tập hợp",
+        "D. Cả ba phương pháp trên"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "B",
+      "explanation": "- Ánh xạ trực tiếp: mỗi Block chỉ được nạp vào 1 Line xác định (`L_{j mod m}`).\n- Ánh xạ liên kết tập hợp: mỗi Block được nạp vào một Line bất kỳ thuộc một Set xác định.\n- Ánh xạ liên kết toàn phần: mỗi Block của bộ nhớ chính có thể nạp vào bất kỳ Line nào của bộ nhớ cache (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH6.pdf (slide 35, 39)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_22",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 1. Giới thiệu chung",
+      "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 1. Giới thiệu chung",
+          "topic": "Hiệu năng máy tính (CPU time, CPI, MIPS)",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Máy tính có bộ xử lý với tần số xung nhịp 5 GHz và CPI trung bình bằng 2. Giả sử có chương trình được thực hiện trên máy tính đó với 6 triệu lệnh. Hãy cho biết thời gian của bộ xử lý để hoàn thành chương trình đó?",
+      "options": [
+        "A. 24 ms",
+        "B. 60 ms",
+        "C. 2.4 ms",
+        "D. 240 ms"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "C",
+      "explanation": "- Áp dụng công thức thời gian thực hiện của CPU: `t_CPU = (IC × CPI) / f₀`.\n- Với `IC = 6 × 10⁶` lệnh, `CPI = 2`, `f₀ = 5 GHz = 5 × 10⁹ Hz`:\n  `t_CPU = (6 × 10⁶ × 2) / (5 × 10⁹) = 12 × 10⁶ / (5 × 10⁹) = 2,4 × 10⁻³ s = 2,4 ms`.\n- Chọn C.",
+      "source_ref": "CA.RISCV.2025-CH1.pdf (slide 28, 33)",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_23",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Tổng quan kiến trúc tập lệnh RISC-V",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Biến x là word 32-bit tại địa chỉ 0x10010200. Chọn đoạn RISC-V tương đương x = x & 15.",
+      "options": [
+        "A. Đoạn 1: lui t3,0x10010; addi t3,t3,0x200; sw s3,0(t3); andi s3,s3,15; lw s3,0(t3)",
+        "B. Đoạn 2: lui t3,0x10010; addi t3,t3,0x200; lw s3,0(t3); andi s3,s3,15; sw s3,0(t3)",
+        "C. Đoạn 3: lui t3,0x10200; addi t3,t3,0x100; lw s3,0(t3); andi s3,s3,15; sw s3,0(t3)",
+        "D. Đoạn 4: lui t3,0x10010; addi t3,t3,0x200; andi t3,t3,15"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "B",
+      "explanation": "Để thực hiện x = x & 15 với x ở địa chỉ 0x10010200: nạp địa chỉ bằng lui t3, 0x10010 và addi t3, t3, 0x200; đọc giá trị x từ bộ nhớ vào s3 bằng lw s3, 0(t3); thực hiện AND với 15 bằng andi s3, s3, 15; ghi kết quả lại bộ nhớ bằng sw s3, 0(t3).",
+      "source_ref": "Gemini — notebook Kiến trúc máy tính; tự giải từ đề đã đối chiếu ảnh gốc",
+      "confidence": "high",
+      "status": "pending"
+    },
+    {
+      "id": "ktmt_20241_24",
+      "subject": "Kiến trúc máy tính (IT3030)",
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Số dấu phẩy động chuẩn IEEE 754",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Số dấu phẩy động chuẩn IEEE 754",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
+      "format": "mcq",
+      "selection_mode": "single",
+      "shared_context": "",
+      "content": "Giả thiết X là biến số dấu phẩy động theo chuẩn IEEE 754 32-bit, cho nội dung X = 0x40A00000. Hãy xác định trị của X dưới dạng thập phân.",
+      "options": [
+        "A. 6",
+        "B. 5",
+        "C. -5",
+        "D. 4"
+      ],
+      "exam_freq": null,
+      "has_figure": false,
+      "figure_url": "",
+      "needs_review": false,
+      "subjectId": "ktmt",
+      "examId": "ktmt_20241",
+      "imageKey": "",
+      "answer": "B",
+      "explanation": "- Chuyển `X = 0x40A00000` sang nhị phân 32-bit: `0 10000001 01000000000000000000000₂`.\n- Tách các trường theo chuẩn IEEE 754 32-bit:\n  + Bit dấu `S = 0` (số dương).\n  + Phần mũ dịch chuyển `e = 10000001₂ = 129₁₀` ⇒ `E = e - 127 = 129 - 127 = 2`.\n  + Phần lẻ định trị `m = 010...0₂` ⇒ `1.m = 1.01₂ = 1 + 2⁻² = 1,25`.\n- Giá trị thập phân: `X = (-1)⁰ × 1,25 × 2² = 5` (chọn B).",
+      "source_ref": "CA.RISCV.2025-CH4.pdf (slide 95, 101)",
+      "confidence": "high",
+      "status": "pending"
+    }
+  ]
+}
