@@ -76,10 +76,16 @@
     {
       "id": "ktmt_20242_03",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Tổng quan phân cấp bộ nhớ và nguyên lý cục bộ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Tổng quan phân cấp bộ nhớ và nguyên lý cục bộ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -93,7 +99,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",
@@ -785,10 +791,16 @@
     {
       "id": "ktmt_20242_24",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lập trình mảng và chương trình con",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lập trình mảng và chương trình con",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -802,7 +814,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",
@@ -891,10 +903,16 @@
     {
       "id": "ktmt_20242_27",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -908,7 +926,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_20242",
       "imageKey": "",

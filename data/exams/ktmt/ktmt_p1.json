@@ -48,10 +48,16 @@
     {
       "id": "ktmt_p1_02",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Phép toán cộng, trừ, nhân, chia số nguyên",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Phép toán cộng, trừ, nhân, chia số nguyên",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "multiple",
       "shared_context": "",
@@ -65,7 +71,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
@@ -519,10 +525,16 @@
     {
       "id": "ktmt_p1_16",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Hệ thống số và logic số",
+      "question_type": "Đọc hình / bảng",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Hệ thống số và logic số",
+          "question_type": "Đọc hình / bảng"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -536,7 +548,7 @@
       "exam_freq": null,
       "has_figure": true,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_16",
@@ -549,10 +561,16 @@
     {
       "id": "ktmt_p1_17",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Hệ thống số và logic số",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Hệ thống số và logic số",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -566,7 +584,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
@@ -1330,19 +1348,25 @@
     {
       "id": "ktmt_p1_40",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Phép toán cộng, trừ, nhân, chia số nguyên",
+      "question_type": "Tính toán / áp dụng công thức",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Phép toán cộng, trừ, nhân, chia số nguyên",
+          "question_type": "Tính toán / áp dụng công thức"
+        }
+      ],
       "format": "essay",
       "selection_mode": "single",
       "shared_context": "",
-      "content": "Giả thiết các số đều được viết dưới dạng số nguyên 8 bit có dấu. Giá trị của 65 + 65 là?\nNhập câu trả lời của bạn",
+      "content": "Giả thiết các số đều được viết dưới dạng số nguyên 8 bit có dấu. Giá trị của 65 + 65 là?",
       "options": [],
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
@@ -1391,10 +1415,16 @@
     {
       "id": "ktmt_p1_42",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "multiple",
       "shared_context": "",
@@ -1411,7 +1441,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
@@ -1424,10 +1454,16 @@
     {
       "id": "ktmt_p1_43",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -1443,7 +1479,7 @@
       "exam_freq": null,
       "has_figure": true,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_43",
@@ -1541,17 +1577,17 @@
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
-      "content": "Có bao nhiêu cách biểu diễn NaN (Not a Number) khi dùng số thực dấu phẩy động 32\nbit theo chuẩn IEEE 754?",
+      "content": "Có bao nhiêu cách biểu diễn NaN (Not a Number) khi dùng số thực dấu phẩy động 32 bit theo chuẩn IEEE 754?",
       "options": [
-        "A. [KHÔNG ĐỌC RÕ]",
-        "B. 128 − 1",
-        "C. 223 − 2 224",
+        "A. 128",
+        "B. $2^{23}-1$",
+        "C. $2^{24}-2$",
         "D. 2"
       ],
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
@@ -1704,10 +1740,16 @@
     {
       "id": "ktmt_p1_51",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Hệ thống số và logic số",
+      "question_type": "Đọc hình / bảng",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Hệ thống số và logic số",
+          "question_type": "Đọc hình / bảng"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -1721,7 +1763,7 @@
       "exam_freq": null,
       "has_figure": true,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_51",
@@ -1935,10 +1977,16 @@
     {
       "id": "ktmt_p1_58",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -1952,7 +2000,7 @@
       "exam_freq": null,
       "has_figure": true,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_58",
@@ -2244,10 +2292,16 @@
     {
       "id": "ktmt_p1_67",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Tổng quan phân cấp bộ nhớ và nguyên lý cục bộ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Tổng quan phân cấp bộ nhớ và nguyên lý cục bộ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -2261,7 +2315,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",
@@ -2477,10 +2531,16 @@
     {
       "id": "ktmt_p1_74",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 4. Số học máy tính",
+      "topic": "Hệ thống số và logic số",
+      "question_type": "Đọc hình / bảng",
+      "classifications": [
+        {
+          "chapter": "Chương 4. Số học máy tính",
+          "topic": "Hệ thống số và logic số",
+          "question_type": "Đọc hình / bảng"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -2494,7 +2554,7 @@
       "exam_freq": null,
       "has_figure": true,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "img_ktmt_p1_74",
@@ -2507,10 +2567,16 @@
     {
       "id": "ktmt_p1_75",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "multiple",
       "shared_context": "",
@@ -2524,7 +2590,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p1",
       "imageKey": "",

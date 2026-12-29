@@ -415,10 +415,16 @@
     {
       "id": "ktmt_p2_13",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 8. Các kiến trúc song song",
+      "topic": "Phân loại kiến trúc song song Flynn",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 8. Các kiến trúc song song",
+          "topic": "Phân loại kiến trúc song song Flynn",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -432,7 +438,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
@@ -853,10 +859,16 @@
     {
       "id": "ktmt_p2_26",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Truy cập bộ nhớ trực tiếp (DMA)",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Truy cập bộ nhớ trực tiếp (DMA)",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "multiple",
       "shared_context": "",
@@ -871,7 +883,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
@@ -951,19 +963,25 @@
     {
       "id": "ktmt_p2_29",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
       "format": "essay",
       "selection_mode": "single",
       "shared_context": "",
-      "content": "Ký tự nào sẽ được in ra trình mô phỏng Display MMIO nếu người dùng nhấn phím 'A' trong\ntrình mô phỏng Keyboard MMIO? (Chỉ viết ký tự, không viết dấu ngoặc kép, ví dụ: viết A nếu ý\nbạn là 'A').\nNhập câu trả lời của bạn\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "content": "Ký tự nào sẽ được in ra trình mô phỏng Display MMIO nếu người dùng nhấn phím 'A' trong\ntrình mô phỏng Keyboard MMIO? (Chỉ viết ký tự, không viết dấu ngoặc kép, ví dụ: viết A nếu ý\nbạn là 'A').\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
       "options": [],
       "exam_freq": null,
       "has_figure": true,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "img_ktmt_p2_29",
@@ -1041,10 +1059,16 @@
     {
       "id": "ktmt_p2_32",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 7. Hệ thống vào-ra",
+      "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 7. Hệ thống vào-ra",
+          "topic": "Tổng quan hệ thống vào-ra và vào-ra ánh xạ bộ nhớ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -1059,7 +1083,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
@@ -1072,10 +1096,16 @@
     {
       "id": "ktmt_p2_33",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Lập trình mảng và chương trình con",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Lập trình mảng và chương trình con",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -1089,7 +1119,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
@@ -1138,10 +1168,16 @@
     {
       "id": "ktmt_p2_35",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 2. Hệ thống máy tính",
+      "topic": "Các thành phần cơ bản của máy tính",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 2. Hệ thống máy tính",
+          "topic": "Các thành phần cơ bản của máy tính",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -1155,7 +1191,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
@@ -1503,24 +1539,30 @@
     {
       "id": "ktmt_p2_46",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 3. Kiến trúc tập lệnh",
+      "topic": "Các lệnh logic và điều khiển luồng",
+      "question_type": "Truy vết / phân tích mã",
+      "classifications": [
+        {
+          "chapter": "Chương 3. Kiến trúc tập lệnh",
+          "topic": "Các lệnh logic và điều khiển luồng",
+          "question_type": "Truy vết / phân tích mã"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
-      "content": "[KHÔNG ĐỌC RÕ]\n[Xem hình, bảng hoặc đoạn mã đính kèm.]",
+      "content": "Given the following assembly code fragment, assume variables f, g, h, i, j are in registers s0, s1, s2, s3, s4 respectively.\n```\nblt s2, s1, L1\nbeq s3, s4, L1\nadd s0, s0, s1\njal x0, L2\nL1: sub s0, s0, s1\nL2: ...\n```\nWhich of the following C code is equivalent to the above assembly code?",
       "options": [
-        "A. B",
-        "B. C",
-        "C. D",
-        "D. A"
+        "A. if (h >= g && i == j) { f = f + g; } else { f = f - g; }",
+        "B. if (g > h && i != j) { f = f + g; } else { f = f - g; }",
+        "C. if (h >= g && i != j) { f = f + g; } else { f = f - g; }",
+        "D. if (g > h && i == j) { f = f + g; } else { f = f - g; }"
       ],
       "exam_freq": null,
       "has_figure": true,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "img_ktmt_p2_46",
@@ -2332,10 +2374,16 @@
     {
       "id": "ktmt_p2_71",
       "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
+      "chapter": "Chương 6. Bộ nhớ máy tính",
+      "topic": "Tổng quan phân cấp bộ nhớ và nguyên lý cục bộ",
+      "question_type": "Lý thuyết / nhận biết khái niệm",
+      "classifications": [
+        {
+          "chapter": "Chương 6. Bộ nhớ máy tính",
+          "topic": "Tổng quan phân cấp bộ nhớ và nguyên lý cục bộ",
+          "question_type": "Lý thuyết / nhận biết khái niệm"
+        }
+      ],
       "format": "mcq",
       "selection_mode": "single",
       "shared_context": "",
@@ -2349,7 +2397,7 @@
       "exam_freq": null,
       "has_figure": false,
       "figure_url": "",
-      "needs_review": true,
+      "needs_review": false,
       "subjectId": "ktmt",
       "examId": "ktmt_p2",
       "imageKey": "",
