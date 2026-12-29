@@ -1,59 +1,49 @@
-# Rà soát đề Kiến trúc máy tính IT3030
+# Đề Kiến trúc máy tính IT3030
 
-Đã bỏ cờ cho 142 câu đọc được hoặc đã sửa, còn 38 câu. Các câu còn cờ có phần đề, phương án hoặc dữ kiện hình/mã chưa đủ rõ, hoặc còn cần đối chiếu bố cục đáp án. Số trang dưới đây tính từ trang đầu mỗi PDF. Bộ ôn 20252 chứa cả P1 và P2 nên có nội dung trùng hai bản riêng.
+7 PDF nguồn, 468 câu đang giữ; đã bỏ 10 mục không có đủ đề sau khi crop và đối chiếu nguồn. ID câu được giữ nguyên, không đánh lại số.
 
-### Kiến trúc máy tính - cuối kì 20241
+Đã crop lại 76 câu ở 350–400 dpi, chạy OCR lại và đối chiếu ảnh nhúng gốc. Nhiều ảnh bị cắt ở trang in nhưng ảnh nhúng vẫn đủ; đã chép lại mã, bảng và các phương án. Các câu không có đáp án gốc vẫn được giải. Câu tự luận giữ `answer: null` để người học tự chấm theo lời giải.
 
-24 câu, 8 câu còn cờ.
+Lời giải ban đầu từ NotebookLM; đợt bổ sung dùng Gemini trong notebook **Kiến trúc máy tính**, có 11 nguồn gồm CA.RISCV.2025-CH0…CH8. Lời giải do AI đề xuất, chưa phải đáp án chính thức của giảng viên. Bản 20252 lặp lại P1/P2; các câu trùng dùng chung nội dung/lời giải đã phục hồi.
 
-`ktmt_20241_02` (tr. 1), `ktmt_20241_05` (tr. 3), `ktmt_20241_08` (tr. 7), `ktmt_20241_10` (tr. 8), `ktmt_20241_16` (tr. 11), `ktmt_20241_18` (tr. 12), `ktmt_20241_20` (tr. 13), `ktmt_20241_23` (tr. 16)
+| Bộ đề | Tổng câu | Tự luận | Có lời giải | MCQ thiếu đáp án | Còn cần duyệt |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| `ktmt_20241` | 20 | 5 | 20 | 0 | 0 |
+| `ktmt_20242` | 34 | 9 | 34 | 0 | 0 |
+| `ktmt_20251` | 32 | 13 | 32 | 0 | 0 |
+| `ktmt_on_tap_20251` | 74 | 30 | 74 | 0 | 2 |
+| `ktmt_on_tap_20252` | 154 | 52 | 154 | 0 | 4 |
+| `ktmt_p1` | 78 | 22 | 78 | 0 | 2 |
+| `ktmt_p2` | 76 | 30 | 76 | 0 | 2 |
 
-### Kiến trúc máy tính - cuối kì 20242
+## Các mục đã loại
 
-38 câu, 1 câu còn cờ.
+- `ktmt_20241_08`: Ảnh chụp gốc bị cắt mất đề/mã/yêu cầu; crop 400 dpi không phục hồi được phần ngoài ảnh.
+- `ktmt_20241_10`: Ảnh chụp gốc bị cắt mất đề/mã/yêu cầu; crop 400 dpi không phục hồi được phần ngoài ảnh.
+- `ktmt_20241_16`: Ảnh chụp gốc bị cắt mất đề/mã/yêu cầu; crop 400 dpi không phục hồi được phần ngoài ảnh.
+- `ktmt_20241_20`: Ảnh chụp gốc bị cắt mất đề/mã/yêu cầu; crop 400 dpi không phục hồi được phần ngoài ảnh.
+- `ktmt_20242_05`: PDF gốc thiếu giá trị ban đầu, câu lệnh hoặc phần yêu cầu; đã đối chiếu crop 350 dpi.
+- `ktmt_20242_10`: PDF gốc thiếu giá trị ban đầu, câu lệnh hoặc phần yêu cầu; đã đối chiếu crop 350 dpi.
+- `ktmt_20242_20`: PDF gốc thiếu giá trị ban đầu, câu lệnh hoặc phần yêu cầu; đã đối chiếu crop 350 dpi.
+- `ktmt_20242_23`: PDF gốc thiếu giá trị ban đầu, câu lệnh hoặc phần yêu cầu; đã đối chiếu crop 350 dpi.
+- `ktmt_on_tap_20251_13`: Bản in gốc không chứa đề hoặc các ảnh phương án; không đủ căn cứ xác nhận bản tương ứng để phục hồi.
+- `ktmt_on_tap_20251_24`: Bản in gốc không chứa đề hoặc các ảnh phương án; không đủ căn cứ xác nhận bản tương ứng để phục hồi.
 
-`ktmt_20242_10` (tr. 5)
+## Các câu còn cần người duyệt
 
-### Kiến trúc máy tính - cuối kì 20251
+Các cờ còn lại liên quan đến giả thiết của đề: mô hình xử lý nhánh pipeline, quy tắc căn hàng khi `sw`, hoặc lựa chọn cấp phát stack 4/8 byte. Lời giải đã nêu kết quả và điều kiện áp dụng.
 
-32 câu, 5 câu còn cờ.
+- `ktmt_p1_28`
+- `ktmt_p1_31`
+- `ktmt_on_tap_20252_p1_28`
+- `ktmt_on_tap_20252_p1_31`
+- `ktmt_on_tap_20252_p2_40`
+- `ktmt_on_tap_20252_p2_70`
+- `ktmt_on_tap_20251_11`
+- `ktmt_on_tap_20251_62`
+- `ktmt_p2_40`
+- `ktmt_p2_70`
 
-`ktmt_20251_03` (tr. 2), `ktmt_20251_06` (tr. 4), `ktmt_20251_08` (tr. 5), `ktmt_20251_21` (tr. 11), `ktmt_20251_30` (tr. 16)
+## Điều chỉnh hình thức
 
-### Kiến trúc máy tính - ôn tập cuối kì 20251
-
-76 câu, 20 câu còn cờ.
-
-`ktmt_on_tap_20251_05` (tr. 3), `ktmt_on_tap_20251_06` (tr. 3), `ktmt_on_tap_20251_10` (tr. 5), `ktmt_on_tap_20251_11` (tr. 5), `ktmt_on_tap_20251_13` (tr. 6), `ktmt_on_tap_20251_14` (tr. 6), `ktmt_on_tap_20251_16` (tr. 7), `ktmt_on_tap_20251_24` (tr. 10), `ktmt_on_tap_20251_35` (tr. 14), `ktmt_on_tap_20251_38` (tr. 15), `ktmt_on_tap_20251_42` (tr. 16), `ktmt_on_tap_20251_51` (tr. 19), `ktmt_on_tap_20251_52` (tr. 19), `ktmt_on_tap_20251_53` (tr. 19), `ktmt_on_tap_20251_56` (tr. 20), `ktmt_on_tap_20251_58` (tr. 21), `ktmt_on_tap_20251_61` (tr. 22), `ktmt_on_tap_20251_62` (tr. 23), `ktmt_on_tap_20251_63` (tr. 23), `ktmt_on_tap_20251_76` (tr. 27)
-
-### Kiến trúc máy tính - ôn tập cuối kì 20252
-
-154 câu, 2 câu còn cờ.
-
-`ktmt_on_tap_20252_p1_06` (tr. 3), `ktmt_on_tap_20252_p2_02` (tr. 32)
-
-### Ôn tập cuối kỳ IT3030 - Kiến trúc máy tính (P2)
-
-76 câu, 1 câu còn cờ.
-
-`ktmt_p2_02` (tr. 1)
-
-### Ôn thi cuối kỳ IT3030 - Kiến trúc máy tính (P1)
-
-78 câu, 1 câu còn cờ.
-
-`ktmt_p1_06` (tr. 3)
-
-## Tiến độ lời giải NotebookLM
-
-Lời giải do NotebookLM đề xuất để người duyệt đối chiếu. Tự luận giữ `answer: null` để người học tự chấm. Một số phản hồi chỉ ra dữ kiện còn thiếu, kể cả câu cần đối chiếu hình gốc.
-
-| Bộ đề | Câu đã có phản hồi | Tổng số | Trắc nghiệm còn thiếu đáp án |
-| --- | ---: | ---: | ---: |
-| `ktmt_20241` | 24 | 24 | 3 |
-| `ktmt_20242` | 31 | 38 | 7 |
-| `ktmt_20251` | 32 | 32 | 0 |
-| `ktmt_on_tap_20251` | 51 | 76 | 19 |
-| `ktmt_on_tap_20252` | 101 | 154 | 49 |
-| `ktmt_p1` | 58 | 78 | 33 |
-| `ktmt_p2` | 54 | 76 | 13 |
+`ktmt_20241_02` có đủ mã máy để giải nhưng ảnh gốc cắt mất các lựa chọn, nên chuyển sang tự luận giữ nguyên yêu cầu giải mã lệnh. Không thêm dữ kiện hoặc phương án bị mất. Các câu in kết quả mất hình được phục hồi từ bản P1/P2 có cùng nội dung khi đối chiếu được.

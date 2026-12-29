@@ -141,42 +141,6 @@
       "status": "pending"
     },
     {
-      "id": "ktmt_20242_05",
-      "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "Chương 3. Kiến trúc tập lệnh",
-      "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
-      "question_type": "Lý thuyết / nhận biết khái niệm",
-      "classifications": [
-        {
-          "chapter": "Chương 3. Kiến trúc tập lệnh",
-          "topic": "Lệnh hợp ngữ, toán hạng và lưu trữ bộ nhớ",
-          "question_type": "Lý thuyết / nhận biết khái niệm"
-        }
-      ],
-      "format": "mcq",
-      "selection_mode": "single",
-      "shared_context": "",
-      "content": "Cho đoạn chương trình sau:\nadd t0, s0, s1\nsub t1, s0, s1\naddi t2, t0, 10\naddi t3, t1, -5",
-      "options": [
-        "A. t2 = 19, t3 = -3",
-        "B. t2 = 19, t3 = 0",
-        "C. t2 = 15, t3 = -5",
-        "D. t2 = 24, t3 = -8"
-      ],
-      "exam_freq": null,
-      "has_figure": false,
-      "figure_url": "",
-      "needs_review": false,
-      "subjectId": "ktmt",
-      "examId": "ktmt_20242",
-      "imageKey": "",
-      "answer": null,
-      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đoạn chương trình tính `t2 = s0 + s1 + 10` và `t3 = s0 - s1 - 5`, nhưng đề bài không cung cấp giá trị ban đầu của hai thanh ghi `s0` và `s1`.",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
-      "status": "pending"
-    },
-    {
       "id": "ktmt_20242_06",
       "subject": "Kiến trúc máy tính (IT3030)",
       "chapter": "Chương 4. Số học máy tính",
@@ -313,36 +277,6 @@
       "explanation": "- `lui s0, 0x2233`: nạp 20 bit cao `0x02233`, 12 bit thấp bằng 0 ⇒ `s0 = 0x02233000`.\n- `ori s0, s0, 0x89CD`: thực hiện phép OR bit (lưu ý chuẩn RV32I `ori` chỉ nhận hằng số 12-bit có dấu, nhưng dù lấy `0x000089CD` hay mở rộng dấu 12 bit thấp `0x9CD` thành `0xFFFFF9CD`, 8 bit thấp của `s0` đều là `0xCD`).\n- `andi s1, s0, 0xFF`: hằng số `0xFF` (`0x000000FF`) làm mặt nạ giữ lại 8 bit thấp của `s0` và xóa 24 bit cao về `0`.\n- Chốt kết quả: `s1 = 0x000000CD`.",
       "source_ref": "CA.RISCV.2025-CH3.pdf (slide 44, 48, 128)",
       "confidence": "high",
-      "status": "pending"
-    },
-    {
-      "id": "ktmt_20242_10",
-      "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "",
-      "topic": "",
-      "question_type": "",
-      "classifications": [],
-      "format": "mcq",
-      "selection_mode": "single",
-      "shared_context": "",
-      "content": "Lựa chọn chức năng tương ứng của câu lệnh hệ thống:",
-      "options": [
-        "A. Ghi giá trị 0x10021008 vào thanh ghi t0.",
-        "B. Nạp nội dung word nhớ ở địa chỉ 0x10021008 đưa vào thanh ghi t0.",
-        "C. Lấy nội dung thanh ghi t0 cộng thêm 8 rồi lưu ra word nhớ ở địa chỉ 0x10021000.",
-        "D. Lưu nội dung thanh ghi t0 ra word nhớ ở địa chỉ 0x10021008."
-      ],
-      "exam_freq": null,
-      "has_figure": false,
-      "figure_url": "",
-      "needs_review": true,
-      "subjectId": "ktmt",
-      "examId": "ktmt_20242",
-      "imageKey": "",
-      "answer": null,
-      "explanation": "Chưa thể giải do thiếu dữ kiện thật: nội dung câu hỏi chỉ có \"Lựa chọn chức năng tương ứng của câu lệnh hệ thống:\", bị thiếu hoàn toàn câu lệnh hoặc đoạn mã RISC-V cần xác định chức năng.",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
       "status": "pending"
     },
     {
@@ -655,42 +589,6 @@
       "status": "pending"
     },
     {
-      "id": "ktmt_20242_20",
-      "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "Chương 6. Bộ nhớ máy tính",
-      "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
-      "question_type": "Tính toán / áp dụng công thức",
-      "classifications": [
-        {
-          "chapter": "Chương 6. Bộ nhớ máy tính",
-          "topic": "Tổ chức bộ nhớ chính (RAM, ROM, băng nhớ đan xen)",
-          "question_type": "Tính toán / áp dụng công thức"
-        }
-      ],
-      "format": "mcq",
-      "selection_mode": "multiple",
-      "shared_context": "",
-      "content": "Cho một máy tính có bus địa chỉ 32-bit và bus dữ liệu 32-bit. Bộ nhớ chính được đánh địa chỉ\ntheo byte và được thiết kế theo kiểu băng nhớ đan xen.",
-      "options": [
-        "A. băng 2",
-        "B. băng 3",
-        "C. băng 4",
-        "D. băng 8"
-      ],
-      "exam_freq": null,
-      "has_figure": false,
-      "figure_url": "",
-      "needs_review": false,
-      "subjectId": "ktmt",
-      "examId": "ktmt_20242",
-      "imageKey": "",
-      "answer": null,
-      "explanation": "Chưa thể giải do thiếu dữ kiện thật: đề bài chỉ nêu giả thiết về máy tính có bus địa chỉ 32-bit, bus dữ liệu 32-bit và bộ nhớ chính tổ chức theo băng nhớ đan xen, nhưng bị thiếu phần câu hỏi cụ thể (ví dụ: địa chỉ byte nhớ cần xác định xem nằm trên băng nhớ nào), nên không có cơ sở chọn đáp án trong các phương án A, B, C, D.",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
-      "status": "pending"
-    },
-    {
       "id": "ktmt_20242_21",
       "subject": "Kiến trúc máy tính (IT3030)",
       "chapter": "Chương 3. Kiến trúc tập lệnh",
@@ -755,37 +653,6 @@
       "explanation": "- Bộ nhớ đệm (Cache) là bộ nhớ bán dẫn tốc độ nhanh được đặt đệm giữa CPU và bộ nhớ chính nhằm tăng tốc độ CPU truy cập bộ nhớ chính.\n- Cache không làm tăng dung lượng bộ nhớ chính (A sai), không làm giảm chi phí hệ thống do SRAM đắt tiền (B sai), và không trực tiếp tăng tốc độ truy cập ổ đĩa cứng (C sai).\n- Chọn D.",
       "source_ref": "CA.RISCV.2025-CH2.pdf (slide 10); CA.RISCV.2025-CH6.pdf (slide 9, 20)",
       "confidence": "high",
-      "status": "pending"
-    },
-    {
-      "id": "ktmt_20242_23",
-      "subject": "Kiến trúc máy tính (IT3030)",
-      "chapter": "Chương 3. Kiến trúc tập lệnh",
-      "topic": "Mã máy và phương thức định địa chỉ",
-      "question_type": "Truy vết / phân tích mã",
-      "classifications": [
-        {
-          "chapter": "Chương 3. Kiến trúc tập lệnh",
-          "topic": "Mã máy và phương thức định địa chỉ",
-          "question_type": "Truy vết / phân tích mã"
-        }
-      ],
-      "format": "essay",
-      "selection_mode": "single",
-      "shared_context": "",
-      "content": "Cho chương trình con count sau:\nL2:\nbeq t0, zero, L2\naddi s0, s0, 1\nsrli a0, a0, 1\ndone:\nadd a0, s0, zero\nret\na) Giả sử chương trình con đó được dịch ra mã máy và được nạp vào bộ nhớ bắt đầu ở địa chỉ\n0x00400100. Hãy cho biết khi thực hiện lệnh beq t0, zero, L2 mà nội dung thanh ghi t0\n= 0 thì sau khi hoàn thành lệnh đó nội dung thanh ghi PC nhận giá trị bao nhiêu ?\n(viết theo số Hexa, ví dụ: 0x01234567)\nNội dung thanh ghi PC: ____________________\nb) Giả thiết trước khi thực hiện chương trình con count, thanh ghi a0 = 0x5678ABCD. Hãy cho\nbiết nội dung thanh ghi a0 sau khi thực hiện chương trình con đó ?\n(viết theo số thập phân, ví dụ: 25)\nNội dung thanh ghi a0: ____________________",
-      "options": [],
-      "exam_freq": null,
-      "has_figure": false,
-      "figure_url": "",
-      "needs_review": false,
-      "subjectId": "ktmt",
-      "examId": "ktmt_20242",
-      "imageKey": "",
-      "answer": null,
-      "explanation": "Chưa thể giải chính xác do đoạn mã `count` trong đề bị thiếu/xô lệch dòng khi trích xuất (thiếu các lệnh khởi tạo `s0`, kiểm tra điều kiện kết thúc `a0 == 0`, tách bit `andi t0, a0, 1`, lệnh nhảy lặp về đầu vòng lặp, và nhãn `L2:` bị đặt ngay trên `beq t0, zero, L2` gây lặp vô tận nếu `t0 = 0`):\n- Ý a): Nếu xét đúng theo văn bản hiện có (lệnh đầu `L2: beq t0, zero, L2` ở địa chỉ `0x00400100`), khi `t0 = 0` lệnh rẽ nhánh về `L2` nên `PC = 0x00400100`. Tuy nhiên do thiếu các lệnh phía trước trong đề gốc nên chưa thể chốt chắc chắn địa chỉ thực tế của `L2`.\n- Ý b): Chưa thể chốt giá trị `a0` vì thiếu phần thân vòng lặp và giá trị khởi tạo `s0` (nếu theo mã hiện tại thì lặp vô tận khi `t0 = 0` hoặc phụ thuộc `s0` ban đầu khi `t0 ≠ 0`).",
-      "source_ref": "",
-      "confidence": "not_found_in_source",
       "status": "pending"
     },
     {
